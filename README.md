@@ -96,10 +96,30 @@ Ejemplos adicionales:
   "streak": 3,
   "message": {
     "author": "ByteGoblin",
+    "role": "hater",
+    "personaId": "hater_lagzero",
     "text": "clean code arc unlocked",
     "kind": "chat",
     "source": "fallback"
   },
+  "messages": [
+    {
+      "author": "BugHunterQA",
+      "role": "detector_de_fallos",
+      "personaId": "qa_bughunter",
+      "text": "yo no confiaría sin tests",
+      "kind": "chat",
+      "source": "openai"
+    },
+    {
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "eso explotó rapidísimo, impresionante",
+      "kind": "chat",
+      "source": "fallback"
+    }
+  ],
   "alerts": [],
   "event": {
     "type": "coding",
@@ -205,6 +225,8 @@ curl -X POST http://localhost:3000/system/toggle \
 
 - El plugin debe enviar eventos HTTP a `POST /event`.
 - El frontend debe escuchar `stream:update` y `state:sync`.
+- El frontend debe preferir `messages[]` si existe y usar `message` como compatibilidad.
+- El frontend no debe asumir usernames fijos: `author` cambia dinámicamente por rol.
 - La web de cámara puede enviar `camera_presence`.
 - La tienda del frontend debe usar `GET /rewards` y `POST /rewards/redeem`.
 - El botón ON/OFF del plugin o frontend debe usar `POST /system/toggle`.

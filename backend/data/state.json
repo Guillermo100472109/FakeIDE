@@ -1,8 +1,8 @@
 {
-  "score": 5,
-  "viewers": 8,
-  "streak": 1,
-  "totalEvents": 1,
+  "score": 904,
+  "viewers": 89,
+  "streak": 39,
+  "totalEvents": 43,
   "eventHistory": [
     {
       "id": "b19d06a5-b0a7-4369-a2f1-41ee12d27554",
@@ -13,21 +13,1192 @@
         "fileName": "Main.kt"
       },
       "delta": 5
+    },
+    {
+      "id": "7645dae0-8d51-469e-8f7e-59baa73464a2",
+      "type": "coding",
+      "timestamp": 1710000000,
+      "project": "FakeIDE",
+      "metadata": {
+        "fileName": "Main.kt"
+      },
+      "delta": 5
+    },
+    {
+      "id": "eb74c07d-329e-4222-ac1f-6d364fa1b9d0",
+      "type": "coding",
+      "timestamp": 1710000000,
+      "project": "FakeIDE",
+      "metadata": {
+        "fileName": "Main.kt"
+      },
+      "delta": 5
+    },
+    {
+      "id": "21862dbc-3b02-4dbf-8316-f54629c7d194",
+      "type": "error",
+      "timestamp": 1710000000,
+      "project": "FakeIDE",
+      "metadata": {
+        "message": "NullPointerException"
+      },
+      "delta": -5
+    },
+    {
+      "id": "dab7bc5c-d45f-4ada-ba09-f778e4168522",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "2f15a088-f7e6-49b4-b714-1c086bffb684",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "e5488fda-06e1-432a-be2d-5141d7701f3a",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "265c8c7a-6830-4d69-9a13-519764c035a2",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "a9546d7c-6ee7-4377-a4c8-08c2a0e004df",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "9511f3a5-9c76-4319-9c71-ead669a9b4d2",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "c33ff72f-dc35-4f21-819d-9cf02e786a65",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "b3076c7e-213f-4fcf-b291-e3458c683905",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "e4f0bbc8-403f-4925-8bfe-b08289db19ef",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "d5f3a6a3-c305-49f0-94da-58477474dcfe",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "6520cabc-5523-470a-8879-dcbf49413b80",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "95fa1957-9528-425c-b8d3-3ebfd040fcf0",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "2d5ccd2e-6bdb-462c-9c7c-10455fb718c8",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "3aac8d15-5faa-4cda-b5f1-45998287de1a",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "593355f9-b579-484f-a05d-62f9f670fcfe",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "75f73007-59a1-4a28-9bb3-0a54c2a08b90",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.91
+      },
+      "delta": 6
+    },
+    {
+      "id": "4e57aee4-bcbd-4c00-8e8a-2852ae32133a",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.01
+      },
+      "delta": 6
+    },
+    {
+      "id": "5d47fba5-7750-4550-9cb8-3ae503eecdee",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.01
+      },
+      "delta": 6
+    },
+    {
+      "id": "efef61e4-e8b5-47bb-8129-e55819ac98a6",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.01
+      },
+      "delta": 6
+    },
+    {
+      "id": "25a93777-73b5-453e-a634-4128219fb7d5",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.01
+      },
+      "delta": 6
+    },
+    {
+      "id": "c3da6bc7-ca6b-4673-8f22-55df65224d4c",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.01
+      },
+      "delta": 6
+    },
+    {
+      "id": "e970d3d1-6f42-4535-92e5-1d386ecb54f8",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.01
+      },
+      "delta": 6
+    },
+    {
+      "id": "dcfe183e-2890-456a-a933-3df319678616",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.01
+      },
+      "delta": 6
+    },
+    {
+      "id": "5c863c2b-1723-4293-8480-749e038fd6f6",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.01
+      },
+      "delta": 6
+    },
+    {
+      "id": "e7c71fe8-80fc-4f7f-afb3-a403de34f291",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.01
+      },
+      "delta": 6
+    },
+    {
+      "id": "39bba8d5-1cef-484b-8907-bec47bfa897d",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.01
+      },
+      "delta": 6
+    },
+    {
+      "id": "b3e66d95-43ce-430f-a514-fdd62f88f8b6",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "79ce4d00-1c99-4b9c-b758-d29c42ba5a55",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.01
+      },
+      "delta": 6
+    },
+    {
+      "id": "a752154d-04ba-4bec-965b-4d0c4b539446",
+      "type": "commit",
+      "timestamp": 1710000100,
+      "project": "FakeIDE",
+      "metadata": {
+        "branch": "main"
+      },
+      "delta": 50
+    },
+    {
+      "id": "685ee0cf-befa-4405-9e7b-e3993a8e275f",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
+    },
+    {
+      "id": "487803b0-f02e-4d03-bc41-8f1e94aa3732",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
+    },
+    {
+      "id": "425a1580-fded-4f9a-b195-c799bba963ff",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
+    },
+    {
+      "id": "3bdc298f-ab8b-44f1-a1b8-e6c0c6b4377d",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
+    },
+    {
+      "id": "bcb4cdc0-0189-47c6-a1e0-172748e56495",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
+    },
+    {
+      "id": "e8935b17-654a-4a6f-b05e-f901cdf2b89f",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
+    },
+    {
+      "id": "57e0cb46-6a44-42b1-a54d-11218253f69d",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
+    },
+    {
+      "id": "53e7febe-b7db-403b-8a03-d318d785fd41",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
+    },
+    {
+      "id": "1a62b727-d8d1-4505-9b05-b2e3863af7fa",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
+    },
+    {
+      "id": "b56d3918-d2be-4891-a0c6-059bd7e99473",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
+    },
+    {
+      "id": "2f9bed16-c3a0-44a7-a6df-c4fe4a530393",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
+    },
+    {
+      "id": "116cca76-3644-4fa5-85ed-ff215a1afbc0",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
+    },
+    {
+      "id": "c58ce1da-5f03-4eff-b10e-8c12b652cc40",
+      "type": "camera_presence",
+      "timestamp": 1710000200,
+      "project": null,
+      "metadata": {
+        "present": true,
+        "eyesOnScreen": true,
+        "confidence": 0.98
+      },
+      "delta": 6
     }
   ],
   "inventory": [],
   "chatHistory": [
     {
-      "author": "ByteGoblin",
-      "text": "¿FakeIDE? Ya quiero ver ese bug fantasma. ¡Vamos!",
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "git history just got stronger",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "d5df2659-c94c-458a-ad18-93bf64589b77",
+      "timestamp": 1775921819380
+    },
+    {
+      "author": "WhatIsJava",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "un commit es guardar pero premium",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "67ed1127-f623-43d3-87bd-02a245bb741f",
+      "timestamp": 1775921820429
+    },
+    {
+      "author": "Don Sprint",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "acepto el commit, no el ritmo",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "b03a99a7-191d-41b7-bba0-c023dcfadef3",
+      "timestamp": 1775921820429
+    },
+    {
+      "author": "BugHunterQA",
+      "role": "detector_de_fallos",
+      "personaId": "qa_bughunter",
+      "text": "si no hay test, no hay paz",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "6624bc96-fc6c-4100-93c1-3e642636b5a6",
+      "timestamp": 1775921821558
+    },
+    {
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "git history just got stronger",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "8ae165a9-1e40-49fc-8a50-33aa5249d281",
+      "timestamp": 1775921821558
+    },
+    {
+      "author": "Don Sprint",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "acepto el commit, no el ritmo",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "27a79c6e-3576-4259-9fe8-de5413238149",
+      "timestamp": 1775921822091
+    },
+    {
+      "author": "WhatIsJava",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "un commit es guardar pero premium",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "fae24bd2-bb49-42f7-8678-9a5f2a9eec77",
+      "timestamp": 1775921822091
+    },
+    {
+      "author": "Don Sprint",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "bien, pero eso llegaba con retraso",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "a8056d3c-3d3c-4ae4-b6cb-ef9c3a8b8d5c",
+      "timestamp": 1775921822569
+    },
+    {
+      "author": "BugHunterQA",
+      "role": "detector_de_fallos",
+      "personaId": "qa_bughunter",
+      "text": "si no hay test, no hay paz",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "89e1c131-21e1-4009-ae30-977e446a2b83",
+      "timestamp": 1775921822569
+    },
+    {
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "ese commit merece clip",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "d4529f77-d333-42f9-a99b-fd41f28e1c96",
+      "timestamp": 1775921823269
+    },
+    {
+      "author": "WhatIsJava",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "eso ya significa que la app existe",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "2c1fbf50-582f-42b4-9936-b42791da37f3",
+      "timestamp": 1775921823269
+    },
+    {
+      "author": "Don Sprint",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "Diez commits seguidos, Don Sprint aprueba, pero no te duermas en el teclado.",
       "kind": "chat",
       "source": "openai",
-      "id": "b1e9dd7d-a2ab-4b11-a616-ae30de29f259",
-      "timestamp": 1775915235963
+      "id": "42fbb33f-45c9-4965-b7bc-6d236610a0dc",
+      "timestamp": 1775922086447
+    },
+    {
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "Diez commits y solo 45 viewers, bug en la popularidad evidente.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "cb3dd851-b328-428a-a373-ab43e5788304",
+      "timestamp": 1775922086447
+    },
+    {
+      "author": "Don Sprint",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "Bien, 49 ojos vigilando; que no se escape ni un bug, equipo.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "0b366600-c115-410e-900d-7818567705cf",
+      "timestamp": 1775922088909
+    },
+    {
+      "author": "BugHunterQA",
+      "role": "detector_de_fallos",
+      "personaId": "qa_bughunter",
+      "text": "Si un bug cae en producción y nadie lo ve, ¿hizo commit?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "c91eb5b5-6dc9-48b5-9b80-354c426ce493",
+      "timestamp": 1775922088910
+    },
+    {
+      "author": "Don Sprint",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "Diez commits seguidos, ¿sigo o vas a dormir ya?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "21343f85-c6f6-49a4-a337-8667689dd00a",
+      "timestamp": 1775922089312
+    },
+    {
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "Con 45 viewers ese commit ni lo ve ni el perro del streamer.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "353efe78-c301-440c-b299-81ec3d55de3b",
+      "timestamp": 1775922089312
+    },
+    {
+      "author": "WhatIsJava",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "¿Racha es tipo combo en videojuego o algo más de programar?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "a7ed9132-c3a1-4f0e-9194-401acd9c66a7",
+      "timestamp": 1775922091155
+    },
+    {
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "Pff, 11 rachas y apenas 48 viewers, nivel leyenda del aburrimiento.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "b518c4fe-1898-46cb-b79d-8cfa155e3b17",
+      "timestamp": 1775922091156
+    },
+    {
+      "author": "BugHunterQA",
+      "role": "detector_de_fallos",
+      "personaId": "qa_bughunter",
+      "text": "¿Y si la racha se rompe justo antes del commit, la lía parda.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "6140b775-66ff-44a2-8218-fdc18731deb8",
+      "timestamp": 1775922092920
+    },
+    {
+      "author": "WhatIsJava",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "¿Racha de 12? ¿Eso es como nivel experto en bugs o qué?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "7af6cd2d-525c-4d02-a9e6-7ce994d828ad",
+      "timestamp": 1775922092920
+    },
+    {
+      "author": "MamaNull",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ten cuidado con la cámara, cariño, que no te vea despeinada.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "ad3bdad6-7add-4f7f-acf7-531477a42152",
+      "timestamp": 1775922128738
+    },
+    {
+      "author": "MamaNull",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay, mi niño, ya apaga esa cámara y ve a comer algo, porfa.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "82318f24-943a-475c-9f22-ede56c573587",
+      "timestamp": 1775922135724
+    },
+    {
+      "author": "MamaNull",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay hijo, recuerda parpadear, ¡no queremos ojeras en el streaming!",
+      "kind": "chat",
+      "source": "openai",
+      "id": "c23e53bd-ca48-458c-91a6-7a4104c2bb9a",
+      "timestamp": 1775922138547
+    },
+    {
+      "author": "MadreStack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "¿Ya comiste? No me pongas nerviosa con esa racha, campeón.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "1d694bf1-73bf-4199-ac9a-57fa4f5548ad",
+      "timestamp": 1775922539562
+    },
+    {
+      "author": "TiaCookie",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "¿Seguro que tienes los ojos en la pantalla? Te vigilo, campeón.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "ed7c0cc2-1ff2-45f2-ad2e-cecf4d5e9207",
+      "timestamp": 1775922540896
+    },
+    {
+      "author": "AbuelaCompila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay, cariño, recuerda pararte y estirar, que mamá se preocupa mucho.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "897be9b2-ad47-4280-824f-a745c70e1957",
+      "timestamp": 1775922543220
+    },
+    {
+      "author": "Senora_Cookie",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Cariño, no olvides tomar agua y estirarte un ratito, porfa.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "c7f5f9b3-96a1-4740-86ca-0fe276fa4996",
+      "timestamp": 1775922544552
+    },
+    {
+      "author": "SenoraCompila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay, cariño, ¿comiste? No olvides cuidar esos ojos, que me preocupo.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "d64548fe-ac07-4696-8759-5c6e6e620272",
+      "timestamp": 1775922545884
+    },
+    {
+      "author": "MadreBuffer",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Hijo, deja la cámara y come algo más que pulgar, ¡que te veo!",
+      "kind": "chat",
+      "source": "openai",
+      "id": "e28cc72a-e5c4-45b7-9fca-84f82cdd690f",
+      "timestamp": 1775922547214
+    },
+    {
+      "author": "SenoraBuffer",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Cariño, apaga la cámara, que ni te veo ni me concentro, ¡buena racha!",
+      "kind": "chat",
+      "source": "openai",
+      "id": "d686a571-d898-494e-b165-b7b23cc1f79e",
+      "timestamp": 1775922548442
+    },
+    {
+      "author": "MadreStack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay hijo, apaga esa cámara y come algo, que te vas a enfermar.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "9bb95f3f-d062-4a3f-99d6-60b015214e7f",
+      "timestamp": 1775922549672
+    },
+    {
+      "author": "RatioZero33",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "Con esos números, hasta mi abuela te deja en ridículo.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "94f79ccd-31e8-4635-af87-b4607583c218",
+      "timestamp": 1775922555098
+    },
+    {
+      "author": "DeadlineTracker40",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "Con esa racha, FakeIDE arranca solo, no me falles ahora.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "19ee0282-e92b-47e6-8c90-11e55b29dc0d",
+      "timestamp": 1775922555098
+    },
+    {
+      "author": "AbuelaCompila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay cariño, ¡baja la puntuación y ve a almorzar ya!",
+      "kind": "chat",
+      "source": "openai",
+      "id": "3c66dfaf-49fd-4da0-b796-4c68d5c9fd97",
+      "timestamp": 1775922596276
+    },
+    {
+      "author": "TraceScope17",
+      "role": "detector_de_fallos",
+      "personaId": "qa_bughunter",
+      "text": "Con 72 viewers, ¿alguno ha probado romper el auto-completado con inputs rarísimos?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "27d86194-dfcf-4dc5-8e5b-07e2a0ca77d7",
+      "timestamp": 1775922600683
+    },
+    {
+      "author": "RoadmapOps73",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "782 sin bugs, 26 commits y 72 espectadores, ¿quién va a parar esto?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "8705adc6-d259-4b43-ad1c-9175a61c77cd",
+      "timestamp": 1775922600683
+    },
+    {
+      "author": "Mama_Compila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Hijo, recuerda comer y descansar un poco, el código puede esperar.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "b775f818-ac68-4485-869b-03b3c00b3e2e",
+      "timestamp": 1775922609577
+    },
+    {
+      "author": "TiaCompila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Hijo, apaga la cámara y toma un descanso, que te cuido yo.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "584f07cb-0495-47fa-9778-af33d0facb2e",
+      "timestamp": 1775922612648
+    },
+    {
+      "author": "Abuela_Stack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay, cariño, ¿ya comiste hoy o sólo miras la cámara?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "039209dc-1586-4245-9313-52f9ef412e5d",
+      "timestamp": 1775922613979
+    },
+    {
+      "author": "TiaCookie",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay, papi, ¡no olvides descansar esos ojitos entre códigos!",
+      "kind": "chat",
+      "source": "openai",
+      "id": "05de6465-f2f9-4c1e-8fa8-10a26df7571a",
+      "timestamp": 1775922615415
+    },
+    {
+      "author": "TiaNull",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "¡Oye, acuerda descansar un rato, no te olvides de comer!",
+      "kind": "chat",
+      "source": "openai",
+      "id": "4b3688fd-b99d-4b12-9b9a-95cf185a7863",
+      "timestamp": 1775922616750
+    },
+    {
+      "author": "Mama_Compila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Mijo, acuérdate de parpadear y tomar agua, no te me desmayes.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "6b150b7b-2be6-4852-be32-36afcf9df17e",
+      "timestamp": 1775922619819
+    },
+    {
+      "author": "MadreCookie",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "¿Ya comiste? No quiero que te dé hambre mientras programas, hijo.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "39db00f9-37a0-45c6-bb50-c30ce1f88025",
+      "timestamp": 1775922621277
+    },
+    {
+      "author": "AbuelaStack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Mijo, ¿ya comiste? No me hagas preocupar con tanta cámara y números.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "7a489c9c-a55b-468d-a59b-bf656f430fa1",
+      "timestamp": 1775922622887
+    },
+    {
+      "author": "Mama_Compila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Cariño, apaga esa cámara y come algo antes del siguiente nivel.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "2ff3197f-79ce-45ef-ac73-37f6f15daca8",
+      "timestamp": 1775922624321
+    },
+    {
+      "author": "Abuela_Stack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "¡Ay, mijo, no olvides parpadear y beber agua entre tanto código!",
+      "kind": "chat",
+      "source": "openai",
+      "id": "8b6e608e-38ea-4820-9fd0-675ecc150f92",
+      "timestamp": 1775922625857
+    },
+    {
+      "author": "Madre_Stack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay, mi amor, cuida esos ojos, que no sean pantalla solar.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "487438da-9486-41f0-98a9-c267d1b0b210",
+      "timestamp": 1775922627190
+    },
+    {
+      "author": "SenoraStack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay, hijo, deja el juego y come algo, que la fuerza no lo es todo.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "975b83be-8014-478a-a1a6-5473454b787d",
+      "timestamp": 1775922634767
+    },
+    {
+      "author": "Tia_Compila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Mija, no olvides parpadear y estirar esos dedos, que no eres robot.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "44ea0cab-219c-44c6-a891-d6d5cc089767",
+      "timestamp": 1775922638963
     }
   ],
-  "alertHistory": [],
-  "lastEventAt": 1710000000,
-  "lastEventType": "coding",
+  "alertHistory": [
+    {
+      "id": "ec6b72d3-2dad-467d-b6b6-7e4ed86eb8d0",
+      "kind": "system",
+      "text": "FakeIDE activado",
+      "timestamp": 1775917262708,
+      "metadata": {
+        "enabled": true
+      }
+    },
+    {
+      "id": "f3a9cddd-4110-41f1-98de-f09a2ac0b101",
+      "kind": "system",
+      "text": "FakeIDE activado",
+      "timestamp": 1775921480822,
+      "metadata": {
+        "enabled": true
+      }
+    },
+    {
+      "id": "7fe77a9a-f6c7-4b1c-bc65-49ed59b066f4",
+      "kind": "warning",
+      "text": "El chat detectó un error en directo",
+      "timestamp": 1775921746175,
+      "metadata": {}
+    },
+    {
+      "id": "7c141881-804a-4d96-8b57-8d2be4186725",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775921803521,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "0819b943-da7f-46de-85c8-251afbf7bae5",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775921817669,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "7e294c0c-dd66-435a-ba27-f6a05830842b",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775921818313,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "d9bcc68a-0ad2-4a20-9d70-0fc379fee166",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775921818883,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "907da9d3-45ff-4f46-b5a6-db925d33d443",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775921819380,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "c5eae973-72bc-4bcd-9841-2b42e5bbc7b5",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775921820429,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "77a99ca9-1491-4369-a53b-0165bbe55943",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775921821558,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "b2cca419-0b1d-4015-aaf6-766d393b334a",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775921822091,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "7bd8a3b0-3c63-4bb9-acde-6c81a0e94a7a",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775921822568,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "50d1834a-5645-4f55-bb68-78abc8ac3506",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775921823268,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "efdb0624-7a45-461b-909e-b1a11c0fec2a",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775922086446,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "07e98d84-cb86-41a5-ac53-9ddb0b04f026",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775922088909,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "016d6370-dc75-47cd-b7a5-03c4b8f25ebf",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775922089311,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "71520123-e080-419f-92c8-8e5a25ba2a9c",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775922091155,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "b1841ca4-be8a-49e0-a48b-1f1ad2cc922d",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775922092920,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "01f6ee0d-16a2-451e-b5e3-b3f72428b2bd",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775922555097,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    },
+    {
+      "id": "5238c5ba-cb90-4958-a409-a39628c80c47",
+      "kind": "subscription",
+      "text": "Nueva suscripción ficticia por hacer commit",
+      "timestamp": 1775922600682,
+      "metadata": {
+        "tier": "Tier 1"
+      }
+    }
+  ],
+  "lastEventAt": 1710000200,
+  "lastEventType": "camera_presence",
   "enabled": true
 }

@@ -3,7 +3,7 @@ import { NEGATIVE_STREAK_EVENTS, POSITIVE_STREAK_EVENTS } from "../constants.js"
 import { addRewardToInventory, getStateSnapshot, recordAlert, recordChatMessage, recordEvent, updateState } from "../store/state.js";
 import { persistState } from "./persistenceService.js";
 import { deriveAlertsForEvent } from "./alertService.js";
-import { generateMessage } from "./messageGenerator.js";
+import { generateMessages } from "./messageGenerator.js";
 import { computeNextScore, getPointsForEvent } from "./scoringService.js";
 import { simulateViewerCount } from "./viewerService.js";
 
@@ -32,6 +32,15 @@ function computeNextStreak(currentStreak, event) {
 export async function processEvent(event) {
   const currentState = getStateSnapshot();
   if (!currentState.enabled) {
+    const systemMessage = {
+      author: "FakeIDE",
+      role: "system",
+      personaId: "fakeide_system",
+      text: "Sistema apagado, evento ignorado",
+      kind: "system",
+      source: "backend",
+    };
+
     return {
       ignored: true,
       reason: "system_disabled",
@@ -39,12 +48,8 @@ export async function processEvent(event) {
       viewers: currentState.viewers,
       streak: currentState.streak,
       delta: 0,
-      message: {
-        author: "FakeIDE",
-        text: "Sistema apagado, evento ignorado",
-        kind: "system",
-        source: "backend",
-      },
+      message: systemMessage,
+      messages: [systemMessage],
       alerts: [],
       event: {
         type: event.type,
@@ -59,7 +64,8 @@ export async function processEvent(event) {
   const score = computeNextScore(currentState.score, event.type, event.metadata);
   const viewers = simulateViewerCount(currentState.viewers, event.type);
   const streak = computeNextStreak(currentState.streak, event);
-  const message = await generateMessage(event);
+  const messages = await generateMessages(event, currentState);
+  const message = messages[0];
   const alerts = deriveAlertsForEvent(event);
 
   updateState({
@@ -78,10 +84,12 @@ export async function processEvent(event) {
     metadata: event.metadata ?? {},
     delta,
   });
-  recordChatMessage({
-    ...message,
-    id: randomUUID(),
-    timestamp: Date.now(),
+  messages.forEach((chatMessage) => {
+    recordChatMessage({
+      ...chatMessage,
+      id: randomUUID(),
+      timestamp: Date.now(),
+    });
   });
   alerts.forEach((alert) => {
     recordAlert(alert);
@@ -94,6 +102,7 @@ export async function processEvent(event) {
     streak,
     delta,
     message,
+    messages,
     alerts,
     event: {
       type: event.type,

@@ -124,12 +124,112 @@ export const FALLBACK_MESSAGES = {
   ],
 };
 
-export const CHAT_AUTHORS = [
-  "ByteGoblin",
-  "NullPointerNina",
-  "StackTraceSam",
-  "RefactorRaccoon",
-  "ConsoleKnight",
+export const CHAT_PERSONAS = [
+  {
+    id: "boss_don_sprint",
+    role: "jefe",
+    style: "breve, exigente, productivo, ligeramente pasivo-agresivo",
+    reactsTo: ["idle", "commit", "focus_lost", "run", "function_complete"],
+    namePattern: {
+      prefixes: ["Don", "PM", "Deadline", "Sprint", "Roadmap"],
+      suffixes: ["Sprint", "Manager", "Tracker", "Boss", "Ops"],
+      numbers: true,
+    },
+    fallbackByEvent: {
+      commit: ["bien, pero eso llegaba con retraso", "acepto el commit, no el ritmo"],
+      idle: ["descansas o entregas, decide", "ese teclado no se paga solo"],
+    },
+  },
+  {
+    id: "mother_mamanull",
+    role: "madre",
+    style: "protectora, cariñosa, un poco insistente",
+    reactsTo: ["error", "idle", "coding", "camera_presence"],
+    namePattern: {
+      prefixes: ["Mama", "Tia", "Senora", "Madre", "Abuela"],
+      suffixes: ["Null", "Compila", "Stack", "Cookie", "Buffer"],
+      numbers: false,
+    },
+    fallbackByEvent: {
+      error: ["cariño, eso falló, tómate agua y sigue", "no pasa nada, pero descansa los ojos"],
+      idle: ["hijo, si te levantas avisa al chat", "lleva mucho rato sin moverse esa silla"],
+    },
+  },
+  {
+    id: "hater_lagzero",
+    role: "hater",
+    style: "sarcástico, crítico, seco",
+    reactsTo: ["error", "run", "commit", "coding"],
+    namePattern: {
+      prefixes: ["Lag", "Cry", "Salt", "Troll", "Ratio"],
+      suffixes: ["Zero", "Compiler", "Lord", "Byte", "404"],
+      numbers: true,
+    },
+    fallbackByEvent: {
+      run: ["a ver cuánto tarda en romperse", "run pulsado, confianza injustificada"],
+      error: ["eso explotó rapidísimo, impresionante", "ni el bug se creyó tu enfoque"],
+    },
+  },
+  {
+    id: "knowitall_semicolon",
+    role: "listillo",
+    style: "pedante, técnico, corrector",
+    reactsTo: ["coding", "docs_active", "error", "function_complete"],
+    namePattern: {
+      prefixes: ["Doctor", "Actually", "Pattern", "Type", "Lambda"],
+      suffixes: ["Semicolon", "Factory", "Guru", "Sensei", "Explains"],
+      numbers: false,
+    },
+    fallbackByEvent: {
+      coding: ["técnicamente eso se podía escribir mejor", "hay al menos dos patrones más elegantes"],
+      docs_active: ["por fin alguien lee la documentación", "leer docs evita barbaridades, normalmente"],
+    },
+  },
+  {
+    id: "qa_bughunter",
+    role: "detector_de_fallos",
+    style: "observador, metódico, obsesionado con edge cases",
+    reactsTo: ["error", "run", "commit", "function_complete"],
+    namePattern: {
+      prefixes: ["Bug", "EdgeCase", "QA", "Trace", "Assert"],
+      suffixes: ["Hunter", "Police", "Inspector", "Audit", "Scope"],
+      numbers: true,
+    },
+    fallbackByEvent: {
+      run: ["falta probar el caso borde obvio", "yo no confiaría sin tests"],
+      commit: ["si no hay test, no hay paz", "ese commit pide regresión completa"],
+    },
+  },
+  {
+    id: "noob_whatisjava",
+    role: "noob",
+    style: "inocente, confuso, curioso",
+    reactsTo: ["coding", "run", "error", "commit", "subscription"],
+    namePattern: {
+      prefixes: ["WhatIs", "Aprendiendo", "Click", "Noob", "Help"],
+      suffixes: ["Java", "Run", "Please", "123", "Dev"],
+      numbers: true,
+    },
+    fallbackByEvent: {
+      coding: ["eso son hackers o matemáticas", "programar siempre parece escribir hechizos"],
+      commit: ["un commit es guardar pero premium", "eso ya significa que la app existe"],
+    },
+  },
+  {
+    id: "chaos_gremlin",
+    role: "caotico",
+    style: "impredecible, exagerado, memeable",
+    reactsTo: ["bits", "subscription", "function_complete", "camera_presence", "run"],
+    namePattern: {
+      prefixes: ["Gremlin", "Chaos", "Raid", "Bit", "Clip"],
+      suffixes: ["404", "Storm", "Goblin", "Party", "Spam"],
+      numbers: true,
+    },
+    fallbackByEvent: {
+      bits: ["LLUVIA DE BITS DE CARTON", "esto merece una alarma de casino"],
+      subscription: ["sub ficticia, emoción auténtica", "alguien active los confetis baratos"],
+    },
+  },
 ];
 
 export const SUPPORTED_EVENT_TYPES = new Set([
