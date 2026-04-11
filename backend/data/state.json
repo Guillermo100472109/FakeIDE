@@ -1,8 +1,8 @@
 {
-  "score": 904,
-  "viewers": 89,
-  "streak": 39,
-  "totalEvents": 43,
+  "score": 45,
+  "viewers": 38,
+  "streak": 22,
+  "totalEvents": 30,
   "eventHistory": [
     {
       "id": "b19d06a5-b0a7-4369-a2f1-41ee12d27554",
@@ -15,507 +15,310 @@
       "delta": 5
     },
     {
-      "id": "7645dae0-8d51-469e-8f7e-59baa73464a2",
-      "type": "coding",
-      "timestamp": 1710000000,
+      "id": "990d8367-414a-498e-9e0d-b130e3b98434",
+      "type": "run",
+      "timestamp": 1710000001,
       "project": "FakeIDE",
-      "metadata": {
-        "fileName": "Main.kt"
-      },
-      "delta": 5
+      "metadata": {},
+      "delta": 20
     },
     {
-      "id": "eb74c07d-329e-4222-ac1f-6d364fa1b9d0",
-      "type": "coding",
-      "timestamp": 1710000000,
-      "project": "FakeIDE",
-      "metadata": {
-        "fileName": "Main.kt"
-      },
-      "delta": 5
-    },
-    {
-      "id": "21862dbc-3b02-4dbf-8316-f54629c7d194",
+      "id": "99bc5fed-0ac1-4690-8b87-27f20f6bebcf",
       "type": "error",
-      "timestamp": 1710000000,
-      "project": "FakeIDE",
+      "timestamp": 1710000002,
+      "project": null,
       "metadata": {
         "message": "NullPointerException"
       },
       "delta": -5
     },
     {
-      "id": "dab7bc5c-d45f-4ada-ba09-f778e4168522",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
-      "metadata": {
-        "branch": "main"
-      },
-      "delta": 50
+      "id": "9dd58414-e290-4957-90a1-8e88db9fbbd4",
+      "type": "coding",
+      "timestamp": 1710000000,
+      "project": null,
+      "metadata": {},
+      "delta": 5
     },
     {
-      "id": "2f15a088-f7e6-49b4-b714-1c086bffb684",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
-      "metadata": {
-        "branch": "main"
-      },
-      "delta": 50
+      "id": "46ddbca7-9157-4655-a91d-48f6391eb46f",
+      "type": "coding",
+      "timestamp": 1775917400123,
+      "project": null,
+      "metadata": {},
+      "delta": 5
     },
     {
-      "id": "e5488fda-06e1-432a-be2d-5141d7701f3a",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
-      "metadata": {
-        "branch": "main"
-      },
-      "delta": 50
+      "id": "47435547-4885-4fb4-929b-8d87d8cfa863",
+      "type": "idle",
+      "timestamp": 1775917460123,
+      "project": null,
+      "metadata": {},
+      "delta": -10
     },
     {
-      "id": "265c8c7a-6830-4d69-9a13-519764c035a2",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
+      "id": "13e96299-f170-400c-a2e9-5771adb594f3",
+      "type": "run",
+      "timestamp": 1775919037,
+      "project": "FakeIDE Frontend",
       "metadata": {
-        "branch": "main"
+        "source": "frontend-debug"
       },
-      "delta": 50
+      "delta": 20
     },
     {
-      "id": "a9546d7c-6ee7-4377-a4c8-08c2a0e004df",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
+      "id": "4c136021-0a20-4f38-8b24-d6ea4e82bf13",
+      "type": "error",
+      "timestamp": 1775919050,
+      "project": "FakeIDE Frontend",
       "metadata": {
-        "branch": "main"
+        "source": "frontend-debug"
       },
-      "delta": 50
+      "delta": -5
     },
     {
-      "id": "9511f3a5-9c76-4319-9c71-ead669a9b4d2",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
+      "id": "2e8d367c-bb7d-43bf-aa5c-63c3a3b2fada",
+      "type": "coding",
+      "timestamp": 1775919087,
+      "project": "FakeIDE Frontend",
       "metadata": {
-        "branch": "main"
+        "source": "frontend-debug"
       },
-      "delta": 50
+      "delta": 5
     },
     {
-      "id": "c33ff72f-dc35-4f21-819d-9cf02e786a65",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
+      "id": "43c74d6b-b06b-4b62-93f7-5fa6cfe28d1d",
+      "type": "coding",
+      "timestamp": 1775919088,
+      "project": "FakeIDE Frontend",
       "metadata": {
-        "branch": "main"
+        "source": "frontend-debug"
       },
-      "delta": 50
+      "delta": 5
     },
     {
-      "id": "b3076c7e-213f-4fcf-b291-e3458c683905",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
+      "id": "a9c21b8b-a54f-436c-9d43-c065d5257323",
+      "type": "coding",
+      "timestamp": 1775919089,
+      "project": "FakeIDE Frontend",
       "metadata": {
-        "branch": "main"
+        "source": "frontend-debug"
       },
-      "delta": 50
+      "delta": 5
     },
     {
-      "id": "e4f0bbc8-403f-4925-8bfe-b08289db19ef",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
+      "id": "271b792d-8344-46fe-a558-fdd7f1ce660c",
+      "type": "coding",
+      "timestamp": 1775919089,
+      "project": "FakeIDE Frontend",
       "metadata": {
-        "branch": "main"
+        "source": "frontend-debug"
       },
-      "delta": 50
+      "delta": 5
     },
     {
-      "id": "d5f3a6a3-c305-49f0-94da-58477474dcfe",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
+      "id": "ed6a88c7-fd6a-4015-b216-2a725944e25f",
+      "type": "coding",
+      "timestamp": 1775919089,
+      "project": "FakeIDE Frontend",
       "metadata": {
-        "branch": "main"
+        "source": "frontend-debug"
       },
-      "delta": 50
+      "delta": 5
     },
     {
-      "id": "6520cabc-5523-470a-8879-dcbf49413b80",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
+      "id": "2df15352-93cc-4c7d-b500-a89b75f50e77",
+      "type": "coding",
+      "timestamp": 1775919089,
+      "project": "FakeIDE Frontend",
       "metadata": {
-        "branch": "main"
+        "source": "frontend-debug"
       },
-      "delta": 50
+      "delta": 5
     },
     {
-      "id": "95fa1957-9528-425c-b8d3-3ebfd040fcf0",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
+      "id": "e59eeff0-a742-4c48-a632-33ac85785c2d",
+      "type": "coding",
+      "timestamp": 1775919089,
+      "project": "FakeIDE Frontend",
       "metadata": {
-        "branch": "main"
+        "source": "frontend-debug"
       },
-      "delta": 50
+      "delta": 5
     },
     {
-      "id": "2d5ccd2e-6bdb-462c-9c7c-10455fb718c8",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
+      "id": "b594a9a3-b426-42da-b3ca-3fc836a1a4b9",
+      "type": "coding",
+      "timestamp": 1775919090,
+      "project": "FakeIDE Frontend",
       "metadata": {
-        "branch": "main"
+        "source": "frontend-debug"
       },
-      "delta": 50
+      "delta": 5
     },
     {
-      "id": "3aac8d15-5faa-4cda-b5f1-45998287de1a",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
+      "id": "60133399-e0b5-4b4d-bd01-819d7ee736f0",
+      "type": "coding",
+      "timestamp": 1775919090,
+      "project": "FakeIDE Frontend",
       "metadata": {
-        "branch": "main"
+        "source": "frontend-debug"
       },
-      "delta": 50
+      "delta": 5
     },
     {
-      "id": "593355f9-b579-484f-a05d-62f9f670fcfe",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
+      "id": "195ce748-54ce-4c4f-9ac6-61bdfde686a1",
+      "type": "coding",
+      "timestamp": 1775919090,
+      "project": "FakeIDE Frontend",
       "metadata": {
-        "branch": "main"
+        "source": "frontend-debug"
       },
-      "delta": 50
+      "delta": 5
     },
     {
-      "id": "75f73007-59a1-4a28-9bb3-0a54c2a08b90",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
+      "id": "1dd39cb5-1de6-468a-83f4-129340e06c6e",
+      "type": "coding",
+      "timestamp": 1775919090,
+      "project": "FakeIDE Frontend",
+      "metadata": {
+        "source": "frontend-debug"
+      },
+      "delta": 5
+    },
+    {
+      "id": "da787c21-af65-4d15-af80-87a28ea5ebd4",
+      "type": "coding",
+      "timestamp": 1775919090,
+      "project": "FakeIDE Frontend",
+      "metadata": {
+        "source": "frontend-debug"
+      },
+      "delta": 5
+    },
+    {
+      "id": "1d25567b-b437-4f48-ac58-778fca23fb66",
+      "type": "coding",
+      "timestamp": 1775919090,
+      "project": "FakeIDE Frontend",
+      "metadata": {
+        "source": "frontend-debug"
+      },
+      "delta": 5
+    },
+    {
+      "id": "6268c161-d797-412b-b2c7-8c03fa68b6dd",
+      "type": "coding",
+      "timestamp": 1775919091,
+      "project": "FakeIDE Frontend",
+      "metadata": {
+        "source": "frontend-debug"
+      },
+      "delta": 5
+    },
+    {
+      "id": "285ac81e-e848-4b53-b952-d5c29ba37625",
+      "type": "coding",
+      "timestamp": 1775919091,
+      "project": "FakeIDE Frontend",
+      "metadata": {
+        "source": "frontend-debug"
+      },
+      "delta": 5
+    },
+    {
+      "id": "6c641360-a8d0-4efd-bc8c-cd64352929e7",
+      "type": "coding",
+      "timestamp": 1775919091,
+      "project": "FakeIDE Frontend",
+      "metadata": {
+        "source": "frontend-debug"
+      },
+      "delta": 5
+    },
+    {
+      "id": "20518c79-2eb6-4f67-a5f7-077bc2ebee56",
+      "type": "coding",
+      "timestamp": 1775919091,
+      "project": "FakeIDE Frontend",
+      "metadata": {
+        "source": "frontend-debug"
+      },
+      "delta": 5
+    },
+    {
+      "id": "7b6b3d59-d241-4151-a1bb-155f4d7270d6",
+      "type": "coding",
+      "timestamp": 1775919091,
+      "project": "FakeIDE Frontend",
+      "metadata": {
+        "source": "frontend-debug"
+      },
+      "delta": 5
+    },
+    {
+      "id": "10502a40-6bd5-41d7-bf1a-72a641663e58",
+      "type": "coding",
+      "timestamp": 1775919092,
+      "project": "FakeIDE Frontend",
+      "metadata": {
+        "source": "frontend-debug"
+      },
+      "delta": 5
+    },
+    {
+      "id": "62eecb2e-f357-4938-9b39-bda7f0c7d27b",
+      "type": "coding",
+      "timestamp": 1775919092,
+      "project": "FakeIDE Frontend",
+      "metadata": {
+        "source": "frontend-debug"
+      },
+      "delta": 5
+    },
+    {
+      "id": "81e0703a-8126-4c21-9bda-c16d46412844",
+      "type": "coding",
+      "timestamp": 1775919092,
+      "project": "FakeIDE Frontend",
+      "metadata": {
+        "source": "frontend-debug"
+      },
+      "delta": 5
+    },
+    {
+      "id": "13ae5ff2-4a8c-49d6-813b-580070d669ed",
+      "type": "coding",
+      "timestamp": 1775919092,
+      "project": "FakeIDE Frontend",
+      "metadata": {
+        "source": "frontend-debug"
+      },
+      "delta": 5
+    },
+    {
+      "id": "98e25b15-051f-4518-a448-bda342e8264c",
+      "type": "redeem_reward",
+      "timestamp": 1775919099,
       "project": null,
       "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.91
+        "rewardId": "neon_cursor",
+        "rewardName": "Neon Cursor",
+        "cost": 100
       },
-      "delta": 6
-    },
-    {
-      "id": "4e57aee4-bcbd-4c00-8e8a-2852ae32133a",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.01
-      },
-      "delta": 6
-    },
-    {
-      "id": "5d47fba5-7750-4550-9cb8-3ae503eecdee",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.01
-      },
-      "delta": 6
-    },
-    {
-      "id": "efef61e4-e8b5-47bb-8129-e55819ac98a6",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.01
-      },
-      "delta": 6
-    },
-    {
-      "id": "25a93777-73b5-453e-a634-4128219fb7d5",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.01
-      },
-      "delta": 6
-    },
-    {
-      "id": "c3da6bc7-ca6b-4673-8f22-55df65224d4c",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.01
-      },
-      "delta": 6
-    },
-    {
-      "id": "e970d3d1-6f42-4535-92e5-1d386ecb54f8",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.01
-      },
-      "delta": 6
-    },
-    {
-      "id": "dcfe183e-2890-456a-a933-3df319678616",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.01
-      },
-      "delta": 6
-    },
-    {
-      "id": "5c863c2b-1723-4293-8480-749e038fd6f6",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.01
-      },
-      "delta": 6
-    },
-    {
-      "id": "e7c71fe8-80fc-4f7f-afb3-a403de34f291",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.01
-      },
-      "delta": 6
-    },
-    {
-      "id": "39bba8d5-1cef-484b-8907-bec47bfa897d",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.01
-      },
-      "delta": 6
-    },
-    {
-      "id": "b3e66d95-43ce-430f-a514-fdd62f88f8b6",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
-      "metadata": {
-        "branch": "main"
-      },
-      "delta": 50
-    },
-    {
-      "id": "79ce4d00-1c99-4b9c-b758-d29c42ba5a55",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.01
-      },
-      "delta": 6
-    },
-    {
-      "id": "a752154d-04ba-4bec-965b-4d0c4b539446",
-      "type": "commit",
-      "timestamp": 1710000100,
-      "project": "FakeIDE",
-      "metadata": {
-        "branch": "main"
-      },
-      "delta": 50
-    },
-    {
-      "id": "685ee0cf-befa-4405-9e7b-e3993a8e275f",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
-    },
-    {
-      "id": "487803b0-f02e-4d03-bc41-8f1e94aa3732",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
-    },
-    {
-      "id": "425a1580-fded-4f9a-b195-c799bba963ff",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
-    },
-    {
-      "id": "3bdc298f-ab8b-44f1-a1b8-e6c0c6b4377d",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
-    },
-    {
-      "id": "bcb4cdc0-0189-47c6-a1e0-172748e56495",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
-    },
-    {
-      "id": "e8935b17-654a-4a6f-b05e-f901cdf2b89f",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
-    },
-    {
-      "id": "57e0cb46-6a44-42b1-a54d-11218253f69d",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
-    },
-    {
-      "id": "53e7febe-b7db-403b-8a03-d318d785fd41",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
-    },
-    {
-      "id": "1a62b727-d8d1-4505-9b05-b2e3863af7fa",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
-    },
-    {
-      "id": "b56d3918-d2be-4891-a0c6-059bd7e99473",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
-    },
-    {
-      "id": "2f9bed16-c3a0-44a7-a6df-c4fe4a530393",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
-    },
-    {
-      "id": "116cca76-3644-4fa5-85ed-ff215a1afbc0",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
-    },
-    {
-      "id": "c58ce1da-5f03-4eff-b10e-8c12b652cc40",
-      "type": "camera_presence",
-      "timestamp": 1710000200,
-      "project": null,
-      "metadata": {
-        "present": true,
-        "eyesOnScreen": true,
-        "confidence": 0.98
-      },
-      "delta": 6
+      "delta": -100
     }
   ],
-  "inventory": [],
+  "inventory": [
+    {
+      "id": "neon_cursor",
+      "name": "Neon Cursor",
+      "cost": 100,
+      "type": "cosmetic",
+      "description": "Cambia el cursor del IDE por uno con estilo neón.",
+      "purchasedAt": 1775919099984
+    }
+  ],
   "chatHistory": [
     {
       "author": "LagZero",
@@ -904,301 +707,269 @@
       "text": "Hijo, apaga la cámara y toma un descanso, que te cuido yo.",
       "kind": "chat",
       "source": "openai",
-      "id": "584f07cb-0495-47fa-9778-af33d0facb2e",
-      "timestamp": 1775922612648
+      "id": "b1e9dd7d-a2ab-4b11-a616-ae30de29f259",
+      "timestamp": 1775915235963
     },
     {
-      "author": "Abuela_Stack",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Ay, cariño, ¿ya comiste hoy o sólo miras la cámara?",
+      "author": "ConsoleKnight",
+      "text": "momento de la verdad",
       "kind": "chat",
-      "source": "openai",
-      "id": "039209dc-1586-4245-9313-52f9ef412e5d",
-      "timestamp": 1775922613979
+      "source": "fallback",
+      "id": "e111a959-810a-433b-b8a0-deadaa2844fd",
+      "timestamp": 1775917317193
     },
     {
-      "author": "TiaCookie",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Ay, papi, ¡no olvides descansar esos ojitos entre códigos!",
+      "author": "NullPointerNina",
+      "text": "F en el chat",
       "kind": "chat",
-      "source": "openai",
-      "id": "05de6465-f2f9-4c1e-8fa8-10a26df7571a",
-      "timestamp": 1775922615415
+      "source": "fallback",
+      "id": "94186450-06e7-4910-8201-23feab7d7a56",
+      "timestamp": 1775917322144
     },
     {
-      "author": "TiaNull",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "¡Oye, acuerda descansar un rato, no te olvides de comer!",
+      "author": "StackTraceSam",
+      "text": "clean code arc unlocked",
       "kind": "chat",
-      "source": "openai",
-      "id": "4b3688fd-b99d-4b12-9b9a-95cf185a7863",
-      "timestamp": 1775922616750
+      "source": "fallback",
+      "id": "3b6635e1-b14f-43e9-ae21-03236df31fdf",
+      "timestamp": 1775917324729
     },
     {
-      "author": "Mama_Compila",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Mijo, acuérdate de parpadear y tomar agua, no te me desmayes.",
+      "author": "ConsoleKnight",
+      "text": "chat huele productividad",
       "kind": "chat",
-      "source": "openai",
-      "id": "6b150b7b-2be6-4852-be32-36afcf9df17e",
-      "timestamp": 1775922619819
+      "source": "fallback",
+      "id": "4f1bf2be-88a9-4cf7-bcbd-be5a4c9ea073",
+      "timestamp": 1775917359498
     },
     {
-      "author": "MadreCookie",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "¿Ya comiste? No quiero que te dé hambre mientras programas, hijo.",
+      "author": "StackTraceSam",
+      "text": "streamer afk, repo en pausa",
       "kind": "chat",
-      "source": "openai",
-      "id": "39db00f9-37a0-45c6-bb50-c30ce1f88025",
-      "timestamp": 1775922621277
+      "source": "fallback",
+      "id": "1a2aa04e-d310-4ebc-a6a8-0020e855f95a",
+      "timestamp": 1775917361431
     },
     {
-      "author": "AbuelaStack",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Mijo, ¿ya comiste? No me hagas preocupar con tanta cámara y números.",
+      "author": "ByteGoblin",
+      "text": "momento de la verdad",
       "kind": "chat",
-      "source": "openai",
-      "id": "7a489c9c-a55b-468d-a59b-bf656f430fa1",
-      "timestamp": 1775922622887
+      "source": "fallback",
+      "id": "aa8b4bbe-770d-46e6-bb09-568b3606197c",
+      "timestamp": 1775919037456
     },
     {
-      "author": "Mama_Compila",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Cariño, apaga esa cámara y come algo antes del siguiente nivel.",
+      "author": "ByteGoblin",
+      "text": "stack trace jumpscare",
       "kind": "chat",
-      "source": "openai",
-      "id": "2ff3197f-79ce-45ef-ac73-37f6f15daca8",
-      "timestamp": 1775922624321
+      "source": "fallback",
+      "id": "dd1c8d43-4f6b-42f3-9b6f-c97ce8e737c5",
+      "timestamp": 1775919050710
     },
     {
-      "author": "Abuela_Stack",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "¡Ay, mijo, no olvides parpadear y beber agua entre tanto código!",
+      "author": "StackTraceSam",
+      "text": "chat huele productividad",
       "kind": "chat",
-      "source": "openai",
-      "id": "8b6e608e-38ea-4820-9fd0-675ecc150f92",
-      "timestamp": 1775922625857
+      "source": "fallback",
+      "id": "e131232e-edf5-4bc7-9239-3733409888e7",
+      "timestamp": 1775919087600
     },
     {
-      "author": "Madre_Stack",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Ay, mi amor, cuida esos ojos, que no sean pantalla solar.",
+      "author": "NullPointerNina",
+      "text": "clean code arc unlocked",
       "kind": "chat",
-      "source": "openai",
-      "id": "487438da-9486-41f0-98a9-c267d1b0b210",
-      "timestamp": 1775922627190
+      "source": "fallback",
+      "id": "69bf9099-d81b-4fa6-8807-c1c8433710b9",
+      "timestamp": 1775919088526
     },
     {
-      "author": "SenoraStack",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Ay, hijo, deja el juego y come algo, que la fuerza no lo es todo.",
+      "author": "ByteGoblin",
+      "text": "clean code arc unlocked",
       "kind": "chat",
-      "source": "openai",
-      "id": "975b83be-8014-478a-a1a6-5473454b787d",
-      "timestamp": 1775922634767
+      "source": "fallback",
+      "id": "255d35e1-039a-4355-ba6f-e02954a96ff2",
+      "timestamp": 1775919089116
     },
     {
-      "author": "Tia_Compila",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Mija, no olvides parpadear y estirar esos dedos, que no eres robot.",
+      "author": "RefactorRaccoon",
+      "text": "chat huele productividad",
       "kind": "chat",
-      "source": "openai",
-      "id": "44ea0cab-219c-44c6-a891-d6d5cc089767",
-      "timestamp": 1775922638963
+      "source": "fallback",
+      "id": "52a02064-b3c3-4d05-9167-89e20444f203",
+      "timestamp": 1775919089380
+    },
+    {
+      "author": "StackTraceSam",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "950d2d47-0f66-4de6-a829-059dd9645999",
+      "timestamp": 1775919089588
+    },
+    {
+      "author": "RefactorRaccoon",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "b7da19e1-a83c-4fb4-b1b6-d776caf3aa91",
+      "timestamp": 1775919089786
+    },
+    {
+      "author": "ByteGoblin",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "235faedd-c7ec-4698-be69-e6c6eb376c75",
+      "timestamp": 1775919089949
+    },
+    {
+      "author": "RefactorRaccoon",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "21875108-3bd6-4282-9d3d-5888576dba1e",
+      "timestamp": 1775919090132
+    },
+    {
+      "author": "ConsoleKnight",
+      "text": "chat huele productividad",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "d43d7b9b-876c-4a86-a454-7bedd4405657",
+      "timestamp": 1775919090310
+    },
+    {
+      "author": "ByteGoblin",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "32fcda29-41d2-4fcb-9eb4-06b284970d29",
+      "timestamp": 1775919090485
+    },
+    {
+      "author": "StackTraceSam",
+      "text": "chat huele productividad",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "91cf5f04-fc05-4f2c-9f8f-091f6585b2c5",
+      "timestamp": 1775919090656
+    },
+    {
+      "author": "ByteGoblin",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "996366e9-a609-42da-9ec9-c553788812ea",
+      "timestamp": 1775919090840
+    },
+    {
+      "author": "ByteGoblin",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "23eca2d0-ae36-4ade-9b20-1080c5b4e9a4",
+      "timestamp": 1775919091001
+    },
+    {
+      "author": "NullPointerNina",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "e350209d-11a5-4162-8c60-e61bf967913b",
+      "timestamp": 1775919091179
+    },
+    {
+      "author": "StackTraceSam",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "1311031b-48af-40c8-86be-c09786a9f14f",
+      "timestamp": 1775919091341
+    },
+    {
+      "author": "StackTraceSam",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "2352bd0c-f476-4f2d-bd73-e5ba2b54fe88",
+      "timestamp": 1775919091517
+    },
+    {
+      "author": "ConsoleKnight",
+      "text": "chat huele productividad",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "26ca2391-b862-4b25-b656-3ba3184107df",
+      "timestamp": 1775919091679
+    },
+    {
+      "author": "RefactorRaccoon",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "f9b10aaf-9219-40ef-ad2b-3bf7d5d51e40",
+      "timestamp": 1775919091850
+    },
+    {
+      "author": "StackTraceSam",
+      "text": "chat huele productividad",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "fbc0d3aa-2431-4ff1-bf09-d607c533b924",
+      "timestamp": 1775919092012
+    },
+    {
+      "author": "NullPointerNina",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "c7fa1b8f-3a88-435f-b256-067193ae17f5",
+      "timestamp": 1775919092174
+    },
+    {
+      "author": "NullPointerNina",
+      "text": "chat huele productividad",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "c5fa69ee-a576-4f78-855a-995e44fd712d",
+      "timestamp": 1775919092328
+    },
+    {
+      "author": "RefactorRaccoon",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "6a20d8d9-7a49-482c-a079-1ae7ea48d9c0",
+      "timestamp": 1775919092497
     }
   ],
   "alertHistory": [
     {
-      "id": "ec6b72d3-2dad-467d-b6b6-7e4ed86eb8d0",
-      "kind": "system",
-      "text": "FakeIDE activado",
-      "timestamp": 1775917262708,
-      "metadata": {
-        "enabled": true
-      }
-    },
-    {
-      "id": "f3a9cddd-4110-41f1-98de-f09a2ac0b101",
-      "kind": "system",
-      "text": "FakeIDE activado",
-      "timestamp": 1775921480822,
-      "metadata": {
-        "enabled": true
-      }
-    },
-    {
-      "id": "7fe77a9a-f6c7-4b1c-bc65-49ed59b066f4",
+      "id": "9054ac4f-a869-454f-b957-b3b68bb41f4e",
       "kind": "warning",
       "text": "El chat detectó un error en directo",
-      "timestamp": 1775921746175,
+      "timestamp": 1775917322144,
       "metadata": {}
     },
     {
-      "id": "7c141881-804a-4d96-8b57-8d2be4186725",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775921803521,
-      "metadata": {
-        "tier": "Tier 1"
-      }
+      "id": "77f059d5-efc2-46c9-932d-708fe48bb927",
+      "kind": "warning",
+      "text": "El chat detectó un error en directo",
+      "timestamp": 1775919050710,
+      "metadata": {}
     },
     {
-      "id": "0819b943-da7f-46de-85c8-251afbf7bae5",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775921817669,
+      "id": "8a6301df-0515-4f1e-bc29-0c5b8bfb9bfe",
+      "kind": "reward",
+      "text": "Canjeado: Neon Cursor",
+      "timestamp": 1775919099984,
       "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "7e294c0c-dd66-435a-ba27-f6a05830842b",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775921818313,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "d9bcc68a-0ad2-4a20-9d70-0fc379fee166",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775921818883,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "907da9d3-45ff-4f46-b5a6-db925d33d443",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775921819380,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "c5eae973-72bc-4bcd-9841-2b42e5bbc7b5",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775921820429,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "77a99ca9-1491-4369-a53b-0165bbe55943",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775921821558,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "b2cca419-0b1d-4015-aaf6-766d393b334a",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775921822091,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "7bd8a3b0-3c63-4bb9-acde-6c81a0e94a7a",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775921822568,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "50d1834a-5645-4f55-bb68-78abc8ac3506",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775921823268,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "efdb0624-7a45-461b-909e-b1a11c0fec2a",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775922086446,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "07e98d84-cb86-41a5-ac53-9ddb0b04f026",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775922088909,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "016d6370-dc75-47cd-b7a5-03c4b8f25ebf",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775922089311,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "71520123-e080-419f-92c8-8e5a25ba2a9c",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775922091155,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "b1841ca4-be8a-49e0-a48b-1f1ad2cc922d",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775922092920,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "01f6ee0d-16a2-451e-b5e3-b3f72428b2bd",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775922555097,
-      "metadata": {
-        "tier": "Tier 1"
-      }
-    },
-    {
-      "id": "5238c5ba-cb90-4958-a409-a39628c80c47",
-      "kind": "subscription",
-      "text": "Nueva suscripción ficticia por hacer commit",
-      "timestamp": 1775922600682,
-      "metadata": {
-        "tier": "Tier 1"
+        "rewardId": "neon_cursor",
+        "cost": 100
       }
     }
   ],
-  "lastEventAt": 1710000200,
-  "lastEventType": "camera_presence",
+  "lastEventAt": 1775919092,
+  "lastEventType": "coding",
   "enabled": true
 }
