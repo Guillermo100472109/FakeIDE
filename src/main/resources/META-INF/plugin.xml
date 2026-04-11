@@ -1,15 +1,15 @@
-<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <id>com.github.guillermo100472109.fakeide</id>
     <name>FakeIDE</name>
-    <vendor>guillermo100472109</vendor>
+    <vendor>Guillermo</vendor>
+
+    <description><![CDATA[
+        Plugin de integración para Streamer. Captura eventos de escritura (coding), ejecución (run) e inactividad (idle).
+    ]]></description>
 
     <depends>com.intellij.modules.platform</depends>
 
-    <resource-bundle>messages.MyBundle</resource-bundle>
-
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.guillermo100472109.fakeide.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.guillermo100472109.fakeide.startup.MyProjectActivity" />
+        <postStartupActivity implementation="com.github.guillermo100472109.fakeide.PluginStartupActivity"/>
     </extensions>
 </idea-plugin>
