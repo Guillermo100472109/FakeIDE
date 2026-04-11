@@ -1,0 +1,62 @@
+export function createDefaultState() {
+  return {
+    score: 0,
+    viewers: 7,
+    streak: 0,
+    totalEvents: 0,
+    eventHistory: [],
+    inventory: [],
+    chatHistory: [],
+    alertHistory: [],
+    lastEventAt: null,
+    lastEventType: null,
+    enabled: true,
+  };
+}
+
+const state = createDefaultState();
+
+function cloneValue(value) {
+  return JSON.parse(JSON.stringify(value));
+}
+
+export function replaceState(nextState) {
+  Object.keys(state).forEach((key) => {
+    delete state[key];
+  });
+  Object.assign(state, createDefaultState(), cloneValue(nextState));
+  return getStateSnapshot();
+}
+
+function trimHistory(items, maxSize) {
+  return items.slice(-maxSize);
+}
+
+export function recordChatMessage(message) {
+  state.chatHistory = trimHistory([...state.chatHistory, cloneValue(message)], 50);
+  return getStateSnapshot();
+}
+
+export function recordAlert(alert) {
+  state.alertHistory = trimHistory([...state.alertHistory, cloneValue(alert)], 30);
+  return getStateSnapshot();
+}
+
+export function addRewardToInventory(reward) {
+  state.inventory = trimHistory([...state.inventory, cloneValue(reward)], 50);
+  return getStateSnapshot();
+}
+
+export function recordEvent(event) {
+  state.eventHistory = trimHistory([...state.eventHistory, cloneValue(event)], 100);
+  return getStateSnapshot();
+}
+
+export function getStateSnapshot() {
+  return cloneValue(state);
+}
+
+export function updateState(patch) {
+  Object.assign(state, cloneValue(patch));
+  return getStateSnapshot();
+}

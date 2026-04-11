@@ -1,52 +1,212 @@
 # FakeIDE
 
-![Build](https://github.com/Guillermo100472109/FakeIDE/workflows/Build/badge.svg)
-[![Version](https://img.shields.io/jetbrains/plugin/v/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
-[![Downloads](https://img.shields.io/jetbrains/plugin/d/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
-
-## Template ToDo list
-- [x] Create a new [IntelliJ Platform Plugin Template][template] project.
-- [ ] Get familiar with the [template documentation][template].
-- [ ] Adjust the [pluginGroup](./gradle.properties) and [pluginName](./gradle.properties), as well as the [id](./src/main/resources/META-INF/plugin.xml) and [sources package](./src/main/kotlin).
-- [ ] Adjust the plugin description in `README` (see [Tips][docs:plugin-description])
-- [ ] Review the [Legal Agreements](https://plugins.jetbrains.com/docs/marketplace/legal-agreements.html?from=IJPluginTemplate).
-- [ ] [Publish a plugin manually](https://plugins.jetbrains.com/docs/intellij/publishing-plugin.html?from=IJPluginTemplate) for the first time.
-- [ ] Set the `MARKETPLACE_ID` in the above README badges. You can obtain it once the plugin is published to JetBrains Marketplace.
-- [ ] Set the [Plugin Signing](https://plugins.jetbrains.com/docs/intellij/plugin-signing.html?from=IJPluginTemplate) related [secrets](https://github.com/JetBrains/intellij-platform-plugin-template#environment-variables).
-- [ ] Set the [Deployment Token](https://plugins.jetbrains.com/docs/marketplace/plugin-upload.html?from=IJPluginTemplate).
-- [ ] Click the <kbd>Watch</kbd> button on the top of the [IntelliJ Platform Plugin Template][template] to be notified about releases containing new features and fixes.
-- [ ] Configure the [CODECOV_TOKEN](https://docs.codecov.com/docs/quick-start) secret for automated test coverage reports on PRs
+FakeIDE es un proyecto distribuido para simular una experiencia de streaming mientras programas.
 
 <!-- Plugin description -->
-This Fancy IntelliJ Platform Plugin is going to be your implementation of the brilliant ideas that you have.
-
-This specific section is a source for the [plugin.xml](/src/main/resources/META-INF/plugin.xml) file which will be extracted by the [Gradle](/build.gradle.kts) during the build process.
-
-To keep everything working, do not remove `<!-- ... -->` sections. 
+Plugin JetBrains + backend en tiempo real + frontend web para convertir eventos de desarrollo en chat ficticio, puntuación y métricas de audiencia.
 <!-- Plugin description end -->
 
-## Installation
+## Estructura
 
-- Using the IDE built-in plugin system:
+- `src/`: plugin JetBrains basado en IntelliJ Platform.
+- `backend/`: servidor Node.js con Express + Socket.IO.
+- `docs/`: contratos de integración para el equipo.
 
-  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "FakeIDE"</kbd> >
-  <kbd>Install</kbd>
+## Backend MVP
 
-- Using JetBrains Marketplace:
+La base del backend incluye:
 
-  Go to [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID) and install it by clicking the <kbd>Install to ...</kbd> button in case your IDE is running.
+- `POST /event` para recibir eventos del plugin
+- `GET /health` para comprobar estado
+- `GET /state` para sincronizar frontend
+- `GET /rewards` para listar cosméticos/recompensas
+- `POST /rewards/redeem` para canjear puntos
+- `GET /history/events`, `GET /history/chat`, `GET /history/alerts`
+- `GET /system/status` y `POST /system/toggle`
+- `Socket.IO` para emitir `stream:update`
+- `Socket.IO` para emitir `state:sync`
+- sistema de puntuación en memoria
+- persistencia simple en JSON
+- viewers simulados
+- sistema de rachas
+- historial de chat y alertas
+- inventario de recompensas
+- generación de mensaje con OpenAI o fallback local
 
-  You can also download the [latest release](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID/versions) from JetBrains Marketplace and install it manually using
-  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
+### Eventos soportados
 
-- Manually:
+- `coding`
+- `idle`
+- `run`
+- `error`
+- `commit`
+- `focus_gain`
+- `focus_lost`
+- `function_complete`
+- `docs_active`
+- `camera_presence`
+- `subscription`
+- `bits`
 
-  Download the [latest release](https://github.com/Guillermo100472109/FakeIDE/releases/latest) and install it manually using
-  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
+### Payload de entrada
 
+```json
+{
+  "type": "coding",
+  "timestamp": 1710000000,
+  "project": "FakeIDE",
+  "metadata": {
+    "fileName": "Main.kt"
+  }
+}
+```
 
----
-Plugin based on the [IntelliJ Platform Plugin Template][template].
+Ejemplos adicionales:
 
-[template]: https://github.com/JetBrains/intellij-platform-plugin-template
-[docs:plugin-description]: https://plugins.jetbrains.com/docs/intellij/plugin-user-experience.html#plugin-description-and-presentation
+```json
+{
+  "type": "camera_presence",
+  "timestamp": 1710000100,
+  "metadata": {
+    "present": true,
+    "eyesOnScreen": true,
+    "confidence": 0.91
+  }
+}
+```
+
+```json
+{
+  "type": "function_complete",
+  "timestamp": 1710000200,
+  "project": "FakeIDE",
+  "metadata": {
+    "functionName": "processEvent"
+  }
+}
+```
+
+### Evento Socket.IO de salida
+
+```json
+{
+  "score": 25,
+  "viewers": 14,
+  "delta": 5,
+  "streak": 3,
+  "message": {
+    "author": "ByteGoblin",
+    "text": "clean code arc unlocked",
+    "kind": "chat",
+    "source": "fallback"
+  },
+  "alerts": [],
+  "event": {
+    "type": "coding",
+    "timestamp": 1710000000,
+    "project": "FakeIDE",
+    "metadata": {
+      "fileName": "Main.kt"
+    }
+  }
+}
+```
+
+### Estado completo
+
+`GET /state`
+
+```json
+{
+  "ok": true,
+  "state": {
+    "score": 125,
+    "viewers": 18,
+    "streak": 6,
+    "totalEvents": 12,
+    "eventHistory": [],
+    "inventory": [],
+    "chatHistory": [],
+    "alertHistory": [],
+    "lastEventAt": 1710000200,
+    "lastEventType": "function_complete",
+    "enabled": true
+  }
+}
+```
+
+### Recompensas
+
+`GET /rewards`
+
+`POST /rewards/redeem`
+
+```json
+{
+  "rewardId": "neon_cursor"
+}
+```
+
+### Sistema ON/OFF
+
+`GET /system/status`
+
+`POST /system/toggle`
+
+```json
+{
+  "enabled": true
+}
+```
+
+Si `enabled` es `false`, el backend ignora eventos entrantes sin romper la integración.
+
+### Historial
+
+- `GET /history/events?limit=20`
+- `GET /history/chat?limit=20`
+- `GET /history/alerts?limit=20`
+
+## Arranque del backend
+
+```bash
+cd backend
+cp .env.example .env
+npm install
+npm run dev
+npm test
+```
+
+Si configuras `OPENAI_API_KEY`, intentará generar mensajes con OpenAI. Si no, usará mensajes fallback.
+
+## Prueba rápida
+
+```bash
+curl -X POST http://localhost:3000/event \
+  -H "Content-Type: application/json" \
+  -d '{"type":"coding","timestamp":1710000000,"project":"FakeIDE","metadata":{"fileName":"Main.kt"}}'
+```
+
+```bash
+curl http://localhost:3000/state
+```
+
+```bash
+curl http://localhost:3000/rewards
+```
+
+```bash
+curl -X POST http://localhost:3000/system/toggle \
+  -H "Content-Type: application/json" \
+  -d '{"enabled":true}'
+```
+
+## Siguiente integración
+
+- El plugin debe enviar eventos HTTP a `POST /event`.
+- El frontend debe escuchar `stream:update` y `state:sync`.
+- La web de cámara puede enviar `camera_presence`.
+- La tienda del frontend debe usar `GET /rewards` y `POST /rewards/redeem`.
+- El botón ON/OFF del plugin o frontend debe usar `POST /system/toggle`.
+- El frontend puede hidratar chat y alertas con `/history/chat` y `/history/alerts`.
+- Los contratos de integración están resumidos en `docs/integration-contracts.md`.
