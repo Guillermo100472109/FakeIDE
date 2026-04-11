@@ -11,5 +11,10 @@
 
     <extensions defaultExtensionNs="com.intellij">
         <postStartupActivity implementation="com.github.guillermo100472109.fakeide.PluginStartupActivity"/>
+
+        <toolWindow id="Streamer Status"
+                    anchor="right"
+                    icon="AllIcons.General.Web"
+                    factoryClass="com.github.guillermo100472109.fakeide.StreamerToolWindowFactory"/>
     </extensions>
 </idea-plugin>

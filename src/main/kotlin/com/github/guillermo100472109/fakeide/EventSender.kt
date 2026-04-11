@@ -22,10 +22,12 @@ object EventSender {
     private const val CODING_THROTTLE_MS = 2000
 
     var lastActivityTime = System.currentTimeMillis()
+    var currentState = "Inactivo (Esperando...)"
 
     fun sendEvent(eventType: String) {
         val currentTime = System.currentTimeMillis()
         lastActivityTime = currentTime
+        currentState = eventType
 
         if (eventType == "coding") {
             if (currentTime - lastCodingEventTime < CODING_THROTTLE_MS) {
