@@ -4,13 +4,12 @@ import com.intellij.execution.ExecutionManager
 import com.intellij.openapi.editor.EditorFactory
 import com.intellij.openapi.project.Project
 import com.intellij.openapi.startup.ProjectActivity
-import com.intellij.openapi.diagnostic.Logger // <-- Importar el Logger
+import com.intellij.openapi.diagnostic.Logger
 import java.util.*
 import kotlin.concurrent.timerTask
 
 class PluginStartupActivity : ProjectActivity {
 
-    // Inicializar el Logger oficial
     private val LOG = Logger.getInstance(PluginStartupActivity::class.java)
 
     private var idleTimer: Timer? = null
@@ -34,19 +33,19 @@ class PluginStartupActivity : ProjectActivity {
             RunExecutionListener()
         )
 
-        startIdleTimer()
+        startIdleTimer(project)
     }
 
     private fun isCaptureEnabled(): Boolean {
         return System.getProperty("fakeide.capture.enabled", "true").toBoolean()
     }
 
-    private fun startIdleTimer() {
+    private fun startIdleTimer(project: Project) {
         idleTimer = Timer("StreamerIdleTimer", true)
         idleTimer?.scheduleAtFixedRate(timerTask {
             val now = System.currentTimeMillis()
             if (now - EventSender.lastActivityTime > IDLE_THRESHOLD_MS) {
-                EventSender.sendEvent("idle")
+                EventSender.sendEvent("idle", project.name)
                 EventSender.lastActivityTime = now
             }
         }, 10000, 10000)

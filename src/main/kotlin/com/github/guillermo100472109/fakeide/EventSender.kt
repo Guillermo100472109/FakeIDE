@@ -2,14 +2,13 @@ package com.github.guillermo100472109.fakeide
 
 import com.google.gson.Gson
 import com.intellij.openapi.application.ApplicationManager
-import com.intellij.openapi.diagnostic.Logger // <-- Importar el Logger
+import com.intellij.openapi.diagnostic.Logger
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.RequestBody.Companion.toRequestBody
 
 object EventSender {
-    // Inicializar el Logger oficial
     private val LOG = Logger.getInstance(EventSender::class.java)
 
     private val client = OkHttpClient()
@@ -24,7 +23,11 @@ object EventSender {
     var lastActivityTime = System.currentTimeMillis()
     var currentState = "Inactivo (Esperando...)"
 
-    fun sendEvent(eventType: String) {
+    fun sendEvent(
+        eventType: String,
+        projectName: String? = null,
+        metadata: Map<String, Any?> = emptyMap(),
+    ) {
         val currentTime = System.currentTimeMillis()
         lastActivityTime = currentTime
         currentState = eventType
@@ -36,10 +39,14 @@ object EventSender {
             lastCodingEventTime = currentTime
         }
 
-        val payload = mapOf(
+        val payload = mutableMapOf<String, Any>(
             "type" to eventType,
-            "timestamp" to currentTime
+            "timestamp" to (currentTime / 1000),
         )
+        projectName?.takeIf { it.isNotBlank() }?.let { payload["project"] = it }
+        if (metadata.isNotEmpty()) {
+            payload["metadata"] = metadata.filterValues { it != null }
+        }
         val jsonString = gson.toJson(payload)
 
         ApplicationManager.getApplication().executeOnPooledThread {
@@ -52,15 +59,12 @@ object EventSender {
 
                 client.newCall(request).execute().use { response ->
                     if (!response.isSuccessful) {
-                        // Usamos LOG.warn para que resalte en amarillo
                         LOG.warn("Streamer Plugin: Error al enviar evento HTTP ${response.code}")
                     } else {
-                        // Opcional: Logear éxito si quieres verlo
-                        LOG.warn("Streamer Plugin: Evento '$eventType' enviado con éxito")
+                        LOG.info("Streamer Plugin: Evento '$eventType' enviado con éxito")
                     }
                 }
             } catch (e: Exception) {
-                // Usamos LOG.warn para que resalte en amarillo
                 LOG.warn("Streamer Plugin: Error de red al enviar evento '$eventType' -> ${e.message}")
             }
         }

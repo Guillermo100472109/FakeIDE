@@ -1,8 +1,8 @@
 {
-  "score": 45,
-  "viewers": 38,
-  "streak": 22,
-  "totalEvents": 30,
+  "score": 65,
+  "viewers": 41,
+  "streak": 0,
+  "totalEvents": 37,
   "eventHistory": [
     {
       "id": "b19d06a5-b0a7-4369-a2f1-41ee12d27554",
@@ -307,6 +307,80 @@
         "cost": 100
       },
       "delta": -100
+    },
+    {
+      "id": "66f83a46-7378-4071-a67b-fb923242be4f",
+      "type": "coding",
+      "timestamp": 1775926787,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "filePath": "/home/guillermo/Escritorio/MADFT/MAD-CALCULADORA/MAD-calculator/fs_score_calculator.py"
+      },
+      "delta": 5
+    },
+    {
+      "id": "736d8263-cf61-4a82-8d45-16c7654e0e90",
+      "type": "coding",
+      "timestamp": 1775926789,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "filePath": "/home/guillermo/Escritorio/MADFT/MAD-CALCULADORA/MAD-calculator/fs_score_calculator.py"
+      },
+      "delta": 5
+    },
+    {
+      "id": "41a27ad3-a8ac-4991-9ae6-5da7c6081b15",
+      "type": "coding",
+      "timestamp": 1775926791,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "filePath": "/home/guillermo/Escritorio/MADFT/MAD-CALCULADORA/MAD-calculator/fs_score_calculator.py"
+      },
+      "delta": 5
+    },
+    {
+      "id": "732888bf-44d6-4e85-8d70-279707e67658",
+      "type": "coding",
+      "timestamp": 1775926794,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "filePath": "/home/guillermo/Escritorio/MADFT/MAD-CALCULADORA/MAD-calculator/fs_score_calculator.py"
+      },
+      "delta": 5
+    },
+    {
+      "id": "9838e8d7-07dc-45bd-838e-d27f936a88a9",
+      "type": "coding",
+      "timestamp": 1775926848,
+      "project": null,
+      "metadata": {
+        "fileName": "terminal_output",
+        "filePath": "/terminal_output"
+      },
+      "delta": 5
+    },
+    {
+      "id": "1308f98f-8797-4ec5-a600-fca2e75f605e",
+      "type": "coding",
+      "timestamp": 1775926871,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "filePath": "/home/guillermo/Escritorio/MADFT/MAD-CALCULADORA/MAD-calculator/fs_score_calculator.py"
+      },
+      "delta": 5
+    },
+    {
+      "id": "7c154758-24c4-40ee-b269-40a292f8ab9a",
+      "type": "idle",
+      "timestamp": 1775926940,
+      "project": "MAD-calculator",
+      "metadata": {},
+      "delta": -10
     }
   ],
   "inventory": [
@@ -320,256 +394,6 @@
     }
   ],
   "chatHistory": [
-    {
-      "author": "LagZero",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "git history just got stronger",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "d5df2659-c94c-458a-ad18-93bf64589b77",
-      "timestamp": 1775921819380
-    },
-    {
-      "author": "WhatIsJava",
-      "role": "noob",
-      "personaId": "noob_whatisjava",
-      "text": "un commit es guardar pero premium",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "67ed1127-f623-43d3-87bd-02a245bb741f",
-      "timestamp": 1775921820429
-    },
-    {
-      "author": "Don Sprint",
-      "role": "jefe",
-      "personaId": "boss_don_sprint",
-      "text": "acepto el commit, no el ritmo",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "b03a99a7-191d-41b7-bba0-c023dcfadef3",
-      "timestamp": 1775921820429
-    },
-    {
-      "author": "BugHunterQA",
-      "role": "detector_de_fallos",
-      "personaId": "qa_bughunter",
-      "text": "si no hay test, no hay paz",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "6624bc96-fc6c-4100-93c1-3e642636b5a6",
-      "timestamp": 1775921821558
-    },
-    {
-      "author": "LagZero",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "git history just got stronger",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "8ae165a9-1e40-49fc-8a50-33aa5249d281",
-      "timestamp": 1775921821558
-    },
-    {
-      "author": "Don Sprint",
-      "role": "jefe",
-      "personaId": "boss_don_sprint",
-      "text": "acepto el commit, no el ritmo",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "27a79c6e-3576-4259-9fe8-de5413238149",
-      "timestamp": 1775921822091
-    },
-    {
-      "author": "WhatIsJava",
-      "role": "noob",
-      "personaId": "noob_whatisjava",
-      "text": "un commit es guardar pero premium",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "fae24bd2-bb49-42f7-8678-9a5f2a9eec77",
-      "timestamp": 1775921822091
-    },
-    {
-      "author": "Don Sprint",
-      "role": "jefe",
-      "personaId": "boss_don_sprint",
-      "text": "bien, pero eso llegaba con retraso",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "a8056d3c-3d3c-4ae4-b6cb-ef9c3a8b8d5c",
-      "timestamp": 1775921822569
-    },
-    {
-      "author": "BugHunterQA",
-      "role": "detector_de_fallos",
-      "personaId": "qa_bughunter",
-      "text": "si no hay test, no hay paz",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "89e1c131-21e1-4009-ae30-977e446a2b83",
-      "timestamp": 1775921822569
-    },
-    {
-      "author": "LagZero",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "ese commit merece clip",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "d4529f77-d333-42f9-a99b-fd41f28e1c96",
-      "timestamp": 1775921823269
-    },
-    {
-      "author": "WhatIsJava",
-      "role": "noob",
-      "personaId": "noob_whatisjava",
-      "text": "eso ya significa que la app existe",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "2c1fbf50-582f-42b4-9936-b42791da37f3",
-      "timestamp": 1775921823269
-    },
-    {
-      "author": "Don Sprint",
-      "role": "jefe",
-      "personaId": "boss_don_sprint",
-      "text": "Diez commits seguidos, Don Sprint aprueba, pero no te duermas en el teclado.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "42fbb33f-45c9-4965-b7bc-6d236610a0dc",
-      "timestamp": 1775922086447
-    },
-    {
-      "author": "LagZero",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "Diez commits y solo 45 viewers, bug en la popularidad evidente.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "cb3dd851-b328-428a-a373-ab43e5788304",
-      "timestamp": 1775922086447
-    },
-    {
-      "author": "Don Sprint",
-      "role": "jefe",
-      "personaId": "boss_don_sprint",
-      "text": "Bien, 49 ojos vigilando; que no se escape ni un bug, equipo.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "0b366600-c115-410e-900d-7818567705cf",
-      "timestamp": 1775922088909
-    },
-    {
-      "author": "BugHunterQA",
-      "role": "detector_de_fallos",
-      "personaId": "qa_bughunter",
-      "text": "Si un bug cae en producción y nadie lo ve, ¿hizo commit?",
-      "kind": "chat",
-      "source": "openai",
-      "id": "c91eb5b5-6dc9-48b5-9b80-354c426ce493",
-      "timestamp": 1775922088910
-    },
-    {
-      "author": "Don Sprint",
-      "role": "jefe",
-      "personaId": "boss_don_sprint",
-      "text": "Diez commits seguidos, ¿sigo o vas a dormir ya?",
-      "kind": "chat",
-      "source": "openai",
-      "id": "21343f85-c6f6-49a4-a337-8667689dd00a",
-      "timestamp": 1775922089312
-    },
-    {
-      "author": "LagZero",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "Con 45 viewers ese commit ni lo ve ni el perro del streamer.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "353efe78-c301-440c-b299-81ec3d55de3b",
-      "timestamp": 1775922089312
-    },
-    {
-      "author": "WhatIsJava",
-      "role": "noob",
-      "personaId": "noob_whatisjava",
-      "text": "¿Racha es tipo combo en videojuego o algo más de programar?",
-      "kind": "chat",
-      "source": "openai",
-      "id": "a7ed9132-c3a1-4f0e-9194-401acd9c66a7",
-      "timestamp": 1775922091155
-    },
-    {
-      "author": "LagZero",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "Pff, 11 rachas y apenas 48 viewers, nivel leyenda del aburrimiento.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "b518c4fe-1898-46cb-b79d-8cfa155e3b17",
-      "timestamp": 1775922091156
-    },
-    {
-      "author": "BugHunterQA",
-      "role": "detector_de_fallos",
-      "personaId": "qa_bughunter",
-      "text": "¿Y si la racha se rompe justo antes del commit, la lía parda.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "6140b775-66ff-44a2-8218-fdc18731deb8",
-      "timestamp": 1775922092920
-    },
-    {
-      "author": "WhatIsJava",
-      "role": "noob",
-      "personaId": "noob_whatisjava",
-      "text": "¿Racha de 12? ¿Eso es como nivel experto en bugs o qué?",
-      "kind": "chat",
-      "source": "openai",
-      "id": "7af6cd2d-525c-4d02-a9e6-7ce994d828ad",
-      "timestamp": 1775922092920
-    },
-    {
-      "author": "MamaNull",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Ten cuidado con la cámara, cariño, que no te vea despeinada.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "ad3bdad6-7add-4f7f-acf7-531477a42152",
-      "timestamp": 1775922128738
-    },
-    {
-      "author": "MamaNull",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Ay, mi niño, ya apaga esa cámara y ve a comer algo, porfa.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "82318f24-943a-475c-9f22-ede56c573587",
-      "timestamp": 1775922135724
-    },
-    {
-      "author": "MamaNull",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Ay hijo, recuerda parpadear, ¡no queremos ojeras en el streaming!",
-      "kind": "chat",
-      "source": "openai",
-      "id": "c23e53bd-ca48-458c-91a6-7a4104c2bb9a",
-      "timestamp": 1775922138547
-    },
-    {
-      "author": "MadreStack",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "¿Ya comiste? No me pongas nerviosa con esa racha, campeón.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "1d694bf1-73bf-4199-ac9a-57fa4f5548ad",
-      "timestamp": 1775922539562
-    },
     {
       "author": "TiaCookie",
       "role": "madre",
@@ -941,6 +765,76 @@
       "source": "fallback",
       "id": "6a20d8d9-7a49-482c-a079-1ae7ea48d9c0",
       "timestamp": 1775919092497
+    },
+    {
+      "author": "ActuallySensei",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "hay al menos dos patrones más elegantes",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "3db5c5ad-f8c5-450c-a887-3d44b03165e0",
+      "timestamp": 1775926787769
+    },
+    {
+      "author": "TrollCompiler85",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "0d4968dd-dc56-49f4-ad8b-64813a557a27",
+      "timestamp": 1775926789818
+    },
+    {
+      "author": "TiaCookie",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "chat huele productividad",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "beb93927-cadc-4aaa-b90a-db4642e8f1c6",
+      "timestamp": 1775926791894
+    },
+    {
+      "author": "Salt40475",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "daa52f0b-e2ec-4815-8f9d-f04b4083e8b6",
+      "timestamp": 1775926794086
+    },
+    {
+      "author": "CryCompiler84",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "chat huele productividad",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "7f28546e-c464-487a-b4d3-ded9c8b04cdf",
+      "timestamp": 1775926848629
+    },
+    {
+      "author": "Madre_Buffer",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "385b7baa-040c-4632-95d2-e3dbfb9fbcc0",
+      "timestamp": 1775926871698
+    },
+    {
+      "author": "RoadmapOps14",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "ese teclado no se paga solo",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "2e294595-d28a-4f06-8a3a-4cdf803f019d",
+      "timestamp": 1775926940988
     }
   ],
   "alertHistory": [
@@ -969,7 +863,7 @@
       }
     }
   ],
-  "lastEventAt": 1775919092,
-  "lastEventType": "coding",
+  "lastEventAt": 1775926940,
+  "lastEventType": "idle",
   "enabled": true
 }

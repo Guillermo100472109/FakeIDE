@@ -141,8 +141,9 @@ tasks {
     }
 
     withType<RunIdeTask>().configureEach {
+        val captureEnabled = providers.gradleProperty("fakeideCaptureEnabled").orElse("true")
         jvmArgumentProviders += CommandLineArgumentProvider {
-            listOf("-Dfakeide.capture.enabled=false")
+            listOf("-Dfakeide.capture.enabled=${captureEnabled.get()}")
         }
     }
 }
