@@ -2,11 +2,9 @@ package com.github.guillermo100472109.fakeide
 
 
 import com.intellij.execution.ExecutionListener
-import com.intellij.execution.ExecutionManager
 import com.intellij.execution.runners.ExecutionEnvironment
 import com.intellij.openapi.editor.event.DocumentEvent
 import com.intellij.openapi.editor.event.DocumentListener
-import com.intellij.openapi.project.Project
 
 // 1. Detector de Escritura (Coding)
 class CodingDocumentListener : DocumentListener {

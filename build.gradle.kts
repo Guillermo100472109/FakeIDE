@@ -1,6 +1,7 @@
 import org.jetbrains.changelog.Changelog
 import org.jetbrains.changelog.markdownToHTML
 import org.jetbrains.intellij.platform.gradle.TestFrameworkType
+import org.jetbrains.intellij.platform.gradle.tasks.RunIdeTask
 
 plugins {
     id("java") // Java support
@@ -137,6 +138,12 @@ tasks {
 
     publishPlugin {
         dependsOn(patchChangelog)
+    }
+
+    withType<RunIdeTask>().configureEach {
+        jvmArgumentProviders += CommandLineArgumentProvider {
+            listOf("-Dfakeide.capture.enabled=false")
+        }
     }
 }
 

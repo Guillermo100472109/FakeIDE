@@ -17,8 +17,12 @@ class PluginStartupActivity : ProjectActivity {
     private val IDLE_THRESHOLD_MS = 60000L
 
     override suspend fun execute(project: Project) {
-        // Usamos LOG.warn para que brille en la consola
         LOG.warn("Streamer Plugin: Inicializando en el proyecto '${project.name}'...")
+
+        if (!isCaptureEnabled()) {
+            LOG.warn("Streamer Plugin: Modo visor activo, no se registran listeners locales")
+            return
+        }
 
         EditorFactory.getInstance().eventMulticaster.addDocumentListener(
             CodingDocumentListener(),
@@ -31,6 +35,10 @@ class PluginStartupActivity : ProjectActivity {
         )
 
         startIdleTimer()
+    }
+
+    private fun isCaptureEnabled(): Boolean {
+        return System.getProperty("fakeide.capture.enabled", "true").toBoolean()
     }
 
     private fun startIdleTimer() {
