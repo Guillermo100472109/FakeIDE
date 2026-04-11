@@ -1,0 +1,33 @@
+{
+  "score": 5,
+  "viewers": 8,
+  "streak": 1,
+  "totalEvents": 1,
+  "eventHistory": [
+    {
+      "id": "b19d06a5-b0a7-4369-a2f1-41ee12d27554",
+      "type": "coding",
+      "timestamp": 1710000000,
+      "project": "FakeIDE",
+      "metadata": {
+        "fileName": "Main.kt"
+      },
+      "delta": 5
+    }
+  ],
+  "inventory": [],
+  "chatHistory": [
+    {
+      "author": "ByteGoblin",
+      "text": "¿FakeIDE? Ya quiero ver ese bug fantasma. ¡Vamos!",
+      "kind": "chat",
+      "source": "openai",
+      "id": "b1e9dd7d-a2ab-4b11-a616-ae30de29f259",
+      "timestamp": 1775915235963
+    }
+  ],
+  "alertHistory": [],
+  "lastEventAt": 1710000000,
+  "lastEventType": "coding",
+  "enabled": true
+}
