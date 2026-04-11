@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.guillermo100472109.fakeide
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
