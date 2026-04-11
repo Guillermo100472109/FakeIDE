@@ -321,8 +321,390 @@
   ],
   "chatHistory": [
     {
-      "author": "ByteGoblin",
-      "text": "¿FakeIDE? Ya quiero ver ese bug fantasma. ¡Vamos!",
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "git history just got stronger",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "d5df2659-c94c-458a-ad18-93bf64589b77",
+      "timestamp": 1775921819380
+    },
+    {
+      "author": "WhatIsJava",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "un commit es guardar pero premium",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "67ed1127-f623-43d3-87bd-02a245bb741f",
+      "timestamp": 1775921820429
+    },
+    {
+      "author": "Don Sprint",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "acepto el commit, no el ritmo",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "b03a99a7-191d-41b7-bba0-c023dcfadef3",
+      "timestamp": 1775921820429
+    },
+    {
+      "author": "BugHunterQA",
+      "role": "detector_de_fallos",
+      "personaId": "qa_bughunter",
+      "text": "si no hay test, no hay paz",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "6624bc96-fc6c-4100-93c1-3e642636b5a6",
+      "timestamp": 1775921821558
+    },
+    {
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "git history just got stronger",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "8ae165a9-1e40-49fc-8a50-33aa5249d281",
+      "timestamp": 1775921821558
+    },
+    {
+      "author": "Don Sprint",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "acepto el commit, no el ritmo",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "27a79c6e-3576-4259-9fe8-de5413238149",
+      "timestamp": 1775921822091
+    },
+    {
+      "author": "WhatIsJava",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "un commit es guardar pero premium",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "fae24bd2-bb49-42f7-8678-9a5f2a9eec77",
+      "timestamp": 1775921822091
+    },
+    {
+      "author": "Don Sprint",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "bien, pero eso llegaba con retraso",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "a8056d3c-3d3c-4ae4-b6cb-ef9c3a8b8d5c",
+      "timestamp": 1775921822569
+    },
+    {
+      "author": "BugHunterQA",
+      "role": "detector_de_fallos",
+      "personaId": "qa_bughunter",
+      "text": "si no hay test, no hay paz",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "89e1c131-21e1-4009-ae30-977e446a2b83",
+      "timestamp": 1775921822569
+    },
+    {
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "ese commit merece clip",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "d4529f77-d333-42f9-a99b-fd41f28e1c96",
+      "timestamp": 1775921823269
+    },
+    {
+      "author": "WhatIsJava",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "eso ya significa que la app existe",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "2c1fbf50-582f-42b4-9936-b42791da37f3",
+      "timestamp": 1775921823269
+    },
+    {
+      "author": "Don Sprint",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "Diez commits seguidos, Don Sprint aprueba, pero no te duermas en el teclado.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "42fbb33f-45c9-4965-b7bc-6d236610a0dc",
+      "timestamp": 1775922086447
+    },
+    {
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "Diez commits y solo 45 viewers, bug en la popularidad evidente.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "cb3dd851-b328-428a-a373-ab43e5788304",
+      "timestamp": 1775922086447
+    },
+    {
+      "author": "Don Sprint",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "Bien, 49 ojos vigilando; que no se escape ni un bug, equipo.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "0b366600-c115-410e-900d-7818567705cf",
+      "timestamp": 1775922088909
+    },
+    {
+      "author": "BugHunterQA",
+      "role": "detector_de_fallos",
+      "personaId": "qa_bughunter",
+      "text": "Si un bug cae en producción y nadie lo ve, ¿hizo commit?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "c91eb5b5-6dc9-48b5-9b80-354c426ce493",
+      "timestamp": 1775922088910
+    },
+    {
+      "author": "Don Sprint",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "Diez commits seguidos, ¿sigo o vas a dormir ya?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "21343f85-c6f6-49a4-a337-8667689dd00a",
+      "timestamp": 1775922089312
+    },
+    {
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "Con 45 viewers ese commit ni lo ve ni el perro del streamer.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "353efe78-c301-440c-b299-81ec3d55de3b",
+      "timestamp": 1775922089312
+    },
+    {
+      "author": "WhatIsJava",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "¿Racha es tipo combo en videojuego o algo más de programar?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "a7ed9132-c3a1-4f0e-9194-401acd9c66a7",
+      "timestamp": 1775922091155
+    },
+    {
+      "author": "LagZero",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "Pff, 11 rachas y apenas 48 viewers, nivel leyenda del aburrimiento.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "b518c4fe-1898-46cb-b79d-8cfa155e3b17",
+      "timestamp": 1775922091156
+    },
+    {
+      "author": "BugHunterQA",
+      "role": "detector_de_fallos",
+      "personaId": "qa_bughunter",
+      "text": "¿Y si la racha se rompe justo antes del commit, la lía parda.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "6140b775-66ff-44a2-8218-fdc18731deb8",
+      "timestamp": 1775922092920
+    },
+    {
+      "author": "WhatIsJava",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "¿Racha de 12? ¿Eso es como nivel experto en bugs o qué?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "7af6cd2d-525c-4d02-a9e6-7ce994d828ad",
+      "timestamp": 1775922092920
+    },
+    {
+      "author": "MamaNull",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ten cuidado con la cámara, cariño, que no te vea despeinada.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "ad3bdad6-7add-4f7f-acf7-531477a42152",
+      "timestamp": 1775922128738
+    },
+    {
+      "author": "MamaNull",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay, mi niño, ya apaga esa cámara y ve a comer algo, porfa.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "82318f24-943a-475c-9f22-ede56c573587",
+      "timestamp": 1775922135724
+    },
+    {
+      "author": "MamaNull",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay hijo, recuerda parpadear, ¡no queremos ojeras en el streaming!",
+      "kind": "chat",
+      "source": "openai",
+      "id": "c23e53bd-ca48-458c-91a6-7a4104c2bb9a",
+      "timestamp": 1775922138547
+    },
+    {
+      "author": "MadreStack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "¿Ya comiste? No me pongas nerviosa con esa racha, campeón.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "1d694bf1-73bf-4199-ac9a-57fa4f5548ad",
+      "timestamp": 1775922539562
+    },
+    {
+      "author": "TiaCookie",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "¿Seguro que tienes los ojos en la pantalla? Te vigilo, campeón.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "ed7c0cc2-1ff2-45f2-ad2e-cecf4d5e9207",
+      "timestamp": 1775922540896
+    },
+    {
+      "author": "AbuelaCompila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay, cariño, recuerda pararte y estirar, que mamá se preocupa mucho.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "897be9b2-ad47-4280-824f-a745c70e1957",
+      "timestamp": 1775922543220
+    },
+    {
+      "author": "Senora_Cookie",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Cariño, no olvides tomar agua y estirarte un ratito, porfa.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "c7f5f9b3-96a1-4740-86ca-0fe276fa4996",
+      "timestamp": 1775922544552
+    },
+    {
+      "author": "SenoraCompila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay, cariño, ¿comiste? No olvides cuidar esos ojos, que me preocupo.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "d64548fe-ac07-4696-8759-5c6e6e620272",
+      "timestamp": 1775922545884
+    },
+    {
+      "author": "MadreBuffer",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Hijo, deja la cámara y come algo más que pulgar, ¡que te veo!",
+      "kind": "chat",
+      "source": "openai",
+      "id": "e28cc72a-e5c4-45b7-9fca-84f82cdd690f",
+      "timestamp": 1775922547214
+    },
+    {
+      "author": "SenoraBuffer",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Cariño, apaga la cámara, que ni te veo ni me concentro, ¡buena racha!",
+      "kind": "chat",
+      "source": "openai",
+      "id": "d686a571-d898-494e-b165-b7b23cc1f79e",
+      "timestamp": 1775922548442
+    },
+    {
+      "author": "MadreStack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay hijo, apaga esa cámara y come algo, que te vas a enfermar.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "9bb95f3f-d062-4a3f-99d6-60b015214e7f",
+      "timestamp": 1775922549672
+    },
+    {
+      "author": "RatioZero33",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "Con esos números, hasta mi abuela te deja en ridículo.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "94f79ccd-31e8-4635-af87-b4607583c218",
+      "timestamp": 1775922555098
+    },
+    {
+      "author": "DeadlineTracker40",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "Con esa racha, FakeIDE arranca solo, no me falles ahora.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "19ee0282-e92b-47e6-8c90-11e55b29dc0d",
+      "timestamp": 1775922555098
+    },
+    {
+      "author": "AbuelaCompila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Ay cariño, ¡baja la puntuación y ve a almorzar ya!",
+      "kind": "chat",
+      "source": "openai",
+      "id": "3c66dfaf-49fd-4da0-b796-4c68d5c9fd97",
+      "timestamp": 1775922596276
+    },
+    {
+      "author": "TraceScope17",
+      "role": "detector_de_fallos",
+      "personaId": "qa_bughunter",
+      "text": "Con 72 viewers, ¿alguno ha probado romper el auto-completado con inputs rarísimos?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "27d86194-dfcf-4dc5-8e5b-07e2a0ca77d7",
+      "timestamp": 1775922600683
+    },
+    {
+      "author": "RoadmapOps73",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "782 sin bugs, 26 commits y 72 espectadores, ¿quién va a parar esto?",
+      "kind": "chat",
+      "source": "openai",
+      "id": "8705adc6-d259-4b43-ad1c-9175a61c77cd",
+      "timestamp": 1775922600683
+    },
+    {
+      "author": "Mama_Compila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Hijo, recuerda comer y descansar un poco, el código puede esperar.",
+      "kind": "chat",
+      "source": "openai",
+      "id": "b775f818-ac68-4485-869b-03b3c00b3e2e",
+      "timestamp": 1775922609577
+    },
+    {
+      "author": "TiaCompila",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "Hijo, apaga la cámara y toma un descanso, que te cuido yo.",
       "kind": "chat",
       "source": "openai",
       "id": "b1e9dd7d-a2ab-4b11-a616-ae30de29f259",

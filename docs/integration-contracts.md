@@ -155,10 +155,22 @@ Se usa para actualizar chat, score, viewers y notificaciones en tiempo real.
   "delta": 5,
   "message": {
     "author": "ByteGoblin",
+    "role": "hater",
+    "personaId": "hater_lagzero",
     "text": "clean code arc unlocked",
     "kind": "chat",
     "source": "fallback"
   },
+  "messages": [
+    {
+      "author": "BugHunterQA",
+      "role": "detector_de_fallos",
+      "personaId": "qa_bughunter",
+      "text": "yo no confiaría sin tests",
+      "kind": "chat",
+      "source": "openai"
+    }
+  ],
   "alerts": [],
   "event": {
     "type": "coding",
@@ -170,6 +182,13 @@ Se usa para actualizar chat, score, viewers y notificaciones en tiempo real.
   }
 }
 ```
+
+Notas para frontend:
+
+- `message` se mantiene por compatibilidad.
+- `messages[]` es el nuevo formato preferido para pintar chat multiusuario.
+- Cada mensaje puede incluir `role` y `personaId` para estilos visuales distintos.
+- `author` ya no es fijo por personaje: se genera dinámicamente siguiendo patrones por rol.
 
 ### Cámara desde frontend
 
