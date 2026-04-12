@@ -29,12 +29,21 @@ object StreamManager {
     val isRunning: Boolean
         get() = backendProcess?.isAlive == true && frontendProcess?.isAlive == true
 
+    private fun killPort(port: Int) {
+        try {
+            ProcessBuilder("bash", "-c", "kill -9 \$(lsof -ti :$port) 2>/dev/null || true")
+                .start()
+                .waitFor()
+        } catch (_: Exception) {}
+    }
     /**
      * Arranca backend + frontend y abre el navegador.
      * Llama al callback [onStateChange] cuando el estado cambia.
      */
     fun start(onStateChange: () -> Unit) {
         if (isRunning) return
+        killPort(3000)
+        killPort(5173)
 
         LOG.info("FakeIDE: arrancando backend...")
         backendProcess = launchNpm(BACKEND_DIR, "Backend")
