@@ -1,5 +1,6 @@
 import cors from "cors";
 import express from "express";
+import chatRoutes from "./routes/chat.js";
 import eventRoutes from "./routes/events.js";
 import healthRoutes from "./routes/health.js";
 import historyRoutes from "./routes/history.js";
@@ -25,6 +26,7 @@ export function createApp() {
       endpoints: [
         "/health",
         "/state",
+        "/chat/messages",
         "/event",
         "/rewards",
         "/rewards/redeem",
@@ -39,6 +41,7 @@ export function createApp() {
 
   app.use("/health", healthRoutes);
   app.use("/state", stateRoutes);
+  app.use("/chat", chatRoutes);
   app.use("/event", eventRoutes);
   app.use("/rewards", rewardsRoutes);
   app.use("/history", historyRoutes);

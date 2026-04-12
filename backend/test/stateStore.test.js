@@ -8,6 +8,7 @@ import {
   recordChatMessage,
   recordEvent,
   replaceState,
+  upsertChatProfiles,
   updateState,
 } from "../src/store/state.js";
 
@@ -17,6 +18,7 @@ test("createDefaultState exposes the expected backend shape", () => {
   assert.deepEqual(Object.keys(state).sort(), [
     "alertHistory",
     "chatHistory",
+    "chatProfiles",
     "enabled",
     "eventHistory",
     "inventory",
@@ -36,6 +38,7 @@ test("state store records event, chat and reward history", () => {
   updateState({ score: 42, streak: 3 });
   recordEvent({ id: "evt-1", type: "coding", timestamp: 1, metadata: {}, delta: 5 });
   recordChatMessage({ id: "msg-1", author: "ByteGoblin", text: "hello", kind: "chat" });
+  upsertChatProfiles({ id: "profile-1", author: "ByteGoblin", role: "viewer", messageCount: 1 });
   recordAlert({ id: "alert-1", kind: "system", text: "enabled", timestamp: 1 });
   addRewardToInventory({ id: "neon_cursor", name: "Neon Cursor" });
 
@@ -44,6 +47,7 @@ test("state store records event, chat and reward history", () => {
   assert.equal(snapshot.streak, 3);
   assert.equal(snapshot.eventHistory.length, 1);
   assert.equal(snapshot.chatHistory.length, 1);
+  assert.equal(snapshot.chatProfiles.length, 1);
   assert.equal(snapshot.alertHistory.length, 1);
   assert.equal(snapshot.inventory.length, 1);
 });

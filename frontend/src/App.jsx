@@ -90,6 +90,11 @@ function roleBadge(role) {
   return map[role] || null;
 }
 
+function buildViewerAlias() {
+  const suffix = Math.floor(Math.random() * 900) + 100;
+  return `viewer_${suffix}`;
+}
+
 // ─── Hook: Socket.io ──────────────────────────────────────────────────────────
 function useSocket(url) {
   const [connected, setConnected]   = useState(false);
@@ -224,7 +229,7 @@ function AlertToast({ alert }) {
 }
 
 // ─── Mensaje de chat ──────────────────────────────────────────────────────────
-function ChatMessage({ msg }) {
+function ChatMessage({ msg, onReply }) {
   const badge   = roleBadge(msg.role);
   const cfg     = msg.eventType ? getCfg(msg.eventType) : null;
   const isEvent = !!cfg;
@@ -257,8 +262,15 @@ function ChatMessage({ msg }) {
             >
             {msg.author}
           </span>
+            <button className="chat-msg__reply-btn" onClick={() => onReply?.(msg)}>responder</button>
             <span className="chat-msg__time">{formatTime(msg.timestamp)}</span>
           </div>
+          {msg.replyTo && (
+              <div className="chat-msg__reply-ref">
+                <span className="chat-msg__reply-author">responde a {msg.replyTo.author}</span>
+                <span className="chat-msg__reply-text">{msg.replyTo.text}</span>
+              </div>
+          )}
           <p className="chat-msg__text">{msg.text}</p>
         </div>
       </div>
@@ -266,12 +278,12 @@ function ChatMessage({ msg }) {
 }
 
 // ─── Chat panel ───────────────────────────────────────────────────────────────
-function ChatPanel({ messages, score, streak, connected, viewers }) {
+function ChatPanel({ messages, score, streak, connected, viewers, viewerName }) {
   const listRef = useRef(null);
-  const [input, setInput]         = useState("");
-  const [localMsgs, setLocalMsgs] = useState([]);
-
-  const all = [...localMsgs, ...messages].slice(0, 80);
+  const [input, setInput] = useState("");
+  const [replyTo, setReplyTo] = useState(null);
+  const [sending, setSending] = useState(false);
+  const all = messages.slice(0, 80);
 
   useEffect(() => {
     if (!listRef.current) return;
@@ -280,20 +292,42 @@ function ChatPanel({ messages, score, streak, connected, viewers }) {
     if (atBottom) el.scrollTop = el.scrollHeight;
   }, [all.length]);
 
-  const sendLocal = () => {
+  const sendMessage = async () => {
     const t = input.trim();
-    if (!t) return;
-    setLocalMsgs((p) => [
-      { id: Date.now(), author: "Tú", text: t, timestamp: Date.now(), role: "viewer", isNew: true },
-      ...p,
-    ]);
-    setInput("");
+    if (!t || sending) return;
+
+    setSending(true);
+    try {
+      const response = await fetch(`${API_BASE}/chat/messages`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          author: viewerName,
+          text: t,
+          replyToMessageId: replyTo?.id || undefined,
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error("chat_send_failed");
+      }
+
+      setInput("");
+      setReplyTo(null);
+    } catch {
+      alert("No se pudo enviar el mensaje al backend");
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
       <aside className="chat-panel">
         <div className="chat-header">
-          <span className="chat-title">Chat del stream</span>
+          <div className="chat-header__titles">
+            <span className="chat-title">Chat del stream</span>
+            <span className="chat-subtitle">Hablando como {viewerName}</span>
+          </div>
           <div className="chat-meta">
           <span className="viewer-count">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
@@ -322,18 +356,28 @@ function ChatPanel({ messages, score, streak, connected, viewers }) {
           {all.length === 0 && (
               <div className="chat-empty">Esperando mensajes del chat...</div>
           )}
-          {all.map((m) => <ChatMessage key={m.id} msg={m} />)}
+          {all.map((m) => <ChatMessage key={m.id} msg={m} onReply={setReplyTo} />)}
         </div>
+
+        {replyTo && (
+            <div className="chat-replybar">
+              <div className="chat-replybar__meta">
+                <span className="chat-replybar__label">Respondiendo a {replyTo.author}</span>
+                <span className="chat-replybar__text">{replyTo.text}</span>
+              </div>
+              <button className="chat-replybar__close" onClick={() => setReplyTo(null)}>✕</button>
+            </div>
+        )}
 
         <div className="chat-input-row">
           <input
               className="chat-input"
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              onKeyDown={(e) => e.key === "Enter" && sendLocal()}
-              placeholder="Enviar mensaje..."
+              onKeyDown={(e) => e.key === "Enter" && sendMessage()}
+              placeholder={replyTo ? `Responder a ${replyTo.author}...` : "Enviar mensaje..."}
           />
-          <button className="chat-send" onClick={sendLocal}>→</button>
+          <button className="chat-send" onClick={sendMessage} disabled={sending}>{sending ? "…" : "→"}</button>
         </div>
       </aside>
   );
@@ -407,6 +451,19 @@ export default function App() {
   const [screenActive,  setScreenActive]  = useState(false);
   const [toastAlert,    setToastAlert]    = useState(null);
   const [initMessages,  setInitMessages]  = useState([]);
+  const [viewerName,    setViewerName]    = useState("viewer_000");
+
+  useEffect(() => {
+    const savedName = window.localStorage.getItem("fakeide.viewerName");
+    if (savedName) {
+      setViewerName(savedName);
+      return;
+    }
+
+    const nextName = buildViewerAlias();
+    window.localStorage.setItem("fakeide.viewerName", nextName);
+    setViewerName(nextName);
+  }, []);
 
   useEffect(() => {
     fetch(`${API_BASE}/history/chat?limit=20`)
@@ -533,6 +590,7 @@ export default function App() {
               streak={state?.streak}
               connected={connected}
               viewers={state?.viewers}
+              viewerName={viewerName}
           />
         </div>
       </div>

@@ -1,6 +1,14 @@
 import { randomUUID } from "node:crypto";
 import { NEGATIVE_STREAK_EVENTS, POSITIVE_STREAK_EVENTS } from "../constants.js";
-import { addRewardToInventory, getStateSnapshot, recordAlert, recordChatMessage, recordEvent, updateState } from "../store/state.js";
+import {
+  addRewardToInventory,
+  getStateSnapshot,
+  recordAlert,
+  recordChatMessage,
+  recordEvent,
+  updateState,
+  upsertChatProfiles,
+} from "../store/state.js";
 import { persistState } from "./persistenceService.js";
 import { deriveAlertsForEvent } from "./alertService.js";
 import { generateMessages } from "./messageGenerator.js";
@@ -84,13 +92,33 @@ export async function processEvent(event) {
     metadata: event.metadata ?? {},
     delta,
   });
+  const now = Date.now();
   messages.forEach((chatMessage) => {
     recordChatMessage({
       ...chatMessage,
       id: randomUUID(),
-      timestamp: Date.now(),
+      timestamp: now,
     });
   });
+  const profileStats = new Map();
+  messages
+    .filter((chatMessage) => chatMessage.profileId)
+    .forEach((chatMessage) => {
+      const previous = profileStats.get(chatMessage.profileId) ?? 0;
+      profileStats.set(chatMessage.profileId, previous + 1);
+    });
+  upsertChatProfiles(
+    [...profileStats.entries()].map(([profileId, messageCount]) => ({
+      id: profileId,
+      author: messages.find((chatMessage) => chatMessage.profileId === profileId)?.author,
+      role: messages.find((chatMessage) => chatMessage.profileId === profileId)?.role,
+      personaId: messages.find((chatMessage) => chatMessage.profileId === profileId)?.personaId,
+      source: messages.find((chatMessage) => chatMessage.profileId === profileId)?.source,
+      firstSeenAt: messages.find((chatMessage) => chatMessage.profileId === profileId)?.profileFirstSeenAt ?? now,
+      lastSeenAt: now,
+      messageCount: (currentState.chatProfiles.find((profile) => profile.id === profileId)?.messageCount ?? 0) + messageCount,
+    })),
+  );
   alerts.forEach((alert) => {
     recordAlert(alert);
   });

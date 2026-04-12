@@ -1,121 +1,9 @@
 {
-  "score": 225,
-  "viewers": 78,
-  "streak": 18,
-  "totalEvents": 72,
+  "score": 45,
+  "viewers": 42,
+  "streak": 0,
+  "totalEvents": 105,
   "eventHistory": [
-    {
-      "id": "b19d06a5-b0a7-4369-a2f1-41ee12d27554",
-      "type": "coding",
-      "timestamp": 1710000000,
-      "project": "FakeIDE",
-      "metadata": {
-        "fileName": "Main.kt"
-      },
-      "delta": 5
-    },
-    {
-      "id": "990d8367-414a-498e-9e0d-b130e3b98434",
-      "type": "run",
-      "timestamp": 1710000001,
-      "project": "FakeIDE",
-      "metadata": {},
-      "delta": 20
-    },
-    {
-      "id": "99bc5fed-0ac1-4690-8b87-27f20f6bebcf",
-      "type": "error",
-      "timestamp": 1710000002,
-      "project": null,
-      "metadata": {
-        "message": "NullPointerException"
-      },
-      "delta": -5
-    },
-    {
-      "id": "9dd58414-e290-4957-90a1-8e88db9fbbd4",
-      "type": "coding",
-      "timestamp": 1710000000,
-      "project": null,
-      "metadata": {},
-      "delta": 5
-    },
-    {
-      "id": "46ddbca7-9157-4655-a91d-48f6391eb46f",
-      "type": "coding",
-      "timestamp": 1775917400123,
-      "project": null,
-      "metadata": {},
-      "delta": 5
-    },
-    {
-      "id": "47435547-4885-4fb4-929b-8d87d8cfa863",
-      "type": "idle",
-      "timestamp": 1775917460123,
-      "project": null,
-      "metadata": {},
-      "delta": -10
-    },
-    {
-      "id": "13e96299-f170-400c-a2e9-5771adb594f3",
-      "type": "run",
-      "timestamp": 1775919037,
-      "project": "FakeIDE Frontend",
-      "metadata": {
-        "source": "frontend-debug"
-      },
-      "delta": 20
-    },
-    {
-      "id": "4c136021-0a20-4f38-8b24-d6ea4e82bf13",
-      "type": "error",
-      "timestamp": 1775919050,
-      "project": "FakeIDE Frontend",
-      "metadata": {
-        "source": "frontend-debug"
-      },
-      "delta": -5
-    },
-    {
-      "id": "2e8d367c-bb7d-43bf-aa5c-63c3a3b2fada",
-      "type": "coding",
-      "timestamp": 1775919087,
-      "project": "FakeIDE Frontend",
-      "metadata": {
-        "source": "frontend-debug"
-      },
-      "delta": 5
-    },
-    {
-      "id": "43c74d6b-b06b-4b62-93f7-5fa6cfe28d1d",
-      "type": "coding",
-      "timestamp": 1775919088,
-      "project": "FakeIDE Frontend",
-      "metadata": {
-        "source": "frontend-debug"
-      },
-      "delta": 5
-    },
-    {
-      "id": "a9c21b8b-a54f-436c-9d43-c065d5257323",
-      "type": "coding",
-      "timestamp": 1775919089,
-      "project": "FakeIDE Frontend",
-      "metadata": {
-        "source": "frontend-debug"
-      },
-      "delta": 5
-    },
-    {
-      "id": "271b792d-8344-46fe-a558-fdd7f1ce660c",
-      "type": "coding",
-      "timestamp": 1775919089,
-      "project": "FakeIDE Frontend",
-      "metadata": {
-        "source": "frontend-debug"
-      },
-      "delta": 5
-    },
     {
       "id": "ed6a88c7-fd6a-4015-b216-2a725944e25f",
       "type": "coding",
@@ -833,6 +721,444 @@
         "changeLength": 3
       },
       "delta": 5
+    },
+    {
+      "id": "c8dd216d-f018-49dc-be91-fb029808c238",
+      "type": "idle",
+      "timestamp": 1775984090,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 35200
+      },
+      "delta": -10
+    },
+    {
+      "id": "e50c07ee-a38c-40dd-ba21-5ef9a571e49c",
+      "type": "idle",
+      "timestamp": 1775984124,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 34637
+      },
+      "delta": -10
+    },
+    {
+      "id": "ab07c8b0-4d08-4977-a49f-042061dbc52c",
+      "type": "idle",
+      "timestamp": 1775984159,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 34999
+      },
+      "delta": -10
+    },
+    {
+      "id": "e64eadc9-2df5-458f-a756-591da0add856",
+      "type": "idle",
+      "timestamp": 1775984189,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 30001
+      },
+      "delta": -10
+    },
+    {
+      "id": "96c822ec-6bc7-4c5d-bc55-8fa8aa6ddb04",
+      "type": "idle",
+      "timestamp": 1775984224,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 34999
+      },
+      "delta": -10
+    },
+    {
+      "id": "31676932-4321-4478-8feb-5677ca015e9c",
+      "type": "idle",
+      "timestamp": 1775984685,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 34863
+      },
+      "delta": -10
+    },
+    {
+      "id": "018beebd-6fa4-41f9-9167-977e411ac563",
+      "type": "idle",
+      "timestamp": 1775984720,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 34999
+      },
+      "delta": -10
+    },
+    {
+      "id": "fa4b425b-f74f-4ba2-b7e2-6143cdb63c3e",
+      "type": "idle",
+      "timestamp": 1775984755,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 35001
+      },
+      "delta": -10
+    },
+    {
+      "id": "a7638de9-3d8c-4215-b88a-2841beb1d57d",
+      "type": "coding",
+      "timestamp": 1775984774,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 1,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "09b92e03-aa85-4456-bb8a-dbb79f41b81c",
+      "type": "coding",
+      "timestamp": 1775984775,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 28,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "878c33f7-57d4-4d82-911e-227db8f09250",
+      "type": "coding",
+      "timestamp": 1775984776,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 14,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "a8d0245e-b3f8-4d25-9f28-f34e2573c74f",
+      "type": "coding",
+      "timestamp": 1775984778,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 16,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "7503cb17-3b18-4086-bbd0-d7f729401c8e",
+      "type": "coding",
+      "timestamp": 1775984780,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 20,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "9289f366-37bc-4005-b7d7-49305c27e5c4",
+      "type": "idle",
+      "timestamp": 1775984810,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 30288
+      },
+      "delta": -10
+    },
+    {
+      "id": "c9514d72-0426-453b-90ab-e7757bd05c40",
+      "type": "idle",
+      "timestamp": 1775984845,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 35001
+      },
+      "delta": -10
+    },
+    {
+      "id": "c65125e1-761b-4e6f-b47a-fcb2c7cbe428",
+      "type": "idle",
+      "timestamp": 1775984880,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 34999
+      },
+      "delta": -10
+    },
+    {
+      "id": "cd130c9d-50fe-4e4a-8be6-9ece5639aff7",
+      "type": "coding",
+      "timestamp": 1775984884,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 21,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "cba73f5e-9c76-4c1e-9fc1-1056b35dd14d",
+      "type": "coding",
+      "timestamp": 1775984885,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 22,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "0b3dfb48-6eff-4e22-b94e-7817fc67495d",
+      "type": "coding",
+      "timestamp": 1775984886,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 29,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "65f3da3a-f043-4381-bd67-648555192bf9",
+      "type": "coding",
+      "timestamp": 1775984888,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 33,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "9e451f0c-4446-41ec-a670-b328954ebfbf",
+      "type": "coding",
+      "timestamp": 1775984889,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 57,
+        "changeLength": 48
+      },
+      "delta": 5
+    },
+    {
+      "id": "4b501980-a76c-4332-84bb-6396227096df",
+      "type": "coding",
+      "timestamp": 1775984893,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 41,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "bd292ca0-99f0-474e-813d-efd7763d2342",
+      "type": "coding",
+      "timestamp": 1775984908,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 48,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "ff40e9ea-4d4e-414c-997b-1a5d56a3cb3e",
+      "type": "coding",
+      "timestamp": 1775984909,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 54,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "24314b50-65db-4f42-ac34-d4ccf2f89447",
+      "type": "coding",
+      "timestamp": 1775984910,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 58,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "e8de8f14-18e6-4e89-bab0-97e2ed547eae",
+      "type": "coding",
+      "timestamp": 1775984915,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 62,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "311c5b67-2d6a-4309-a057-a6bc0451d4b3",
+      "type": "coding",
+      "timestamp": 1775984907,
+      "project": null,
+      "metadata": {
+        "fileName": "pruebas.js",
+        "fileExtension": "js",
+        "charCount": 42,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "9694c660-6b8a-4d1f-a977-2df8e289d70b",
+      "type": "idle",
+      "timestamp": 1775984945,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 30235
+      },
+      "delta": -10
+    },
+    {
+      "id": "b0b053d2-ca80-4e46-a1cd-b9d974b3dec3",
+      "type": "idle",
+      "timestamp": 1775984980,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 35000
+      },
+      "delta": -10
+    },
+    {
+      "id": "27e9c887-56f3-49ee-ad4a-b1347d4c2c84",
+      "type": "idle",
+      "timestamp": 1775985015,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 35000
+      },
+      "delta": -10
+    },
+    {
+      "id": "88e67723-5686-4b74-b0ae-c430077e0333",
+      "type": "idle",
+      "timestamp": 1775985050,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 35000
+      },
+      "delta": -10
+    },
+    {
+      "id": "538fee8d-141a-463c-86d9-449a302cfd21",
+      "type": "idle",
+      "timestamp": 1775985085,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 35000
+      },
+      "delta": -10
+    },
+    {
+      "id": "a5073fa9-cfb6-4347-9c0f-61a7437d8f6e",
+      "type": "idle",
+      "timestamp": 1775985120,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 35000
+      },
+      "delta": -10
+    },
+    {
+      "id": "a72e70e8-26e0-485a-b8b3-dd630c3ba19d",
+      "type": "idle",
+      "timestamp": 1775985155,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 35001
+      },
+      "delta": -10
+    },
+    {
+      "id": "a088b649-3723-436f-a454-d7c61cb7da35",
+      "type": "idle",
+      "timestamp": 1775985190,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 34999
+      },
+      "delta": -10
+    },
+    {
+      "id": "56ad32cb-3410-4231-85bd-9f285a656985",
+      "type": "idle",
+      "timestamp": 1775985220,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 30001
+      },
+      "delta": -10
+    },
+    {
+      "id": "49644618-b89b-40ab-b74d-93b170c6c7c9",
+      "type": "idle",
+      "timestamp": 1775985255,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 34999
+      },
+      "delta": -10
+    },
+    {
+      "id": "b3cbfbea-64e2-4952-a1fe-841313a5afa6",
+      "type": "idle",
+      "timestamp": 1775985290,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 35000
+      },
+      "delta": -10
+    },
+    {
+      "id": "3df11d4e-6169-45ed-aa77-dbff4778fa52",
+      "type": "idle",
+      "timestamp": 1775985325,
+      "project": "G84_P2_AA",
+      "metadata": {
+        "inactivityMs": 35000
+      },
+      "delta": -10
     }
   ],
   "inventory": [
@@ -845,490 +1171,964 @@
       "purchasedAt": 1775919099984
     }
   ],
-  "chatHistory": [
+  "chatProfiles": [
     {
-      "author": "StackTraceSam",
-      "text": "ese refactor tiene main character energy",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "1311031b-48af-40c8-86be-c09786a9f14f",
-      "timestamp": 1775919091341
-    },
-    {
-      "author": "StackTraceSam",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "2352bd0c-f476-4f2d-bd73-e5ba2b54fe88",
-      "timestamp": 1775919091517
-    },
-    {
-      "author": "ConsoleKnight",
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "26ca2391-b862-4b25-b656-3ba3184107df",
-      "timestamp": 1775919091679
-    },
-    {
-      "author": "RefactorRaccoon",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "f9b10aaf-9219-40ef-ad2b-3bf7d5d51e40",
-      "timestamp": 1775919091850
-    },
-    {
-      "author": "StackTraceSam",
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "fbc0d3aa-2431-4ff1-bf09-d607c533b924",
-      "timestamp": 1775919092012
-    },
-    {
-      "author": "NullPointerNina",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "c7fa1b8f-3a88-435f-b256-067193ae17f5",
-      "timestamp": 1775919092174
-    },
-    {
-      "author": "NullPointerNina",
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "c5fa69ee-a576-4f78-855a-995e44fd712d",
-      "timestamp": 1775919092328
-    },
-    {
-      "author": "RefactorRaccoon",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "6a20d8d9-7a49-482c-a079-1ae7ea48d9c0",
-      "timestamp": 1775919092497
-    },
-    {
-      "author": "ActuallySensei",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "hay al menos dos patrones más elegantes",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "3db5c5ad-f8c5-450c-a887-3d44b03165e0",
-      "timestamp": 1775926787769
-    },
-    {
-      "author": "TrollCompiler85",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "0d4968dd-dc56-49f4-ad8b-64813a557a27",
-      "timestamp": 1775926789818
-    },
-    {
-      "author": "TiaCookie",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "beb93927-cadc-4aaa-b90a-db4642e8f1c6",
-      "timestamp": 1775926791894
-    },
-    {
-      "author": "Salt40475",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "daa52f0b-e2ec-4815-8f9d-f04b4083e8b6",
-      "timestamp": 1775926794086
-    },
-    {
-      "author": "CryCompiler84",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "7f28546e-c464-487a-b4d3-ded9c8b04cdf",
-      "timestamp": 1775926848629
-    },
-    {
-      "author": "Madre_Buffer",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "385b7baa-040c-4632-95d2-e3dbfb9fbcc0",
-      "timestamp": 1775926871698
-    },
-    {
-      "author": "RoadmapOps14",
+      "id": "persona:boss_don_sprint:bfe961c0-c41f-49c2-af07-dfa4c777a887",
+      "author": "DonOps92",
       "role": "jefe",
       "personaId": "boss_don_sprint",
-      "text": "ese teclado no se paga solo",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "2e294595-d28a-4f06-8a3a-4cdf803f019d",
-      "timestamp": 1775926940988
+      "source": "openai",
+      "firstSeenAt": 1775984090295,
+      "lastSeenAt": 1775984091907,
+      "messageCount": 1
     },
     {
-      "author": "Lambda_Semicolon",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "hay al menos dos patrones más elegantes",
-      "kind": "chat",
+      "id": "persona:boss_don_sprint:8bed8833-a01b-48d4-a7f6-c0fb5c0b72c3",
+      "author": "Deadline_Sprint_95",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
       "source": "fallback",
-      "id": "910af759-acba-45d1-8ed4-5771a498ccc8",
-      "timestamp": 1775952097330
+      "firstSeenAt": 1775984124733,
+      "lastSeenAt": 1775984161147,
+      "messageCount": 2
     },
     {
-      "author": "DoctorExplains",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "técnicamente eso se podía escribir mejor",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "19b2e627-d5d0-4a9d-a52a-0242b5b1c070",
-      "timestamp": 1775952099461
-    },
-    {
-      "author": "Cry_Zero_47",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "0f62d760-13fe-457b-af75-7b457677a24a",
-      "timestamp": 1775952101577
-    },
-    {
-      "author": "Abuela_Stack",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "d32f5c75-9af1-4103-8dc1-4adc2f5a1d5b",
-      "timestamp": 1775952103618
-    },
-    {
-      "author": "Troll_Zero_19",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "ese refactor tiene main character energy",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "aabb9f96-f8fa-492e-8088-aa658f485960",
-      "timestamp": 1775952106021
-    },
-    {
-      "author": "ActuallyFactory",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "hay al menos dos patrones más elegantes",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "d2df0dff-87fb-4c0e-a38b-57435c2f27b4",
-      "timestamp": 1775952109440
-    },
-    {
-      "author": "SaltLord12",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "28fcbf88-5217-4154-9e6c-0d1e761e3d4e",
-      "timestamp": 1775952111495
-    },
-    {
-      "author": "Salt_Compiler_35",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "ese refactor tiene main character energy",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "9979801d-9433-4127-9ce2-03384c658233",
-      "timestamp": 1775952113542
-    },
-    {
-      "author": "RatioByte83",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "509c673f-7a9b-4300-a31a-42b82d07b7d9",
-      "timestamp": 1775952116032
-    },
-    {
-      "author": "Actually_Guru",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "hay al menos dos patrones más elegantes",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "054d3730-9198-4171-a459-a6345b3e1c82",
-      "timestamp": 1775952119198
-    },
-    {
-      "author": "ActuallyGuru",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "técnicamente eso se podía escribir mejor",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "78e7b826-edc8-4223-b650-59a01d9f43de",
-      "timestamp": 1775952121593
-    },
-    {
-      "author": "Salt_404_50",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "ese refactor tiene main character energy",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "4763796e-cd60-433a-9d4a-72b6585238c9",
-      "timestamp": 1775952130828
-    },
-    {
-      "author": "Doctor_Factory",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "técnicamente eso se podía escribir mejor",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "fc633adc-e9ac-486f-9903-cf25b8775c6a",
-      "timestamp": 1775952132934
-    },
-    {
-      "author": "WhatIs_Please_99",
+      "id": "persona:noob_whatisjava:13aaf836-f629-47ca-a9e7-a1f033003b8f",
+      "author": "NoobJava76",
       "role": "noob",
       "personaId": "noob_whatisjava",
-      "text": "programar siempre parece escribir hechizos",
+      "source": "openai",
+      "firstSeenAt": 1775984776992,
+      "lastSeenAt": 1775984885873,
+      "messageCount": 2
+    },
+    {
+      "id": "persona:hater_lagzero:53cfe17c-8977-4751-9bff-cc07ade26949",
+      "author": "SaltZero10",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "source": "openai",
+      "firstSeenAt": 1775984774661,
+      "lastSeenAt": 1775984890585,
+      "messageCount": 5
+    },
+    {
+      "id": "persona:knowitall_semicolon:515704b7-3b9e-4810-a894-216c5f14e53b",
+      "author": "Actually_Sensei",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "source": "openai",
+      "firstSeenAt": 1775984910753,
+      "lastSeenAt": 1775984911882,
+      "messageCount": 1
+    },
+    {
+      "id": "persona:knowitall_semicolon:f29447ed-db85-422f-a1d0-96ced396347c",
+      "author": "Pattern_Guru",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "source": "openai",
+      "firstSeenAt": 1775984915467,
+      "lastSeenAt": 1775984916387,
+      "messageCount": 1
+    },
+    {
+      "id": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
+      "author": "DoctorFactory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "source": "openai",
+      "firstSeenAt": 1775984778128,
+      "lastSeenAt": 1775984919564,
+      "messageCount": 4
+    },
+    {
+      "id": "viewer:viewer_471",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "source": "viewer",
+      "firstSeenAt": 1775983640437,
+      "lastSeenAt": 1775985136813,
+      "messageCount": 34
+    },
+    {
+      "id": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "source": "openai",
+      "firstSeenAt": 1775984189732,
+      "lastSeenAt": 1775985326801,
+      "messageCount": 20
+    }
+  ],
+  "chatHistory": [
+    {
+      "id": "1fa4e3e3-4246-487b-88eb-35ce35f69e89",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "Hola",
       "kind": "chat",
-      "source": "fallback",
-      "id": "79ad410e-2bee-4951-b264-0a8db93a8b54",
-      "timestamp": 1775952135083
+      "source": "viewer",
+      "timestamp": 1775984677012,
+      "replyTo": null
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "viewer_471, hola, gracias por no mejorar la racha, sigue así campeón.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "8c8e05db-a141-4095-a7ba-768b5bce2c24",
+        "author": "viewer_471",
+        "text": "Hola"
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "viewer_471"
+      },
+      "id": "aae3194b-15a8-4c06-b1e3-0cf284cdba43",
+      "timestamp": 1775984687179
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "Hola viewer_471, bienvenido al nivel de inactividad, ¿quieres que active el modo productividad?",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "a0f4a9af-fed4-4898-b8de-f4a3679334e4",
+        "author": "viewer_471",
+        "text": "Hola"
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "viewer_471"
+      },
+      "id": "4c9ba186-06b0-46ef-a3bc-35b9409c85e9",
+      "timestamp": 1775984723214
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "Viewer_471, si estás tan callado estamos todos en modo pausa, actívate ya.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "2a89d761-2622-49a7-81b1-4d7f6c89c161",
+        "author": "viewer_471",
+        "text": "Hola"
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "viewer_471"
+      },
+      "id": "0ff70098-2959-4dcf-a01e-9fe35ac423b7",
+      "timestamp": 1775984757095
+    },
+    {
+      "author": "SaltZero10",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "profileId": "persona:hater_lagzero:53cfe17c-8977-4751-9bff-cc07ade26949",
+      "profileFirstSeenAt": 1775984774661,
+      "text": "Claro, activa el modo productividad y apaga la cámara mientras tanto.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "4c9ba186-06b0-46ef-a3bc-35b9409c85e9",
+        "author": "PM_Tracker_33",
+        "text": "Hola viewer_471, bienvenido al nivel de inactividad, ¿quieres que active el modo productividad?"
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "PM_Tracker_33"
+      },
+      "id": "fdac750b-a4dc-440b-abb1-750041e03237",
+      "timestamp": 1775984775387
+    },
+    {
+      "author": "SaltZero10",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "profileId": "persona:hater_lagzero:53cfe17c-8977-4751-9bff-cc07ade26949",
+      "profileFirstSeenAt": 1775984774661,
+      "text": "Claro, porque tu cara de programador es todo un show sin bugs ni pausas.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "0ff70098-2959-4dcf-a01e-9fe35ac423b7",
+        "author": "PM_Tracker_33",
+        "text": "Viewer_471, si estás tan callado estamos todos en modo pausa, actívate ya."
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "PM_Tracker_33"
+      },
+      "id": "801e3e94-2f10-44b4-9c1b-6bc16cf13e2d",
+      "timestamp": 1775984776411
+    },
+    {
+      "author": "NoobJava76",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "profileId": "persona:noob_whatisjava:13aaf836-f629-47ca-a9e7-a1f033003b8f",
+      "profileFirstSeenAt": 1775984776992,
+      "text": "Modo productividad activado suena a magia, PM_Tracker_33, ¿me convierto en ninja?",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "4c9ba186-06b0-46ef-a3bc-35b9409c85e9",
+        "author": "PM_Tracker_33",
+        "text": "Hola viewer_471, bienvenido al nivel de inactividad, ¿quieres que active el modo productividad?"
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "PM_Tracker_33"
+      },
+      "id": "de7034f5-758b-45fb-8633-45edb291b458",
+      "timestamp": 1775984778174
+    },
+    {
+      "author": "DoctorFactory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "profileId": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
+      "profileFirstSeenAt": 1775984778128,
+      "text": "DoctorFactory: Con un cambio de solo ese tamaño, tu código tiene menos bugs que tu café matutino.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": null,
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": null
+      },
+      "id": "63f0dde4-03db-42a8-8b77-3242d8d6de11",
+      "timestamp": 1775984778869
+    },
+    {
+      "author": "SaltZero10",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "profileId": "persona:hater_lagzero:53cfe17c-8977-4751-9bff-cc07ade26949",
+      "profileFirstSeenAt": 1775984774661,
+      "text": "Claro PM_Tracker_33, aquí callado pensando en lo que de verdad importa: el próximo error.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "0ff70098-2959-4dcf-a01e-9fe35ac423b7",
+        "author": "PM_Tracker_33",
+        "text": "Viewer_471, si estás tan callado estamos todos en modo pausa, actívate ya."
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "PM_Tracker_33"
+      },
+      "id": "aaa192b4-0160-4e1b-80c9-2d98297388f0",
+      "timestamp": 1775984781325
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "PM_Tracker_33 aquí, 68 espectadores esperando, ¿cuándo dejamos el modo zombie? ¡A mover!",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": null,
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": null
+      },
+      "id": "00dd867f-4807-414f-837d-4a64963be910",
+      "timestamp": 1775984811841
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "DoctorFactory, hasta tu café tiene mejor estabilidad, ¡pero ojo con esos bugs!",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "63f0dde4-03db-42a8-8b77-3242d8d6de11",
+        "author": "DoctorFactory",
+        "text": "DoctorFactory: Con un cambio de solo ese tamaño, tu código tiene menos bugs que tu café matutino."
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "DoctorFactory"
+      },
+      "id": "3e942dda-6618-46a8-baef-d7c6c4090c5e",
+      "timestamp": 1775984846554
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "SaltZero10, ese error será tu próximo regalito, no nos defraudes esta vez.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "aaa192b4-0160-4e1b-80c9-2d98297388f0",
+        "author": "SaltZero10",
+        "text": "Claro PM_Tracker_33, aquí callado pensando en lo que de verdad importa: el próximo error."
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "SaltZero10"
+      },
+      "id": "ecb8f793-b772-4b7d-bcd3-8cac18e8b2c3",
+      "timestamp": 1775984881782
+    },
+    {
+      "author": "NoobJava76",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "profileId": "persona:noob_whatisjava:13aaf836-f629-47ca-a9e7-a1f033003b8f",
+      "profileFirstSeenAt": 1775984776992,
+      "text": "O sea, ¿qué es eso de racha? ¿Se gana por codificar rápido?",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": null,
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": null
+      },
+      "id": "c37ad8de-36d9-48b6-b9c8-0a4007d50b54",
+      "timestamp": 1775984885873
+    },
+    {
+      "author": "DoctorFactory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "profileId": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
+      "profileFirstSeenAt": 1775984778128,
+      "text": "PM_Tracker_33, tranquilo, el regalo será un patch firmado y certificado, ni lo verás llegar.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "ecb8f793-b772-4b7d-bcd3-8cac18e8b2c3",
+        "author": "PM_Tracker_33",
+        "text": "SaltZero10, ese error será tu próximo regalito, no nos defraudes esta vez."
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "PM_Tracker_33"
+      },
+      "id": "f47e20ee-e8e3-4bd0-9cf2-4e824029ba5e",
+      "timestamp": 1775984886694
+    },
+    {
+      "author": "SaltZero10",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "profileId": "persona:hater_lagzero:53cfe17c-8977-4751-9bff-cc07ade26949",
+      "profileFirstSeenAt": 1775984774661,
+      "text": "145 y celebras como si hubieras ganado la Champions de bugs.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": null,
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": null
+      },
+      "id": "60322e09-6ac8-4fee-8e6f-5426d61a7cbb",
+      "timestamp": 1775984888021
+    },
+    {
+      "author": "SaltZero10",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "profileId": "persona:hater_lagzero:53cfe17c-8977-4751-9bff-cc07ade26949",
+      "profileFirstSeenAt": 1775984774661,
+      "text": "¿Racha de 3? Ni para un café alcanza eso.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": null,
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": null
+      },
+      "id": "24c57c36-0298-4743-937a-d7c70133e007",
+      "timestamp": 1775984890172
+    },
+    {
+      "author": "SaltZero10",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "profileId": "persona:hater_lagzero:53cfe17c-8977-4751-9bff-cc07ade26949",
+      "profileFirstSeenAt": 1775984774661,
+      "text": "PM_Tracker_33, tu predicción es tan acertada como este código sin sentido.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "ecb8f793-b772-4b7d-bcd3-8cac18e8b2c3",
+        "author": "PM_Tracker_33",
+        "text": "SaltZero10, ese error será tu próximo regalito, no nos defraudes esta vez."
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "PM_Tracker_33"
+      },
+      "id": "13f42cf2-5868-408c-b976-ae9e6e4bb276",
+      "timestamp": 1775984890585
+    },
+    {
+      "author": "DoctorFactory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "profileId": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
+      "profileFirstSeenAt": 1775984778128,
+      "text": "155 puntos y racha 4, ¿seguro que no copiaste de Stack Overflow?",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": null,
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": null
+      },
+      "id": "c155c267-5107-4e67-9ab8-952575f2c27b",
+      "timestamp": 1775984894578
+    },
+    {
+      "author": "DoctorFactory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "profileId": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
+      "profileFirstSeenAt": 1775984778128,
+      "text": "DoctorFactory recomienda comentar ese 1 en changeLength para que nadie pierda la razón.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": null,
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": null
+      },
+      "id": "7daf63b2-1561-491e-b79e-e30e4294f97e",
+      "timestamp": 1775984909733
+    },
+    {
+      "author": "DoctorFactory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "profileId": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
+      "profileFirstSeenAt": 1775984778128,
+      "text": "NoobJava76, racha es número de éxitos seguidos, no velocidad, ojo al dato.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "c37ad8de-36d9-48b6-b9c8-0a4007d50b54",
+        "author": "NoobJava76",
+        "text": "O sea, ¿qué es eso de racha? ¿Se gana por codificar rápido?"
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "NoobJava76"
+      },
+      "id": "d3fabac4-8ac7-4c56-b8b1-9a4522b8625b",
+      "timestamp": 1775984910551
     },
     {
       "author": "Actually_Sensei",
       "role": "listillo",
       "personaId": "knowitall_semicolon",
-      "text": "técnicamente eso se podía escribir mejor",
+      "profileId": "persona:knowitall_semicolon:515704b7-3b9e-4810-a894-216c5f14e53b",
+      "profileFirstSeenAt": 1775984910753,
+      "text": "DoctorFactory, claro, racha no es TPS; es una serie, no un cronómetro. Aprende Java bien.",
       "kind": "chat",
-      "source": "fallback",
-      "id": "b6bd3e96-7604-4ec4-af0d-741047a4518e",
-      "timestamp": 1775952137929
+      "source": "openai",
+      "replyTo": {
+        "id": "d3fabac4-8ac7-4c56-b8b1-9a4522b8625b",
+        "author": "DoctorFactory",
+        "text": "NoobJava76, racha es número de éxitos seguidos, no velocidad, ojo al dato."
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "DoctorFactory"
+      },
+      "id": "58bcaa46-71c1-4504-b733-0cce2652259f",
+      "timestamp": 1775984911882
     },
     {
-      "author": "AprendiendoJava70",
-      "role": "noob",
-      "personaId": "noob_whatisjava",
-      "text": "programar siempre parece escribir hechizos",
+      "author": "Pattern_Guru",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "profileId": "persona:knowitall_semicolon:f29447ed-db85-422f-a1d0-96ced396347c",
+      "profileFirstSeenAt": 1775984915467,
+      "text": "DoctorFactory, claro que sí, comentar un 1 evita debates infinitos sin sentido.",
       "kind": "chat",
-      "source": "fallback",
-      "id": "274b5747-5f0a-4b15-8806-288c5c8740cb",
-      "timestamp": 1775952159103
+      "source": "openai",
+      "replyTo": {
+        "id": "7daf63b2-1561-491e-b79e-e30e4294f97e",
+        "author": "DoctorFactory",
+        "text": "DoctorFactory recomienda comentar ese 1 en changeLength para que nadie pierda la razón."
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "DoctorFactory"
+      },
+      "id": "bfee8416-034e-41aa-9be7-faa2191e8e2f",
+      "timestamp": 1775984916387
     },
     {
-      "author": "DonOps53",
+      "author": "DoctorFactory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "profileId": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
+      "profileFirstSeenAt": 1775984778128,
+      "text": "SaltZero10, tu comentario es tan punzante como un null sin catch, cuidado.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "13f42cf2-5868-408c-b976-ae9e6e4bb276",
+        "author": "SaltZero10",
+        "text": "PM_Tracker_33, tu predicción es tan acertada como este código sin sentido."
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "SaltZero10"
+      },
+      "id": "d648f794-d6c0-474b-be76-1f924b1aa5ba",
+      "timestamp": 1775984919564
+    },
+    {
+      "author": "PM_Tracker_33",
       "role": "jefe",
       "personaId": "boss_don_sprint",
-      "text": "ese teclado no se paga solo",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "Yeah, Actually_Sensei, la racha y TPS no son lo mismo, but keep schooling, maestro.",
       "kind": "chat",
-      "source": "fallback",
-      "id": "24de64ec-d188-4243-b6b2-aa70379289b6",
-      "timestamp": 1775952181093
+      "source": "openai",
+      "replyTo": {
+        "id": "58bcaa46-71c1-4504-b733-0cce2652259f",
+        "author": "Actually_Sensei",
+        "text": "DoctorFactory, claro, racha no es TPS; es una serie, no un cronómetro. Aprende Java bien."
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "Actually_Sensei"
+      },
+      "id": "ba0b6943-aa10-4ecb-acef-b9e5599ed977",
+      "timestamp": 1775984946701
     },
     {
-      "author": "Aprendiendo_Please_96",
-      "role": "noob",
-      "personaId": "noob_whatisjava",
-      "text": "programar siempre parece escribir hechizos",
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "DoctorFactory, ya, noobJava76 necesita café más que explicaciones, ¿o qué?",
       "kind": "chat",
-      "source": "fallback",
-      "id": "2b1b2d1b-a282-4f8a-bfb0-ffd95c1cb29c",
-      "timestamp": 1775952203206
+      "source": "openai",
+      "replyTo": {
+        "id": "d3fabac4-8ac7-4c56-b8b1-9a4522b8625b",
+        "author": "DoctorFactory",
+        "text": "NoobJava76, racha es número de éxitos seguidos, no velocidad, ojo al dato."
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "DoctorFactory"
+      },
+      "id": "a09422c9-2704-4d87-9957-637d85c2e221",
+      "timestamp": 1775984981723
     },
     {
-      "author": "Troll_Byte_59",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "ese refactor tiene main character energy",
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "DoctorFactory, gracias por la clase exprés, NoobJava76 ya apuntó, menos charla, más código.",
       "kind": "chat",
-      "source": "fallback",
-      "id": "1a465ba9-abe9-48a5-b883-9e4498c92b16",
-      "timestamp": 1775952206397
+      "source": "openai",
+      "replyTo": {
+        "id": "d3fabac4-8ac7-4c56-b8b1-9a4522b8625b",
+        "author": "DoctorFactory",
+        "text": "NoobJava76, racha es número de éxitos seguidos, no velocidad, ojo al dato."
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "DoctorFactory"
+      },
+      "id": "bd9be4eb-5482-47f3-8b0b-91dddb8c4c48",
+      "timestamp": 1775985016638
     },
     {
-      "author": "Type_Sensei",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "técnicamente eso se podía escribir mejor",
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "Pattern_Guru, un 1 es el botón de pánico para evitar perder el hilo, gracias por eso.",
       "kind": "chat",
-      "source": "fallback",
-      "id": "792f8d96-d145-48c0-8c41-92fb501e42ca",
-      "timestamp": 1775952208516
+      "source": "openai",
+      "replyTo": {
+        "id": "bfee8416-034e-41aa-9be7-faa2191e8e2f",
+        "author": "Pattern_Guru",
+        "text": "DoctorFactory, claro que sí, comentar un 1 evita debates infinitos sin sentido."
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "Pattern_Guru"
+      },
+      "id": "32096cc9-64ce-40a3-811f-67029c07e25c",
+      "timestamp": 1775985052084
     },
     {
-      "author": "Abuela_Null",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "clean code arc unlocked",
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "DoctorFactory, menos charla y más acción, que la inactividad no suma ni un punto.",
       "kind": "chat",
-      "source": "fallback",
-      "id": "96256150-0072-4405-8d5d-9fe85af20b91",
-      "timestamp": 1775952210593
+      "source": "openai",
+      "replyTo": {
+        "id": "d3fabac4-8ac7-4c56-b8b1-9a4522b8625b",
+        "author": "DoctorFactory",
+        "text": "NoobJava76, racha es número de éxitos seguidos, no velocidad, ojo al dato."
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "DoctorFactory"
+      },
+      "id": "4ccde3f8-f604-4642-bac4-42f3a08768c5",
+      "timestamp": 1775985088009
     },
     {
-      "author": "Pattern_Factory",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "técnicamente eso se podía escribir mejor",
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "DoctorFactory, ese comentario sí que lanzó una excepción en mi paciencia, sutil pero letal.",
       "kind": "chat",
-      "source": "fallback",
-      "id": "341b7d38-ed98-48ba-9d0a-793b90987f1e",
-      "timestamp": 1775952212648
+      "source": "openai",
+      "replyTo": {
+        "id": "d648f794-d6c0-474b-be76-1f924b1aa5ba",
+        "author": "DoctorFactory",
+        "text": "SaltZero10, tu comentario es tan punzante como un null sin catch, cuidado."
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "DoctorFactory"
+      },
+      "id": "e60f5df1-abf6-4065-8636-b5b75518dfb0",
+      "timestamp": 1775985121903
     },
     {
-      "author": "TiaNull",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "ese refactor tiene main character energy",
+      "id": "a56fbc7e-bcaa-4f53-bce4-af1d3f9ab37f",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "drghu",
       "kind": "chat",
-      "source": "fallback",
-      "id": "bbe04e66-256d-4f30-bd0c-21a13f22b3ff",
-      "timestamp": 1775952216878
+      "source": "viewer",
+      "timestamp": 1775985129964,
+      "replyTo": null
     },
     {
-      "author": "Type_Explains",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "hay al menos dos patrones más elegantes",
+      "id": "dfab83d3-f5f1-48a8-90ec-61657bd5a13b",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "chvjbk",
       "kind": "chat",
-      "source": "fallback",
-      "id": "157b195a-974c-49f4-bb41-04c30d4c4be9",
-      "timestamp": 1775952219084
+      "source": "viewer",
+      "timestamp": 1775985131335,
+      "replyTo": null
     },
     {
-      "author": "MamaStack",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "ese refactor tiene main character energy",
+      "id": "dc567b31-f3a0-459e-9a13-97b4ba7ff9ce",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "chvjhk",
       "kind": "chat",
-      "source": "fallback",
-      "id": "65e70ab7-6629-4128-afd3-98cda88dba64",
-      "timestamp": 1775952221220
+      "source": "viewer",
+      "timestamp": 1775985132297,
+      "replyTo": null
     },
     {
-      "author": "RatioByte39",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "ese refactor tiene main character energy",
+      "id": "641907d5-3e1d-4343-b5d4-9924ad6fc0fb",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "n",
       "kind": "chat",
-      "source": "fallback",
-      "id": "e8b62420-b6aa-459c-bc7e-243099bf99e9",
-      "timestamp": 1775952223344
+      "source": "viewer",
+      "timestamp": 1775985133236,
+      "replyTo": null
     },
     {
-      "author": "LagLord46",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "clean code arc unlocked",
+      "id": "eb0686f2-dcf3-45f6-b020-8f131949b6c1",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "ñ",
       "kind": "chat",
-      "source": "fallback",
-      "id": "43beaa22-7d63-4998-bd2f-611f3cb4bec5",
-      "timestamp": 1775952225646
+      "source": "viewer",
+      "timestamp": 1775985134052,
+      "replyTo": null
     },
     {
-      "author": "TrollByte68",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "clean code arc unlocked",
+      "id": "998b6a91-e689-4e38-b52e-76c7b142c4d3",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "ñ",
       "kind": "chat",
-      "source": "fallback",
-      "id": "aee19582-5830-411a-b97d-c37044a9d3ff",
-      "timestamp": 1775952228140
+      "source": "viewer",
+      "timestamp": 1775985134240,
+      "replyTo": null
     },
     {
-      "author": "TrollZero76",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "ese refactor tiene main character energy",
+      "id": "b28d19cd-f5e0-4c8a-9763-fc8900cfdd1f",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "ñ",
       "kind": "chat",
-      "source": "fallback",
-      "id": "4b1d92bc-68c6-4e4b-98e1-9d8eda5fb94a",
-      "timestamp": 1775952230687
+      "source": "viewer",
+      "timestamp": 1775985134425,
+      "replyTo": null
     },
     {
-      "author": "Senora_Buffer",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "ese refactor tiene main character energy",
+      "id": "934e2644-2771-4104-a985-93fe93fad752",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "ñ",
       "kind": "chat",
-      "source": "fallback",
-      "id": "ae7bb7bd-fb5a-49c2-accf-ec25f3636a15",
-      "timestamp": 1775952233040
+      "source": "viewer",
+      "timestamp": 1775985134600,
+      "replyTo": null
     },
     {
-      "author": "LambdaExplains",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "técnicamente eso se podía escribir mejor",
+      "id": "7e18dc43-b2d6-4fcc-960a-eacd8155a94a",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "ñ",
       "kind": "chat",
-      "source": "fallback",
-      "id": "e2181aa9-652e-4456-ba36-e838ef5571c1",
-      "timestamp": 1775952235132
+      "source": "viewer",
+      "timestamp": 1775985134812,
+      "replyTo": null
     },
     {
-      "author": "SaltZero50",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "ese refactor tiene main character energy",
+      "id": "556852ed-85bf-422a-a626-d995bf93ac40",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "ñ",
       "kind": "chat",
-      "source": "fallback",
-      "id": "45806e24-8aa9-4b46-8e78-e90193946f6f",
-      "timestamp": 1775952237288
+      "source": "viewer",
+      "timestamp": 1775985135012,
+      "replyTo": null
     },
     {
-      "author": "Type_Guru",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "técnicamente eso se podía escribir mejor",
+      "id": "155e9a43-e3aa-444c-814f-79f73fd2776f",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "ñ",
       "kind": "chat",
-      "source": "fallback",
-      "id": "e0f74340-beee-49d5-9a43-86e96b520670",
-      "timestamp": 1775952239394
+      "source": "viewer",
+      "timestamp": 1775985135202,
+      "replyTo": null
     },
     {
-      "author": "PatternGuru",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "técnicamente eso se podía escribir mejor",
+      "id": "73dbd391-ec31-41fa-b19f-20c551a3b724",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "ñ",
       "kind": "chat",
-      "source": "fallback",
-      "id": "33c1de57-dd19-4220-938c-31e728973ec4",
-      "timestamp": 1775952242465
+      "source": "viewer",
+      "timestamp": 1775985135395,
+      "replyTo": null
     },
     {
-      "author": "Lambda_Sensei",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "text": "técnicamente eso se podía escribir mejor",
+      "id": "f0f5f7e1-4005-4a0a-a565-afb5e8520e6f",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "ñ",
       "kind": "chat",
-      "source": "fallback",
-      "id": "d973fcf5-37fd-4596-b5b5-260182dac2e4",
-      "timestamp": 1775952244501
+      "source": "viewer",
+      "timestamp": 1775985135793,
+      "replyTo": null
+    },
+    {
+      "id": "a94690ed-35f7-4488-bb6c-922bc3d89e03",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "ñ",
+      "kind": "chat",
+      "source": "viewer",
+      "timestamp": 1775985135978,
+      "replyTo": null
+    },
+    {
+      "id": "3919dc15-4da9-4adf-b167-a04195865625",
+      "author": "viewer_471",
+      "role": "viewer",
+      "personaId": "viewer",
+      "profileId": "viewer:viewer_471",
+      "text": "ñ",
+      "kind": "chat",
+      "source": "viewer",
+      "timestamp": 1775985136813,
+      "replyTo": null
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "G84_P2_AA en modo zombie, alguien recuerde respirar y codear por favor.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": null,
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": null
+      },
+      "id": "57f46f83-3a00-47f6-ae71-75a1f7f9291b",
+      "timestamp": 1775985156719
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "54 espectadores mirando el bostezo, activa esa racha antes que la pantalla se congele.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": null,
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": null
+      },
+      "id": "9d669635-b6fd-4da9-9c9a-15336508aab9",
+      "timestamp": 1775985191635
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "viewer_471, tu ñ no suma, pero sí distrae, vamos a enfocarnos que esto rinde.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "3919dc15-4da9-4adf-b167-a04195865625",
+        "author": "viewer_471",
+        "text": "ñ"
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "viewer_471"
+      },
+      "id": "87ef3d99-92ed-4aaf-a7a2-a57c51c2beea",
+      "timestamp": 1775985221536
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "viewer_471, ese comentario vale más que tu actividad, ponle ganas o pásate a dormir.",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "73dbd391-ec31-41fa-b19f-20c551a3b724",
+        "author": "viewer_471",
+        "text": "ñ"
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "viewer_471"
+      },
+      "id": "d0269109-329b-498f-9fdb-e70ce0939a6c",
+      "timestamp": 1775985256767
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "viewer_471, tu ñ me dejó igual que el sistema: sin respuestas. ¿Vamos mejorando?",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": {
+        "id": "3919dc15-4da9-4adf-b167-a04195865625",
+        "author": "viewer_471",
+        "text": "ñ"
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "viewer_471"
+      },
+      "id": "e059bec2-f858-4f06-bbb3-4a89ec14e3fc",
+      "timestamp": 1775985291781
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "45 espectadores y nadie reacciona, ¿y eso lo llamas actividad, G84_P2_AA?",
+      "kind": "chat",
+      "source": "openai",
+      "replyTo": null,
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": null
+      },
+      "id": "b90aa0cc-c75f-4e3c-9725-ebac3c273293",
+      "timestamp": 1775985326801
     }
   ],
   "alertHistory": [
@@ -1357,7 +2157,7 @@
       }
     }
   ],
-  "lastEventAt": 1775952244,
-  "lastEventType": "coding",
+  "lastEventAt": 1775985325,
+  "lastEventType": "idle",
   "enabled": true
 }

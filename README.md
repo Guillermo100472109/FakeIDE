@@ -11,6 +11,36 @@ Plugin JetBrains + backend en tiempo real + frontend web para convertir eventos 
 - `src/`: plugin JetBrains basado en IntelliJ Platform.
 - `backend/`: servidor Node.js con Express + Socket.IO.
 - `docs/`: contratos de integración para el equipo.
+- `frontend/`: overlay/vista web (React + Vite).
+
+## Ejecución manual (plugin -> vista web)
+
+1. Levanta el backend (API + Socket.IO) en `http://localhost:3000`:
+
+```bash
+cd backend
+cp .env.example .env
+npm install
+npm run dev
+```
+
+2. Levanta la vista web (Vite) y abre la URL que te imprima (normalmente `http://localhost:5173`):
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+3. Arranca un IDE sandbox con el plugin cargado (desarrollo):
+
+```bash
+./gradlew runIde
+```
+
+4. En el IDE sandbox, abre la tool window `Streamer Status` (menú `View` -> `Tool Windows` -> `Streamer Status`) y verifica que sincroniza con el backend.
+
+5. Genera eventos (escribir código, ejecutar, provocar error, etc.) y mira la vista web en el navegador: deberías ver actualizaciones en tiempo real vía Socket.IO.
 
 ## Backend MVP
 

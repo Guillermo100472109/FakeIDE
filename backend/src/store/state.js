@@ -6,6 +6,7 @@ export function createDefaultState() {
     totalEvents: 0,
     eventHistory: [],
     inventory: [],
+    chatProfiles: [],
     chatHistory: [],
     alertHistory: [],
     lastEventAt: null,
@@ -34,6 +35,25 @@ function trimHistory(items, maxSize) {
 
 export function recordChatMessage(message) {
   state.chatHistory = trimHistory([...state.chatHistory, cloneValue(message)], 50);
+  return getStateSnapshot();
+}
+
+export function upsertChatProfiles(profiles) {
+  const incomingProfiles = Array.isArray(profiles) ? profiles : [profiles];
+  const byId = new Map(state.chatProfiles.map((profile) => [profile.id, cloneValue(profile)]));
+
+  incomingProfiles.filter(Boolean).forEach((profile) => {
+    const current = byId.get(profile.id) ?? {};
+    byId.set(profile.id, {
+      ...current,
+      ...cloneValue(profile),
+    });
+  });
+
+  state.chatProfiles = trimHistory(
+    [...byId.values()].sort((left, right) => (left.lastSeenAt ?? 0) - (right.lastSeenAt ?? 0)),
+    80,
+  );
   return getStateSnapshot();
 }
 
