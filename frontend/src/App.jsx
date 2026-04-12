@@ -91,8 +91,7 @@ function roleBadge(role) {
 }
 
 function buildViewerAlias() {
-  const suffix = Math.floor(Math.random() * 900) + 100;
-  return `viewer_${suffix}`;
+  return "JetBrains";
 }
 
 // ─── Hook: Socket.io ──────────────────────────────────────────────────────────
@@ -326,7 +325,7 @@ function ChatPanel({ messages, score, streak, connected, viewers, viewerName }) 
         <div className="chat-header">
           <div className="chat-header__titles">
             <span className="chat-title">Chat del stream</span>
-            <span className="chat-subtitle">Hablando como {viewerName}</span>
+            <span className="chat-subtitle">Hablando como JetBrains</span>
           </div>
           <div className="chat-meta">
           <span className="viewer-count">
@@ -425,7 +424,7 @@ function ScreenShare({ stream, onStart, onStop, active }) {
                 <div className="screenshare-placeholder">
                   <div className="screenshare-placeholder__inner">
                     <div className="screenshare-icon">🖥</div>
-                    <h2 className="screenshare-title">GuillerDev</h2>
+                    <h2 className="screenshare-title">JetBrains</h2>
                     <p className="screenshare-sub">Esperando screenshare del IDE...</p>
                     <button className="screenshare-btn" onClick={onStart}>
                       Compartir pantalla
@@ -529,7 +528,7 @@ export default function App() {
             </div>
           </div>
           <div className="topbar__center">
-            <span className="topbar__channel">GuillerDev</span>
+            <span className="topbar__channel"></span>
             <span className="topbar__game" style={{ color: cfg.color }}>{cfg.label}</span>
           </div>
           <div className="topbar__right">
@@ -573,7 +572,7 @@ export default function App() {
 
             <div className="stream-infobar">
               <div className="stream-infobar__left">
-                <span className="stream-infobar__name">GuillerDev</span>
+                <span className="stream-infobar__name">JetBrains</span>
                 <span className="stream-infobar__desc">Programando en directo — FakeIDE</span>
               </div>
               <div className="stream-infobar__tags">
