@@ -4,13 +4,20 @@
     <vendor>Guillermo</vendor>
 
     <description><![CDATA[
-        Plugin de integración para Streamer. Captura eventos de escritura (coding), ejecución (run) e inactividad (idle).
+        Plugin de integración para Streamer. Captura eventos de escritura (coding), ejecución (run), inactividad (idle) y errores.
     ]]></description>
 
     <depends>com.intellij.modules.platform</depends>
 
     <extensions defaultExtensionNs="com.intellij">
         <postStartupActivity implementation="com.github.guillermo100472109.fakeide.PluginStartupActivity"/>
+        
+        <applicationService serviceImplementation="com.github.guillermo100472109.fakeide.FakeIDESettings"/>
+        
+        <applicationConfigurable parentId="tools"
+                                 instance="com.github.guillermo100472109.fakeide.FakeIDESettingsConfigurable"
+                                 id="com.github.guillermo100472109.fakeide.settings"
+                                 displayName="FakeIDE"/>
 
         <toolWindow id="Streamer Status"
                     anchor="right"

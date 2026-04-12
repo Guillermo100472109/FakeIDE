@@ -1,495 +1,540 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState, useCallback } from "react";
 import "./App.css";
 
-const API_BASE = (import.meta.env.VITE_API_BASE ?? "http://localhost:3000").replace(/\/$/, "");
-const REFRESH_MS = 1200;
+const SOCKET_URL = import.meta.env.VITE_API_BASE ?? "http://localhost:3000";
+const API_BASE = SOCKET_URL.replace(/\/$/, "");
 
-const TEST_EVENTS = [
-  { type: "coding", label: "POST coding", tone: "primary" },
-  { type: "run", label: "POST run", tone: "success" },
-  { type: "error", label: "POST error", tone: "danger" },
-  { type: "idle", label: "POST idle", tone: "muted" },
-];
+// ─── Estado config ────────────────────────────────────────────────────────────
+const STATE_CONFIG = {
+  coding: {
+    label: "PROGRAMANDO",
+    color: "#00d4aa",
+    colorRgb: "0,212,170",
+    badge: "💻 coding",
+    description: "Escribiendo código en vivo",
+    overlayEmoji: "💻",
+    overlayTitle: "En modo código",
+    overlaySubtitle: "El stream está programando",
+    ambientClass: "ambient--coding",
+  },
+  run: {
+    label: "EJECUTANDO",
+    color: "#f5a623",
+    colorRgb: "245,166,35",
+    badge: "▶ running",
+    description: "Compilando y ejecutando",
+    overlayEmoji: "▶",
+    overlayTitle: "¡Ejecutando!",
+    overlaySubtitle: "Compilación en curso...",
+    ambientClass: "ambient--run",
+  },
+  error: {
+    label: "ERROR",
+    color: "#ff4444",
+    colorRgb: "255,68,68",
+    badge: "✖ error",
+    description: "Houston, tenemos un problema",
+    overlayEmoji: "💥",
+    overlayTitle: "ERROR DETECTADO",
+    overlaySubtitle: "El chat lo ha visto todo",
+    ambientClass: "ambient--error",
+  },
+  idle: {
+    label: "AFK",
+    color: "#9b9b9b",
+    colorRgb: "155,155,155",
+    badge: "⏸ idle",
+    description: "El streamer ha desaparecido...",
+    overlayEmoji: "😴",
+    overlayTitle: "Streamer AFK",
+    overlaySubtitle: "El teclado descansa...",
+    ambientClass: "ambient--idle",
+  },
+  default: {
+    label: "EN DIRECTO",
+    color: "#9147ff",
+    colorRgb: "145,71,255",
+    badge: "● LIVE",
+    description: "Stream activo",
+    overlayEmoji: "⚡",
+    overlayTitle: "En directo",
+    overlaySubtitle: "FakeIDE streaming",
+    ambientClass: "ambient--default",
+  },
+};
 
-function formatTimestamp(timestamp) {
-  if (!timestamp) return "Sin datos";
-  const normalized = timestamp > 9_999_999_999 ? timestamp : timestamp * 1000;
-  return new Intl.DateTimeFormat("es-ES", {
-    hour: "2-digit",
-    minute: "2-digit",
-    second: "2-digit",
-  }).format(new Date(normalized));
+const HIGHLIGHTED_EVENTS = new Set(["coding", "run", "error", "idle"]);
+
+function getCfg(type) {
+  return STATE_CONFIG[type] || STATE_CONFIG.default;
 }
 
-function eventLabel(type) {
-  switch (type) {
-    case "coding":
-      return "Programando";
-    case "run":
-      return "Ejecutando";
-    case "error":
-      return "Error";
-    case "idle":
-      return "Inactivo";
-    case "commit":
-      return "Commit";
-    case "focus_gain":
-      return "Con foco";
-    case "focus_lost":
-      return "Sin foco";
-    case "function_complete":
-      return "Funcion completada";
-    case "docs_active":
-      return "Leyendo docs";
-    case "camera_presence":
-      return "Camara activa";
-    case "system_enabled":
-      return "Sistema activado";
-    case "system_disabled":
-      return "Sistema desactivado";
-    default:
-      return type ?? "Esperando";
-  }
+function formatTime(ts) {
+  if (!ts) return "";
+  const d = new Date(ts > 9_999_999_999 ? ts : ts * 1000);
+  return d.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" });
 }
 
-async function fetchJson(path, options) {
-  const response = await fetch(`${API_BASE}${path}`, {
-    headers: {
-      "Content-Type": "application/json",
-    },
-    ...options,
-  });
-
-  if (!response.ok) {
-    const text = await response.text();
-    throw new Error(text || `HTTP ${response.status}`);
-  }
-
-  return response.json();
-}
-
-function MetricCard({ label, value, hint }) {
-  return (
-    <article className="metric-card">
-      <span className="metric-label">{label}</span>
-      <strong className="metric-value">{value}</strong>
-      <span className="metric-hint">{hint}</span>
-    </article>
-  );
-}
-
-function EventList({ title, items, emptyText, renderItem }) {
-  return (
-    <section className="panel">
-      <div className="panel-head">
-        <h3>{title}</h3>
-      </div>
-      <div className="stack-list">
-        {items.length === 0 ? <p className="empty-state">{emptyText}</p> : items.map(renderItem)}
-      </div>
-    </section>
-  );
-}
-
-export default function App() {
-  const videoRef = useRef(null);
-  const [mode, setMode] = useState("home");
-  const [cameraOn, setCameraOn] = useState(false);
-  const [streaming, setStreaming] = useState(false);
-  const [loading, setLoading] = useState(true);
-  const [requestState, setRequestState] = useState("idle");
-  const [postFeedback, setPostFeedback] = useState("");
-  const [systemToggleBusy, setSystemToggleBusy] = useState(false);
-  const [chatInput, setChatInput] = useState("");
-  const [localMessages, setLocalMessages] = useState([]);
-  const [backend, setBackend] = useState({
-    state: null,
-    events: [],
-    messages: [],
-    alerts: [],
-    rewards: [],
-    error: "",
-  });
-
-  const refreshDashboard = async () => {
-    try {
-      const [statePayload, eventsPayload, chatPayload, alertsPayload, rewardsPayload] = await Promise.all([
-        fetchJson("/state"),
-        fetchJson("/history/events?limit=12"),
-        fetchJson("/history/chat?limit=8"),
-        fetchJson("/history/alerts?limit=6"),
-        fetchJson("/rewards"),
-      ]);
-
-      setBackend({
-        state: statePayload.state,
-        events: [...eventsPayload.events].reverse(),
-        messages: [...chatPayload.messages].reverse(),
-        alerts: [...alertsPayload.alerts].reverse(),
-        rewards: rewardsPayload.rewards,
-        error: "",
-      });
-    } catch (error) {
-      setBackend((current) => ({
-        ...current,
-        error: error.message,
-      }));
-    } finally {
-      setLoading(false);
-    }
+function roleBadge(role) {
+  const map = {
+    jefe:               { label: "👔 jefe",      color: "#f5a623" },
+    madre:              { label: "💜 madre",      color: "#c084fc" },
+    hater:              { label: "💀 hater",      color: "#ff4444" },
+    listillo:           { label: "🤓 sabelotodo", color: "#00bcd4" },
+    detector_de_fallos: { label: "🐛 QA",         color: "#ff9800" },
+    noob:               { label: "🐣 noob",       color: "#8bc34a" },
+    caotico:            { label: "🌀 caos",       color: "#e91e63" },
+    system:             { label: "⚙ sistema",    color: "#607d8b" },
+    viewer:             { label: "👤 tú",         color: "#9147ff" },
   };
+  return map[role] || null;
+}
+
+// ─── Hook: Socket.io ──────────────────────────────────────────────────────────
+function useSocket(url) {
+  const [connected, setConnected]   = useState(false);
+  const [lastUpdate, setLastUpdate] = useState(null);
+  const [state, setState]           = useState(null);
 
   useEffect(() => {
-    refreshDashboard();
-    const timer = window.setInterval(refreshDashboard, REFRESH_MS);
-    return () => window.clearInterval(timer);
+    let socket = null;
+    const connect = async () => {
+      try {
+        const { io } = await import("https://cdn.socket.io/4.7.5/socket.io.esm.min.js");
+        socket = io(url, { transports: ["websocket", "polling"] });
+        socket.on("connect",       () => setConnected(true));
+        socket.on("disconnect",    () => setConnected(false));
+        socket.on("state:sync",    (d) => setState(d));
+        socket.on("stream:update", (d) => setLastUpdate(d));
+      } catch (e) {
+        console.warn("Socket.io:", e);
+      }
+    };
+    connect();
+    return () => socket?.disconnect();
+  }, [url]);
+
+  return { connected, lastUpdate, state };
+}
+
+// ─── Hook: Chat con marcado de evento ─────────────────────────────────────────
+function useChat(lastUpdate, initMessages) {
+  const [messages, setMessages] = useState([]);
+
+  useEffect(() => {
+    if (!initMessages?.length) return;
+    setMessages(
+        [...initMessages].reverse().slice(0, 30).map((m) => ({
+          ...m,
+          id: m.id || `${m.author}-${m.timestamp}`,
+          eventType: null,
+          isNew: false,
+        }))
+    );
   }, []);
 
   useEffect(() => {
-    if (!postFeedback) return undefined;
-    const timer = window.setTimeout(() => setPostFeedback(""), 2400);
-    return () => window.clearTimeout(timer);
-  }, [postFeedback]);
+    if (!lastUpdate) return;
+    const incoming = lastUpdate.messages || (lastUpdate.message ? [lastUpdate.message] : []);
+    if (!incoming.length) return;
 
-  const startCamera = async () => {
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
-      if (videoRef.current) {
-        videoRef.current.srcObject = stream;
-      }
-      setCameraOn(true);
-    } catch {
-      setPostFeedback("No se pudo acceder a la camara");
-    }
-  };
+    const triggerType  = lastUpdate.event?.type || null;
+    const isHighlighted = HIGHLIGHTED_EVENTS.has(triggerType);
 
-  const stopCamera = () => {
-    const stream = videoRef.current?.srcObject;
-    if (stream) {
-      stream.getTracks().forEach((track) => track.stop());
-    }
-    if (videoRef.current) {
-      videoRef.current.srcObject = null;
-    }
-    setCameraOn(false);
-  };
+    setMessages((prev) => {
+      const withoutNew = prev.map((m) => ({ ...m, isNew: false }));
+      const newMsgs = incoming.filter(Boolean).map((m) => ({
+        ...m,
+        id: m.id || `${m.author}-${Date.now()}-${Math.random()}`,
+        timestamp: m.timestamp || Date.now(),
+        eventType: isHighlighted ? triggerType : null,
+        isNew: true,
+      }));
+      return [...newMsgs, ...withoutNew].slice(0, 80);
+    });
+  }, [lastUpdate]);
 
-  const toggleCamera = () => {
-    if (cameraOn) stopCamera();
-    else startCamera();
-  };
+  return messages;
+}
 
-  const sendEvent = async (type) => {
-    setRequestState(type);
-    try {
-      await fetchJson("/event", {
-        method: "POST",
-        body: JSON.stringify({
-          type,
-          timestamp: Math.floor(Date.now() / 1000),
-          project: "FakeIDE Frontend",
-          metadata: {
-            source: "frontend-debug",
-          },
-        }),
-      });
-      setPostFeedback(`POST /event ${type} enviado`);
-      await refreshDashboard();
-    } catch (error) {
-      setPostFeedback(`Fallo en POST /event: ${error.message}`);
-    } finally {
-      setRequestState("idle");
-    }
-  };
+function usePrevious(value) {
+  const ref = useRef(undefined);
+  useEffect(() => { ref.current = value; });
+  return ref.current;
+}
 
-  const toggleSystem = async () => {
-    if (!backend.state) return;
-    setSystemToggleBusy(true);
-    try {
-      await fetchJson("/system/toggle", {
-        method: "POST",
-        body: JSON.stringify({
-          enabled: !backend.state.enabled,
-        }),
-      });
-      await refreshDashboard();
-    } catch (error) {
-      setPostFeedback(`No se pudo cambiar el sistema: ${error.message}`);
-    } finally {
-      setSystemToggleBusy(false);
-    }
-  };
+// ─── Overlay de transición de estado ─────────────────────────────────────────
+function StateOverlay({ eventType, trigger }) {
+  const [visible, setVisible] = useState(false);
+  const [current, setCurrent] = useState(eventType);
+  const prevTrigger = usePrevious(trigger);
 
-  const redeemReward = async (rewardId) => {
-    try {
-      await fetchJson("/rewards/redeem", {
-        method: "POST",
-        body: JSON.stringify({ rewardId }),
-      });
-      setPostFeedback(`Reward ${rewardId} canjeada`);
-      await refreshDashboard();
-    } catch (error) {
-      setPostFeedback(`No se pudo canjear: ${error.message}`);
-    }
-  };
+  useEffect(() => {
+    if (!trigger || trigger === prevTrigger) return;
+    if (!HIGHLIGHTED_EVENTS.has(eventType))  return;
 
-  const sendLocalMessage = () => {
-    const text = chatInput.trim();
-    if (!text) return;
-    setLocalMessages((current) => [
-      {
-        id: `${Date.now()}`,
-        author: "Viewer local",
-        text,
-        timestamp: Date.now(),
-      },
-      ...current,
-    ]);
-    setChatInput("");
-  };
+    setCurrent(eventType);
+    setVisible(true);
+    const t = setTimeout(() => setVisible(false), 2600);
+    return () => clearTimeout(t);
+  }, [trigger]);
 
-  const state = backend.state;
-  const mergedMessages = useMemo(() => {
-    const remote = backend.messages.map((message) => ({
-      id: message.id ?? `${message.author}-${message.timestamp}`,
-      author: message.author,
-      text: message.text,
-      timestamp: message.timestamp,
-      source: message.source,
-    }));
-    return [...localMessages, ...remote]
-      .sort((a, b) => b.timestamp - a.timestamp)
-      .slice(0, 10);
-  }, [backend.messages, localMessages]);
-
-  const heroStatus = state?.enabled ? eventLabel(state.lastEventType) : "Sistema apagado";
-  const heroMeta = state
-    ? `Ultimo update ${formatTimestamp(state.lastEventAt)}`
-    : backend.error || "Esperando backend";
+  const cfg = getCfg(current);
+  if (!visible) return null;
 
   return (
-    <div className="app-shell">
-      <header className="hero-band">
-        <div className="hero-copy">
-          <p className="eyebrow">Frontend conectado al backend del plugin</p>
-          <h1>FakeIDE Live Control Room</h1>
-          <p className="hero-text">
-            Visualiza en tiempo casi real los `POST /event` que salen del IDE, inspecciona score y streak,
-            y dispara eventos de prueba desde la web para validar la integración completa.
-          </p>
+      <div
+          className={`state-overlay state-overlay--${current}`}
+          style={{ "--oc": cfg.colorRgb }}
+      >
+        <div className="state-overlay__inner">
+          <div className="state-overlay__emoji">{cfg.overlayEmoji}</div>
+          <div className="state-overlay__title">{cfg.overlayTitle}</div>
+          <div className="state-overlay__sub">{cfg.overlaySubtitle}</div>
         </div>
-        <div className="hero-status-card">
-          <span className="status-pill">{backend.error ? "Backend con errores" : "Backend online"}</span>
-          <strong>{heroStatus}</strong>
-          <span>{heroMeta}</span>
-          <code>{API_BASE}</code>
+      </div>
+  );
+}
+
+// ─── Banner de estado (esquina superior izquierda) ────────────────────────────
+function StateBanner({ eventType }) {
+  const cfg = getCfg(eventType);
+  return (
+      <div
+          className={`state-banner state-banner--${eventType || "default"}`}
+          style={{ "--sc": cfg.color, "--scRgb": cfg.colorRgb }}
+      >
+        <span className="state-banner__dot" />
+        <span className="state-banner__badge">{cfg.badge}</span>
+        <span className="state-banner__desc">{cfg.description}</span>
+      </div>
+  );
+}
+
+// ─── Toast de alertas ─────────────────────────────────────────────────────────
+function AlertToast({ alert }) {
+  if (!alert) return null;
+  const icons = { warning: "⚠", reward: "🎁", subscription: "⭐", bits: "💎", system: "⚙" };
+  return (
+      <div className={`alert-toast alert-toast--${alert.kind}`}>
+        <span>{icons[alert.kind] || "📢"}</span>
+        <span>{alert.text}</span>
+      </div>
+  );
+}
+
+// ─── Mensaje de chat ──────────────────────────────────────────────────────────
+function ChatMessage({ msg }) {
+  const badge   = roleBadge(msg.role);
+  const cfg     = msg.eventType ? getCfg(msg.eventType) : null;
+  const isEvent = !!cfg;
+
+  return (
+      <div
+          className={[
+            "chat-msg",
+            isEvent    ? `chat-msg--event chat-msg--${msg.eventType}` : "",
+            msg.isNew  ? "chat-msg--new"  : "",
+            msg.source === "openai" ? "chat-msg--ai" : "",
+          ].filter(Boolean).join(" ")}
+          style={isEvent ? { "--ec": cfg.color, "--ecRgb": cfg.colorRgb } : {}}
+      >
+        {isEvent && (
+            <span className="chat-msg__event-pill" title={cfg.label}>
+          {cfg.overlayEmoji}
+        </span>
+        )}
+        <div className="chat-msg__body">
+          <div className="chat-msg__header">
+            {badge && (
+                <span className="chat-msg__role" style={{ color: badge.color }}>
+              {badge.label}
+            </span>
+            )}
+            <span
+                className="chat-msg__author"
+                style={{ color: badge?.color || (isEvent ? cfg.color : "#9147ff") }}
+            >
+            {msg.author}
+          </span>
+            <span className="chat-msg__time">{formatTime(msg.timestamp)}</span>
+          </div>
+          <p className="chat-msg__text">{msg.text}</p>
         </div>
-      </header>
+      </div>
+  );
+}
 
-      <nav className="mode-switcher">
-        <button className={mode === "home" ? "active" : ""} onClick={() => setMode("home")}>
-          Resumen
-        </button>
-        <button className={mode === "watch" ? "active" : ""} onClick={() => setMode("watch")}>
-          Ver stream
-        </button>
-        <button className={mode === "stream" ? "active" : ""} onClick={() => setMode("stream")}>
-          Panel streamer
-        </button>
-      </nav>
+// ─── Chat panel ───────────────────────────────────────────────────────────────
+function ChatPanel({ messages, score, streak, connected, viewers }) {
+  const listRef = useRef(null);
+  const [input, setInput]         = useState("");
+  const [localMsgs, setLocalMsgs] = useState([]);
 
-      <main className="dashboard">
-        <section className="metrics-grid">
-          <MetricCard label="Estado" value={heroStatus} hint={state?.enabled ? "Aceptando eventos" : "Eventos ignorados"} />
-          <MetricCard label="Score" value={state?.score ?? "--"} hint={`Delta visible via /event`} />
-          <MetricCard label="Viewers" value={state?.viewers ?? "--"} hint="Simulados por backend" />
-          <MetricCard label="Streak" value={state?.streak ?? "--"} hint="Racha actual" />
-          <MetricCard label="Eventos" value={state?.totalEvents ?? "--"} hint="Total persistido" />
-          <MetricCard label="Ultimo POST" value={formatTimestamp(state?.lastEventAt)} hint={state?.lastEventType ? eventLabel(state.lastEventType) : "Sin actividad"} />
-        </section>
+  const all = [...localMsgs, ...messages].slice(0, 80);
 
-        {mode === "home" && (
-          <section className="layout-grid">
-            <section className="panel panel--featured">
-              <div className="panel-head">
-                <div>
-                  <p className="panel-kicker">Monitor de integracion</p>
-                  <h2>Los POST del plugin aparecen aqui</h2>
+  useEffect(() => {
+    if (!listRef.current) return;
+    const el = listRef.current;
+    const atBottom = el.scrollHeight - el.scrollTop - el.clientHeight < 120;
+    if (atBottom) el.scrollTop = el.scrollHeight;
+  }, [all.length]);
+
+  const sendLocal = () => {
+    const t = input.trim();
+    if (!t) return;
+    setLocalMsgs((p) => [
+      { id: Date.now(), author: "Tú", text: t, timestamp: Date.now(), role: "viewer", isNew: true },
+      ...p,
+    ]);
+    setInput("");
+  };
+
+  return (
+      <aside className="chat-panel">
+        <div className="chat-header">
+          <span className="chat-title">Chat del stream</span>
+          <div className="chat-meta">
+          <span className="viewer-count">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" />
+            </svg>
+            {(viewers ?? 0).toLocaleString()}
+          </span>
+            <div className={`conn-dot ${connected ? "conn-dot--on" : ""}`} />
+          </div>
+        </div>
+
+        <div className="chat-scorebar">
+          <div className="chat-score-item">
+            <span className="chat-score-label">SCORE</span>
+            <span className="chat-score-value">{score ?? 0}</span>
+          </div>
+          {streak > 0 && (
+              <div className="chat-score-item chat-score-item--streak">
+                <span className="chat-score-label">RACHA</span>
+                <span className="chat-score-value">🔥 {streak}</span>
+              </div>
+          )}
+        </div>
+
+        <div className="chat-messages" ref={listRef}>
+          {all.length === 0 && (
+              <div className="chat-empty">Esperando mensajes del chat...</div>
+          )}
+          {all.map((m) => <ChatMessage key={m.id} msg={m} />)}
+        </div>
+
+        <div className="chat-input-row">
+          <input
+              className="chat-input"
+              value={input}
+              onChange={(e) => setInput(e.target.value)}
+              onKeyDown={(e) => e.key === "Enter" && sendLocal()}
+              placeholder="Enviar mensaje..."
+          />
+          <button className="chat-send" onClick={sendLocal}>→</button>
+        </div>
+      </aside>
+  );
+}
+
+// ─── PiP Cámara ───────────────────────────────────────────────────────────────
+function PiPCamera({ stream, onToggle, active }) {
+  const videoRef = useRef(null);
+  useEffect(() => {
+    if (videoRef.current && stream) videoRef.current.srcObject = stream;
+  }, [stream]);
+
+  return (
+      <div className={`pip-camera ${active ? "pip-camera--active" : ""}`}>
+        {active && stream
+            ? <video ref={videoRef} autoPlay muted playsInline className="pip-video" />
+            : (
+                <div className="pip-placeholder">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" opacity="0.35">
+                    <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z" />
+                  </svg>
+                  <span>Sin cámara</span>
                 </div>
-                <button className="ghost-button" onClick={refreshDashboard}>
-                  Refrescar
-                </button>
-              </div>
-              <p className="panel-copy">
-                Si el IDE original manda `coding`, `run`, `error` o `idle`, este panel lo reflejara leyendo el backend.
-                Tambien puedes usar el laboratorio de pruebas para forzar eventos manuales.
-              </p>
-              <div className="event-ribbon">
-                {backend.events.slice(0, 4).map((event) => (
-                  <div className="event-chip" key={event.id}>
-                    <span>{eventLabel(event.type)}</span>
-                    <small>{formatTimestamp(event.timestamp)}</small>
-                  </div>
-                ))}
-              </div>
-            </section>
+            )
+        }
+        <button className="pip-toggle" onClick={onToggle}>
+          {active ? "📷" : "📷✕"}
+        </button>
+      </div>
+  );
+}
 
-            <section className="panel">
-              <div className="panel-head">
-                <h3>Laboratorio POST</h3>
-                <span className="muted-text">{postFeedback || "Listo para probar"}</span>
-              </div>
-              <div className="button-row">
-                {TEST_EVENTS.map((event) => (
-                  <button
-                    key={event.type}
-                    className={`action-button ${event.tone}`}
-                    disabled={requestState !== "idle"}
-                    onClick={() => sendEvent(event.type)}
-                  >
-                    {requestState === event.type ? "Enviando..." : event.label}
-                  </button>
-                ))}
-              </div>
-              <div className="button-row">
-                <button className="outline-button" disabled={!state || systemToggleBusy} onClick={toggleSystem}>
-                  {systemToggleBusy ? "Actualizando..." : state?.enabled ? "Apagar sistema" : "Encender sistema"}
-                </button>
-              </div>
-            </section>
+// ─── Screenshare ──────────────────────────────────────────────────────────────
+function ScreenShare({ stream, onStart, onStop, active }) {
+  const videoRef = useRef(null);
+  useEffect(() => {
+    if (videoRef.current) videoRef.current.srcObject = stream || null;
+  }, [stream]);
 
-            <EventList
-              title="Timeline de eventos"
-              items={backend.events}
-              emptyText={loading ? "Cargando eventos..." : "Todavia no han entrado eventos."}
-              renderItem={(event) => (
-                <article className="list-card" key={event.id}>
-                  <div>
-                    <strong>{eventLabel(event.type)}</strong>
-                    <p>{event.project || "Sin proyecto"} · delta {event.delta}</p>
-                  </div>
-                  <time>{formatTimestamp(event.timestamp)}</time>
-                </article>
-              )}
-            />
-
-            <EventList
-              title="Alertas backend"
-              items={backend.alerts}
-              emptyText="Sin alertas."
-              renderItem={(alert) => (
-                <article className="list-card" key={alert.id}>
-                  <div>
-                    <strong>{alert.kind}</strong>
-                    <p>{alert.text}</p>
-                  </div>
-                  <time>{formatTimestamp(alert.timestamp)}</time>
-                </article>
-              )}
-            />
-          </section>
-        )}
-
-        {mode === "watch" && (
-          <section className="layout-grid layout-grid--watch">
-            <section className="panel panel--stage">
-              <div className="fake-stream">
-                <div className="fake-stream__header">
-                  <span className="live-dot" />
-                  <span>Directo activo</span>
-                </div>
-                <div className="fake-stream__body">
-                  <strong>{heroStatus}</strong>
-                  <p>{heroMeta}</p>
-                </div>
-              </div>
-            </section>
-
-            <EventList
-              title="Chat generado por backend"
-              items={mergedMessages}
-              emptyText="Sin mensajes."
-              renderItem={(message) => (
-                <article className="chat-card" key={message.id}>
-                  <div className="chat-card__head">
-                    <strong>{message.author}</strong>
-                    <time>{formatTimestamp(message.timestamp)}</time>
-                  </div>
-                  <p>{message.text}</p>
-                </article>
-              )}
-            />
-          </section>
-        )}
-
-        {mode === "stream" && (
-          <section className="layout-grid layout-grid--stream">
-            <section className="panel panel--stage">
-              <div className="camera-shell">
-                <video className="camera-feed" ref={videoRef} autoPlay muted playsInline />
-                {!cameraOn && <div className="camera-overlay">Camara apagada</div>}
-              </div>
-              <div className="button-row">
-                <button className="action-button primary" onClick={toggleCamera}>
-                  {cameraOn ? "Desactivar camara" : "Activar camara"}
-                </button>
-                <button
-                  className={`action-button ${streaming ? "muted" : "danger"}`}
-                  onClick={() => setStreaming((current) => !current)}
-                >
-                  {streaming ? "Cerrar directo" : "Iniciar directo"}
-                </button>
-              </div>
-            </section>
-
-            <section className="panel">
-              <div className="panel-head">
-                <h3>Chat local de pruebas</h3>
-              </div>
-              <div className="composer">
-                <input
-                  value={chatInput}
-                  onChange={(event) => setChatInput(event.target.value)}
-                  placeholder="Escribe un mensaje local..."
-                />
-                <button className="outline-button" onClick={sendLocalMessage}>
-                  Enviar
-                </button>
-              </div>
-              <div className="stack-list">
-                {mergedMessages.map((message) => (
-                  <article className="chat-card" key={message.id}>
-                    <div className="chat-card__head">
-                      <strong>{message.author}</strong>
-                      <time>{formatTimestamp(message.timestamp)}</time>
-                    </div>
-                    <p>{message.text}</p>
-                  </article>
-                ))}
-              </div>
-            </section>
-
-            <section className="panel">
-              <div className="panel-head">
-                <h3>Tienda</h3>
-                <span className="muted-text">Score actual {state?.score ?? 0}</span>
-              </div>
-              <div className="reward-grid">
-                {backend.rewards.map((reward) => (
-                  <article className="reward-card" key={reward.id}>
-                    <strong>{reward.name}</strong>
-                    <p>{reward.description}</p>
-                    <span>{reward.cost} pts</span>
-                    <button className="outline-button" onClick={() => redeemReward(reward.id)}>
-                      Canjear
+  return (
+      <div className="screenshare">
+        {active && stream
+            ? <video ref={videoRef} autoPlay playsInline className="screenshare-video" />
+            : (
+                <div className="screenshare-placeholder">
+                  <div className="screenshare-placeholder__inner">
+                    <div className="screenshare-icon">🖥</div>
+                    <h2 className="screenshare-title">GuillerDev</h2>
+                    <p className="screenshare-sub">Esperando screenshare del IDE...</p>
+                    <button className="screenshare-btn" onClick={onStart}>
+                      Compartir pantalla
                     </button>
-                  </article>
-                ))}
-              </div>
-            </section>
-          </section>
+                  </div>
+                </div>
+            )
+        }
+        {active && (
+            <button className="screenshare-stop" onClick={onStop}>✕ Detener</button>
         )}
-      </main>
-    </div>
+      </div>
+  );
+}
+
+// ─── App ──────────────────────────────────────────────────────────────────────
+export default function App() {
+  const { connected, lastUpdate, state } = useSocket(SOCKET_URL);
+
+  const [cameraStream,  setCameraStream]  = useState(null);
+  const [cameraActive,  setCameraActive]  = useState(false);
+  const [screenStream,  setScreenStream]  = useState(null);
+  const [screenActive,  setScreenActive]  = useState(false);
+  const [toastAlert,    setToastAlert]    = useState(null);
+  const [initMessages,  setInitMessages]  = useState([]);
+
+  useEffect(() => {
+    fetch(`${API_BASE}/history/chat?limit=20`)
+        .then((r) => r.json())
+        .then((d) => setInitMessages(d.messages || []))
+        .catch(() => {});
+  }, []);
+
+  const messages = useChat(lastUpdate, initMessages);
+
+  useEffect(() => {
+    if (!lastUpdate?.alerts?.length) return;
+    const a = lastUpdate.alerts[0];
+    if (!a) return;
+    setToastAlert(a);
+    const t = setTimeout(() => setToastAlert(null), 4000);
+    return () => clearTimeout(t);
+  }, [lastUpdate]);
+
+  const toggleCamera = useCallback(async () => {
+    if (cameraActive) {
+      cameraStream?.getTracks().forEach((t) => t.stop());
+      setCameraStream(null); setCameraActive(false);
+    } else {
+      try {
+        const s = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+        setCameraStream(s); setCameraActive(true);
+      } catch { alert("No se pudo acceder a la cámara"); }
+    }
+  }, [cameraActive, cameraStream]);
+
+  const startScreen = useCallback(async () => {
+    try {
+      const s = await navigator.mediaDevices.getDisplayMedia({ video: { cursor: "always" }, audio: false });
+      setScreenStream(s); setScreenActive(true);
+      s.getVideoTracks()[0].addEventListener("ended", () => { setScreenStream(null); setScreenActive(false); });
+    } catch { /* cancelado */ }
+  }, []);
+
+  const stopScreen = useCallback(() => {
+    screenStream?.getTracks().forEach((t) => t.stop());
+    setScreenStream(null); setScreenActive(false);
+  }, [screenStream]);
+
+  const currentEvent   = state?.lastEventType || lastUpdate?.event?.type;
+  const cfg            = getCfg(currentEvent);
+  const overlayTrigger = lastUpdate?.event?.timestamp;
+
+  return (
+      <div
+          className={`twitch-layout ${cfg.ambientClass}`}
+          style={{ "--ac": cfg.colorRgb }}
+      >
+        {/* ── Topbar ── */}
+        <header className="topbar">
+          <div className="topbar__left">
+          <span className="topbar__logo">
+            <span className="topbar__logo-icon">⚡</span>FakeIDE
+          </span>
+            <div className={`live-badge ${connected ? "live-badge--on" : "live-badge--off"}`}>
+              <span className="live-dot" />
+              {connected ? "EN DIRECTO" : "OFFLINE"}
+            </div>
+          </div>
+          <div className="topbar__center">
+            <span className="topbar__channel">GuillerDev</span>
+            <span className="topbar__game" style={{ color: cfg.color }}>{cfg.label}</span>
+          </div>
+          <div className="topbar__right">
+          <span className="viewer-count">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" />
+            </svg>
+            {(state?.viewers ?? 0).toLocaleString()}
+          </span>
+            <div className="topbar-score">
+              <span className="topbar-score__label">SCORE</span>
+              <span className="topbar-score__val">{state?.score ?? 0}</span>
+            </div>
+            {(state?.streak ?? 0) > 0 && (
+                <div className="topbar-score topbar-score--streak">
+                  <span className="topbar-score__label">RACHA</span>
+                  <span className="topbar-score__val">🔥{state.streak}</span>
+                </div>
+            )}
+          </div>
+        </header>
+
+        {/* ── Main area ── */}
+        <div className="main-area">
+          <div className="stream-viewport">
+            {/* Fondo de ambiente */}
+            <div className="stream-ambient" />
+
+            <ScreenShare stream={screenStream} active={screenActive} onStart={startScreen} onStop={stopScreen} />
+
+            {/* Overlay central de transición */}
+            <StateOverlay eventType={currentEvent} trigger={overlayTrigger} />
+
+            {/* Overlays esquina superior izquierda */}
+            <div className="stream-overlays">
+              <StateBanner eventType={currentEvent} />
+              {toastAlert && <AlertToast alert={toastAlert} />}
+            </div>
+
+            <PiPCamera stream={cameraStream} active={cameraActive} onToggle={toggleCamera} />
+
+            <div className="stream-infobar">
+              <div className="stream-infobar__left">
+                <span className="stream-infobar__name">GuillerDev</span>
+                <span className="stream-infobar__desc">Programando en directo — FakeIDE</span>
+              </div>
+              <div className="stream-infobar__tags">
+                <span className="stream-tag">Programming</span>
+                <span className="stream-tag">IntelliJ</span>
+                <span className="stream-tag">Kotlin</span>
+              </div>
+            </div>
+          </div>
+
+          <ChatPanel
+              messages={messages}
+              score={state?.score}
+              streak={state?.streak}
+              connected={connected}
+              viewers={state?.viewers}
+          />
+        </div>
+      </div>
   );
 }

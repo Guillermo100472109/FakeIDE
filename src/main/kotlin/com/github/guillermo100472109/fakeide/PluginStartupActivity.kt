@@ -13,41 +13,65 @@ class PluginStartupActivity : ProjectActivity {
     private val LOG = Logger.getInstance(PluginStartupActivity::class.java)
 
     private var idleTimer: Timer? = null
-    private val IDLE_THRESHOLD_MS = 60000L
+    private var lastIdleEventTime = 0L
 
     override suspend fun execute(project: Project) {
-        LOG.warn("Streamer Plugin: Inicializando en el proyecto '${project.name}'...")
+        LOG.warn("FakeIDE Plugin: Inicializando en el proyecto '${project.name}'...")
 
-        if (!isCaptureEnabled()) {
-            LOG.warn("Streamer Plugin: Modo visor activo, no se registran listeners locales")
+        val settings = FakeIDESettings.getInstance()
+        
+        if (!settings.captureEnabled) {
+            LOG.warn("FakeIDE Plugin: Captura de eventos deshabilitada, no se registran listeners")
             return
         }
 
+        // Registrar listener de cambios en documentos (escritura de código)
         EditorFactory.getInstance().eventMulticaster.addDocumentListener(
             CodingDocumentListener(),
             project
         )
 
+        // Registrar listener de ejecución (run y errores)
         project.messageBus.connect().subscribe(
             ExecutionManager.EXECUTION_TOPIC,
             RunExecutionListener()
         )
 
+        // Iniciar timer de detección de inactividad (idle)
         startIdleTimer(project)
-    }
-
-    private fun isCaptureEnabled(): Boolean {
-        return System.getProperty("fakeide.capture.enabled", "true").toBoolean()
+        
+        LOG.warn("FakeIDE Plugin: Detectador de eventos activado")
+        LOG.warn("FakeIDE Plugin: Backend URL: ${settings.backendUrl}")
+        LOG.warn("FakeIDE Plugin: Umbral de idle: ${settings.idleThresholdSeconds}s")
     }
 
     private fun startIdleTimer(project: Project) {
-        idleTimer = Timer("StreamerIdleTimer", true)
+        val settings = FakeIDESettings.getInstance()
+        val idleThresholdMs = settings.idleThresholdSeconds * 1000L
+        
+        idleTimer = Timer("StreamerIdleTimer-${project.name}", true)
+        
+        // Ejecutar cada 5 segundos para detectar inactividad
         idleTimer?.scheduleAtFixedRate(timerTask {
             val now = System.currentTimeMillis()
-            if (now - EventSender.lastActivityTime > IDLE_THRESHOLD_MS) {
-                EventSender.sendEvent("idle", project.name)
-                EventSender.lastActivityTime = now
+            val timeSinceLastActivity = now - EventSender.lastActivityTime
+            
+            // Si han pasado más del umbral configurado sin actividad
+            if (timeSinceLastActivity > idleThresholdMs) {
+                // Enviar evento idle solo una vez para evitar spamming
+                if (now - lastIdleEventTime > idleThresholdMs) {
+                    EventSender.sendEvent(
+                        "idle",
+                        projectName = project.name,
+                        metadata = mapOf(
+                            "inactivityMs" to timeSinceLastActivity,
+                        ),
+                    )
+                    lastIdleEventTime = now
+                }
             }
-        }, 10000, 10000)
+        }, 5000, 5000) // Revisar cada 5 segundos, comenzando después de 5 segundos
     }
 }
+
+

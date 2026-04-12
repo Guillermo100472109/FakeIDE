@@ -1,8 +1,8 @@
 {
-  "score": 65,
-  "viewers": 41,
-  "streak": 0,
-  "totalEvents": 37,
+  "score": 225,
+  "viewers": 78,
+  "streak": 18,
+  "totalEvents": 72,
   "eventHistory": [
     {
       "id": "b19d06a5-b0a7-4369-a2f1-41ee12d27554",
@@ -381,6 +381,458 @@
       "project": "MAD-calculator",
       "metadata": {},
       "delta": -10
+    },
+    {
+      "id": "01ed9650-3711-4359-bc73-568c14a54831",
+      "type": "coding",
+      "timestamp": 1775952097,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29897,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "d9c3e4d7-1137-4b31-9cd5-881cb4822aa4",
+      "type": "coding",
+      "timestamp": 1775952099,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29885,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "3e5ffdf9-d5ad-44b1-a861-4fdbefa3ec6e",
+      "type": "coding",
+      "timestamp": 1775952101,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29867,
+        "changeLength": 4
+      },
+      "delta": 5
+    },
+    {
+      "id": "a6b0c08b-8ae0-4f81-9daa-aa4bba610b75",
+      "type": "coding",
+      "timestamp": 1775952103,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29888,
+        "changeLength": 2
+      },
+      "delta": 5
+    },
+    {
+      "id": "46aa7dda-094f-4302-9bae-f04d22f2d2b7",
+      "type": "coding",
+      "timestamp": 1775952106,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29868,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "b15df020-5c70-43b0-87b6-320451643ef0",
+      "type": "coding",
+      "timestamp": 1775952109,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29872,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "cfdfa2b9-9073-4392-9ac8-51b33406a9ba",
+      "type": "coding",
+      "timestamp": 1775952111,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29868,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "89aea5f9-e800-4379-9ed3-66c338976376",
+      "type": "coding",
+      "timestamp": 1775952113,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29874,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "2f3488db-0fc7-4685-a99f-27554ea161a3",
+      "type": "coding",
+      "timestamp": 1775952116,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29884,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "f39710b8-10c0-43d5-88d2-52578135f5f3",
+      "type": "coding",
+      "timestamp": 1775952119,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29886,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "cec3c399-036e-410e-977c-4c000a6a69ff",
+      "type": "coding",
+      "timestamp": 1775952121,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29887,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "f770c893-c39a-4510-a66f-8d4a8caed4c6",
+      "type": "coding",
+      "timestamp": 1775952130,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29892,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "fd83fb50-3d8c-4863-be6a-b5650bb8be46",
+      "type": "coding",
+      "timestamp": 1775952132,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29895,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "85f06847-29e0-4bc8-9ef0-8f2191495e63",
+      "type": "coding",
+      "timestamp": 1775952135,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29899,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "152ce6d8-20f6-4c8d-9a90-b5bd42ec721d",
+      "type": "coding",
+      "timestamp": 1775952137,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29901,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "b544e1ec-62eb-4119-ac93-9d2d53b80066",
+      "type": "coding",
+      "timestamp": 1775952159,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29893,
+        "changeLength": 18
+      },
+      "delta": 5
+    },
+    {
+      "id": "ad2f2d6d-0147-4e5a-a9fd-341ae0abf8f4",
+      "type": "idle",
+      "timestamp": 1775952181,
+      "project": "MAD-calculator",
+      "metadata": {
+        "inactivityMs": 21991
+      },
+      "delta": -10
+    },
+    {
+      "id": "dfa61b34-4721-4bb3-8837-1e5e6f4f3432",
+      "type": "coding",
+      "timestamp": 1775952203,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29894,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "94c95323-e8da-47e0-8c50-36bea2035478",
+      "type": "coding",
+      "timestamp": 1775952206,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29910,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "9b680d64-d5c3-494c-810b-cfc51c62f65c",
+      "type": "coding",
+      "timestamp": 1775952208,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29893,
+        "changeLength": 28
+      },
+      "delta": 5
+    },
+    {
+      "id": "42939131-777a-4aac-85dc-c2512fd1ed86",
+      "type": "coding",
+      "timestamp": 1775952210,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29895,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "cc8c06c3-5321-4a73-9efb-63177c1ba6ee",
+      "type": "coding",
+      "timestamp": 1775952212,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29917,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "868ea9ea-eb2f-4cdf-93fc-59953ffd7c0a",
+      "type": "coding",
+      "timestamp": 1775952216,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29894,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "13fe4f44-8cdc-4632-bba3-403ac62e5273",
+      "type": "coding",
+      "timestamp": 1775952219,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29910,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "f753823b-819f-4f6d-85fc-e26129fe9dc3",
+      "type": "coding",
+      "timestamp": 1775952221,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29925,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "401f38e0-064d-4d72-aa2c-6736d045c52e",
+      "type": "coding",
+      "timestamp": 1775952223,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29938,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "23ef0b4b-214e-4a1c-acbf-75f688a9c941",
+      "type": "coding",
+      "timestamp": 1775952225,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29953,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "355b41a6-4445-4981-8810-10e26d77c556",
+      "type": "coding",
+      "timestamp": 1775952228,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29963,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "f48e4ddd-4596-4028-a93c-1fd30544df5d",
+      "type": "coding",
+      "timestamp": 1775952230,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29908,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "bcb60e86-eaf3-4efc-8aca-ad3673a1ad86",
+      "type": "coding",
+      "timestamp": 1775952233,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29894,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "2bd6ca1c-2d3d-4324-857b-20df20cfa0af",
+      "type": "coding",
+      "timestamp": 1775952235,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29905,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "4c6017ca-70a7-4707-bf81-1ca072730fef",
+      "type": "coding",
+      "timestamp": 1775952237,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29916,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "050e5a05-1261-415e-8c8e-893286a1d66d",
+      "type": "coding",
+      "timestamp": 1775952239,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29924,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "ddda4ca8-3953-48b6-bb35-963d882a96ff",
+      "type": "coding",
+      "timestamp": 1775952242,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29930,
+        "changeLength": 7
+      },
+      "delta": 5
+    },
+    {
+      "id": "fed6b857-33b8-4268-86e7-4c4fd7c2e873",
+      "type": "coding",
+      "timestamp": 1775952244,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29898,
+        "changeLength": 3
+      },
+      "delta": 5
     }
   ],
   "inventory": [
@@ -394,314 +846,6 @@
     }
   ],
   "chatHistory": [
-    {
-      "author": "TiaCookie",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "¿Seguro que tienes los ojos en la pantalla? Te vigilo, campeón.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "ed7c0cc2-1ff2-45f2-ad2e-cecf4d5e9207",
-      "timestamp": 1775922540896
-    },
-    {
-      "author": "AbuelaCompila",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Ay, cariño, recuerda pararte y estirar, que mamá se preocupa mucho.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "897be9b2-ad47-4280-824f-a745c70e1957",
-      "timestamp": 1775922543220
-    },
-    {
-      "author": "Senora_Cookie",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Cariño, no olvides tomar agua y estirarte un ratito, porfa.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "c7f5f9b3-96a1-4740-86ca-0fe276fa4996",
-      "timestamp": 1775922544552
-    },
-    {
-      "author": "SenoraCompila",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Ay, cariño, ¿comiste? No olvides cuidar esos ojos, que me preocupo.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "d64548fe-ac07-4696-8759-5c6e6e620272",
-      "timestamp": 1775922545884
-    },
-    {
-      "author": "MadreBuffer",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Hijo, deja la cámara y come algo más que pulgar, ¡que te veo!",
-      "kind": "chat",
-      "source": "openai",
-      "id": "e28cc72a-e5c4-45b7-9fca-84f82cdd690f",
-      "timestamp": 1775922547214
-    },
-    {
-      "author": "SenoraBuffer",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Cariño, apaga la cámara, que ni te veo ni me concentro, ¡buena racha!",
-      "kind": "chat",
-      "source": "openai",
-      "id": "d686a571-d898-494e-b165-b7b23cc1f79e",
-      "timestamp": 1775922548442
-    },
-    {
-      "author": "MadreStack",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Ay hijo, apaga esa cámara y come algo, que te vas a enfermar.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "9bb95f3f-d062-4a3f-99d6-60b015214e7f",
-      "timestamp": 1775922549672
-    },
-    {
-      "author": "RatioZero33",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "text": "Con esos números, hasta mi abuela te deja en ridículo.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "94f79ccd-31e8-4635-af87-b4607583c218",
-      "timestamp": 1775922555098
-    },
-    {
-      "author": "DeadlineTracker40",
-      "role": "jefe",
-      "personaId": "boss_don_sprint",
-      "text": "Con esa racha, FakeIDE arranca solo, no me falles ahora.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "19ee0282-e92b-47e6-8c90-11e55b29dc0d",
-      "timestamp": 1775922555098
-    },
-    {
-      "author": "AbuelaCompila",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Ay cariño, ¡baja la puntuación y ve a almorzar ya!",
-      "kind": "chat",
-      "source": "openai",
-      "id": "3c66dfaf-49fd-4da0-b796-4c68d5c9fd97",
-      "timestamp": 1775922596276
-    },
-    {
-      "author": "TraceScope17",
-      "role": "detector_de_fallos",
-      "personaId": "qa_bughunter",
-      "text": "Con 72 viewers, ¿alguno ha probado romper el auto-completado con inputs rarísimos?",
-      "kind": "chat",
-      "source": "openai",
-      "id": "27d86194-dfcf-4dc5-8e5b-07e2a0ca77d7",
-      "timestamp": 1775922600683
-    },
-    {
-      "author": "RoadmapOps73",
-      "role": "jefe",
-      "personaId": "boss_don_sprint",
-      "text": "782 sin bugs, 26 commits y 72 espectadores, ¿quién va a parar esto?",
-      "kind": "chat",
-      "source": "openai",
-      "id": "8705adc6-d259-4b43-ad1c-9175a61c77cd",
-      "timestamp": 1775922600683
-    },
-    {
-      "author": "Mama_Compila",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Hijo, recuerda comer y descansar un poco, el código puede esperar.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "b775f818-ac68-4485-869b-03b3c00b3e2e",
-      "timestamp": 1775922609577
-    },
-    {
-      "author": "TiaCompila",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "text": "Hijo, apaga la cámara y toma un descanso, que te cuido yo.",
-      "kind": "chat",
-      "source": "openai",
-      "id": "b1e9dd7d-a2ab-4b11-a616-ae30de29f259",
-      "timestamp": 1775915235963
-    },
-    {
-      "author": "ConsoleKnight",
-      "text": "momento de la verdad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "e111a959-810a-433b-b8a0-deadaa2844fd",
-      "timestamp": 1775917317193
-    },
-    {
-      "author": "NullPointerNina",
-      "text": "F en el chat",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "94186450-06e7-4910-8201-23feab7d7a56",
-      "timestamp": 1775917322144
-    },
-    {
-      "author": "StackTraceSam",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "3b6635e1-b14f-43e9-ae21-03236df31fdf",
-      "timestamp": 1775917324729
-    },
-    {
-      "author": "ConsoleKnight",
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "4f1bf2be-88a9-4cf7-bcbd-be5a4c9ea073",
-      "timestamp": 1775917359498
-    },
-    {
-      "author": "StackTraceSam",
-      "text": "streamer afk, repo en pausa",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "1a2aa04e-d310-4ebc-a6a8-0020e855f95a",
-      "timestamp": 1775917361431
-    },
-    {
-      "author": "ByteGoblin",
-      "text": "momento de la verdad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "aa8b4bbe-770d-46e6-bb09-568b3606197c",
-      "timestamp": 1775919037456
-    },
-    {
-      "author": "ByteGoblin",
-      "text": "stack trace jumpscare",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "dd1c8d43-4f6b-42f3-9b6f-c97ce8e737c5",
-      "timestamp": 1775919050710
-    },
-    {
-      "author": "StackTraceSam",
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "e131232e-edf5-4bc7-9239-3733409888e7",
-      "timestamp": 1775919087600
-    },
-    {
-      "author": "NullPointerNina",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "69bf9099-d81b-4fa6-8807-c1c8433710b9",
-      "timestamp": 1775919088526
-    },
-    {
-      "author": "ByteGoblin",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "255d35e1-039a-4355-ba6f-e02954a96ff2",
-      "timestamp": 1775919089116
-    },
-    {
-      "author": "RefactorRaccoon",
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "52a02064-b3c3-4d05-9167-89e20444f203",
-      "timestamp": 1775919089380
-    },
-    {
-      "author": "StackTraceSam",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "950d2d47-0f66-4de6-a829-059dd9645999",
-      "timestamp": 1775919089588
-    },
-    {
-      "author": "RefactorRaccoon",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "b7da19e1-a83c-4fb4-b1b6-d776caf3aa91",
-      "timestamp": 1775919089786
-    },
-    {
-      "author": "ByteGoblin",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "235faedd-c7ec-4698-be69-e6c6eb376c75",
-      "timestamp": 1775919089949
-    },
-    {
-      "author": "RefactorRaccoon",
-      "text": "ese refactor tiene main character energy",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "21875108-3bd6-4282-9d3d-5888576dba1e",
-      "timestamp": 1775919090132
-    },
-    {
-      "author": "ConsoleKnight",
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "d43d7b9b-876c-4a86-a454-7bedd4405657",
-      "timestamp": 1775919090310
-    },
-    {
-      "author": "ByteGoblin",
-      "text": "ese refactor tiene main character energy",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "32fcda29-41d2-4fcb-9eb4-06b284970d29",
-      "timestamp": 1775919090485
-    },
-    {
-      "author": "StackTraceSam",
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "91cf5f04-fc05-4f2c-9f8f-091f6585b2c5",
-      "timestamp": 1775919090656
-    },
-    {
-      "author": "ByteGoblin",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "996366e9-a609-42da-9ec9-c553788812ea",
-      "timestamp": 1775919090840
-    },
-    {
-      "author": "ByteGoblin",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "23eca2d0-ae36-4ade-9b20-1080c5b4e9a4",
-      "timestamp": 1775919091001
-    },
-    {
-      "author": "NullPointerNina",
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "id": "e350209d-11a5-4162-8c60-e61bf967913b",
-      "timestamp": 1775919091179
-    },
     {
       "author": "StackTraceSam",
       "text": "ese refactor tiene main character energy",
@@ -835,6 +979,356 @@
       "source": "fallback",
       "id": "2e294595-d28a-4f06-8a3a-4cdf803f019d",
       "timestamp": 1775926940988
+    },
+    {
+      "author": "Lambda_Semicolon",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "hay al menos dos patrones más elegantes",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "910af759-acba-45d1-8ed4-5771a498ccc8",
+      "timestamp": 1775952097330
+    },
+    {
+      "author": "DoctorExplains",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "técnicamente eso se podía escribir mejor",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "19b2e627-d5d0-4a9d-a52a-0242b5b1c070",
+      "timestamp": 1775952099461
+    },
+    {
+      "author": "Cry_Zero_47",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "0f62d760-13fe-457b-af75-7b457677a24a",
+      "timestamp": 1775952101577
+    },
+    {
+      "author": "Abuela_Stack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "chat huele productividad",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "d32f5c75-9af1-4103-8dc1-4adc2f5a1d5b",
+      "timestamp": 1775952103618
+    },
+    {
+      "author": "Troll_Zero_19",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "aabb9f96-f8fa-492e-8088-aa658f485960",
+      "timestamp": 1775952106021
+    },
+    {
+      "author": "ActuallyFactory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "hay al menos dos patrones más elegantes",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "d2df0dff-87fb-4c0e-a38b-57435c2f27b4",
+      "timestamp": 1775952109440
+    },
+    {
+      "author": "SaltLord12",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "28fcbf88-5217-4154-9e6c-0d1e761e3d4e",
+      "timestamp": 1775952111495
+    },
+    {
+      "author": "Salt_Compiler_35",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "9979801d-9433-4127-9ce2-03384c658233",
+      "timestamp": 1775952113542
+    },
+    {
+      "author": "RatioByte83",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "chat huele productividad",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "509c673f-7a9b-4300-a31a-42b82d07b7d9",
+      "timestamp": 1775952116032
+    },
+    {
+      "author": "Actually_Guru",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "hay al menos dos patrones más elegantes",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "054d3730-9198-4171-a459-a6345b3e1c82",
+      "timestamp": 1775952119198
+    },
+    {
+      "author": "ActuallyGuru",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "técnicamente eso se podía escribir mejor",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "78e7b826-edc8-4223-b650-59a01d9f43de",
+      "timestamp": 1775952121593
+    },
+    {
+      "author": "Salt_404_50",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "4763796e-cd60-433a-9d4a-72b6585238c9",
+      "timestamp": 1775952130828
+    },
+    {
+      "author": "Doctor_Factory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "técnicamente eso se podía escribir mejor",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "fc633adc-e9ac-486f-9903-cf25b8775c6a",
+      "timestamp": 1775952132934
+    },
+    {
+      "author": "WhatIs_Please_99",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "programar siempre parece escribir hechizos",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "79ad410e-2bee-4951-b264-0a8db93a8b54",
+      "timestamp": 1775952135083
+    },
+    {
+      "author": "Actually_Sensei",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "técnicamente eso se podía escribir mejor",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "b6bd3e96-7604-4ec4-af0d-741047a4518e",
+      "timestamp": 1775952137929
+    },
+    {
+      "author": "AprendiendoJava70",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "programar siempre parece escribir hechizos",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "274b5747-5f0a-4b15-8806-288c5c8740cb",
+      "timestamp": 1775952159103
+    },
+    {
+      "author": "DonOps53",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "text": "ese teclado no se paga solo",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "24de64ec-d188-4243-b6b2-aa70379289b6",
+      "timestamp": 1775952181093
+    },
+    {
+      "author": "Aprendiendo_Please_96",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "text": "programar siempre parece escribir hechizos",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "2b1b2d1b-a282-4f8a-bfb0-ffd95c1cb29c",
+      "timestamp": 1775952203206
+    },
+    {
+      "author": "Troll_Byte_59",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "1a465ba9-abe9-48a5-b883-9e4498c92b16",
+      "timestamp": 1775952206397
+    },
+    {
+      "author": "Type_Sensei",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "técnicamente eso se podía escribir mejor",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "792f8d96-d145-48c0-8c41-92fb501e42ca",
+      "timestamp": 1775952208516
+    },
+    {
+      "author": "Abuela_Null",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "96256150-0072-4405-8d5d-9fe85af20b91",
+      "timestamp": 1775952210593
+    },
+    {
+      "author": "Pattern_Factory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "técnicamente eso se podía escribir mejor",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "341b7d38-ed98-48ba-9d0a-793b90987f1e",
+      "timestamp": 1775952212648
+    },
+    {
+      "author": "TiaNull",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "bbe04e66-256d-4f30-bd0c-21a13f22b3ff",
+      "timestamp": 1775952216878
+    },
+    {
+      "author": "Type_Explains",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "hay al menos dos patrones más elegantes",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "157b195a-974c-49f4-bb41-04c30d4c4be9",
+      "timestamp": 1775952219084
+    },
+    {
+      "author": "MamaStack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "65e70ab7-6629-4128-afd3-98cda88dba64",
+      "timestamp": 1775952221220
+    },
+    {
+      "author": "RatioByte39",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "e8b62420-b6aa-459c-bc7e-243099bf99e9",
+      "timestamp": 1775952223344
+    },
+    {
+      "author": "LagLord46",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "43beaa22-7d63-4998-bd2f-611f3cb4bec5",
+      "timestamp": 1775952225646
+    },
+    {
+      "author": "TrollByte68",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "clean code arc unlocked",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "aee19582-5830-411a-b97d-c37044a9d3ff",
+      "timestamp": 1775952228140
+    },
+    {
+      "author": "TrollZero76",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "4b1d92bc-68c6-4e4b-98e1-9d8eda5fb94a",
+      "timestamp": 1775952230687
+    },
+    {
+      "author": "Senora_Buffer",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "ae7bb7bd-fb5a-49c2-accf-ec25f3636a15",
+      "timestamp": 1775952233040
+    },
+    {
+      "author": "LambdaExplains",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "técnicamente eso se podía escribir mejor",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "e2181aa9-652e-4456-ba36-e838ef5571c1",
+      "timestamp": 1775952235132
+    },
+    {
+      "author": "SaltZero50",
+      "role": "hater",
+      "personaId": "hater_lagzero",
+      "text": "ese refactor tiene main character energy",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "45806e24-8aa9-4b46-8e78-e90193946f6f",
+      "timestamp": 1775952237288
+    },
+    {
+      "author": "Type_Guru",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "técnicamente eso se podía escribir mejor",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "e0f74340-beee-49d5-9a43-86e96b520670",
+      "timestamp": 1775952239394
+    },
+    {
+      "author": "PatternGuru",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "técnicamente eso se podía escribir mejor",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "33c1de57-dd19-4220-938c-31e728973ec4",
+      "timestamp": 1775952242465
+    },
+    {
+      "author": "Lambda_Sensei",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "text": "técnicamente eso se podía escribir mejor",
+      "kind": "chat",
+      "source": "fallback",
+      "id": "d973fcf5-37fd-4596-b5b5-260182dac2e4",
+      "timestamp": 1775952244501
     }
   ],
   "alertHistory": [
@@ -863,7 +1357,7 @@
       }
     }
   ],
-  "lastEventAt": 1775926940,
-  "lastEventType": "idle",
+  "lastEventAt": 1775952244,
+  "lastEventType": "coding",
   "enabled": true
 }
