@@ -21,7 +21,7 @@
 
         <toolWindow id="Streamer Status"
                     anchor="right"
-                    icon="AllIcons.General.Web"
+                    icon="AllIcons.CodeWithMe.CwmCamOn"
                     factoryClass="com.github.guillermo100472109.fakeide.StreamerToolWindowFactory"/>
     </extensions>
 </idea-plugin>
