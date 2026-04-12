@@ -1,152 +1,9 @@
 {
-  "score": 355,
-  "viewers": 99,
-  "streak": 5,
-  "totalEvents": 230,
+  "score": 0,
+  "viewers": 105,
+  "streak": 0,
+  "totalEvents": 241,
   "eventHistory": [
-    {
-      "id": "cf31bc62-1695-4d2c-8a96-d0dc85ecac4d",
-      "type": "coding",
-      "timestamp": 1775989112,
-      "project": null,
-      "metadata": {
-        "fileName": "fs_score_calculator.py",
-        "fileExtension": "py",
-        "charCount": 29852,
-        "changeLength": 1
-      },
-      "delta": 5
-    },
-    {
-      "id": "a9205d43-81e0-4b5c-b71b-b672b60e8848",
-      "type": "coding",
-      "timestamp": 1775989113,
-      "project": null,
-      "metadata": {
-        "fileName": "fs_score_calculator.py",
-        "fileExtension": "py",
-        "charCount": 29848,
-        "changeLength": 1
-      },
-      "delta": 5
-    },
-    {
-      "id": "36243f30-7021-44be-aa35-7fd7352e0fed",
-      "type": "coding",
-      "timestamp": 1775989114,
-      "project": null,
-      "metadata": {
-        "fileName": "fs_score_calculator.py",
-        "fileExtension": "py",
-        "charCount": 29857,
-        "changeLength": 1
-      },
-      "delta": 5
-    },
-    {
-      "id": "0e79c20b-8e1d-4f7a-85bd-5f0430012bf2",
-      "type": "coding",
-      "timestamp": 1775989115,
-      "project": null,
-      "metadata": {
-        "fileName": "fs_score_calculator.py",
-        "fileExtension": "py",
-        "charCount": 29852,
-        "changeLength": 1
-      },
-      "delta": 5
-    },
-    {
-      "id": "ad55d46b-5026-472f-90fa-cfa711f81dfc",
-      "type": "coding",
-      "timestamp": 1775989116,
-      "project": null,
-      "metadata": {
-        "fileName": "fs_score_calculator.py",
-        "fileExtension": "py",
-        "charCount": 29850,
-        "changeLength": 1
-      },
-      "delta": 5
-    },
-    {
-      "id": "039561b5-a359-401f-8cdb-c3217a0c422b",
-      "type": "coding",
-      "timestamp": 1775989118,
-      "project": null,
-      "metadata": {
-        "fileName": "fs_score_calculator.py",
-        "fileExtension": "py",
-        "charCount": 29847,
-        "changeLength": 1
-      },
-      "delta": 5
-    },
-    {
-      "id": "38c4725b-c6c6-47e6-802f-9cf17591aa27",
-      "type": "coding",
-      "timestamp": 1775989122,
-      "project": null,
-      "metadata": {
-        "fileName": "fs_score_calculator.py",
-        "fileExtension": "py",
-        "charCount": 29848,
-        "changeLength": 1
-      },
-      "delta": 5
-    },
-    {
-      "id": "a88b25a8-6894-4319-bed3-ccd12f201dc5",
-      "type": "coding",
-      "timestamp": 1775989123,
-      "project": null,
-      "metadata": {
-        "fileName": "fs_score_calculator.py",
-        "fileExtension": "py",
-        "charCount": 29854,
-        "changeLength": 1
-      },
-      "delta": 5
-    },
-    {
-      "id": "113bd46c-fac4-4a55-a377-9d1ba1384dac",
-      "type": "coding",
-      "timestamp": 1775989125,
-      "project": null,
-      "metadata": {
-        "fileName": "fs_score_calculator.py",
-        "fileExtension": "py",
-        "charCount": 29857,
-        "changeLength": 1
-      },
-      "delta": 5
-    },
-    {
-      "id": "cd459583-f9a3-4db2-a940-0a881ec871a4",
-      "type": "coding",
-      "timestamp": 1775989126,
-      "project": null,
-      "metadata": {
-        "fileName": "fs_score_calculator.py",
-        "fileExtension": "py",
-        "charCount": 29862,
-        "changeLength": 1
-      },
-      "delta": 5
-    },
-    {
-      "id": "dfad78f0-f6bf-48f6-a661-8a45c2abee85",
-      "type": "coding",
-      "timestamp": 1775989128,
-      "project": null,
-      "metadata": {
-        "fileName": "fs_score_calculator.py",
-        "fileExtension": "py",
-        "charCount": 29866,
-        "changeLength": 1
-      },
-      "delta": 5
-    },
     {
       "id": "b6cf28b4-e505-4904-86a5-07db9cb10c9b",
       "type": "coding",
@@ -1270,6 +1127,137 @@
         "changeLength": 1
       },
       "delta": 5
+    },
+    {
+      "id": "d8835523-c4b7-4e10-b457-47a382ed65e4",
+      "type": "coding",
+      "timestamp": 1775992268,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29972,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "81d9bdf0-da40-45be-8564-95008316fc52",
+      "type": "coding",
+      "timestamp": 1775992269,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29983,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "f0956dea-c1ff-49bd-ad61-30af831651a8",
+      "type": "coding",
+      "timestamp": 1775992274,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29983,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "d5ad2e9e-f0a7-4821-b4ed-5010b8f9d571",
+      "type": "coding",
+      "timestamp": 1775992275,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29975,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "e3501491-69cd-45f6-8994-035a5f003aeb",
+      "type": "coding",
+      "timestamp": 1775992351,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29972,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "23e7761b-40f9-427a-8798-6127d460fea8",
+      "type": "coding",
+      "timestamp": 1775992352,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29979,
+        "changeLength": 1
+      },
+      "delta": 5
+    },
+    {
+      "id": "fae28956-c09c-4dc6-a9bd-3fe065428306",
+      "type": "coding",
+      "timestamp": 1775992354,
+      "project": null,
+      "metadata": {
+        "fileName": "fs_score_calculator.py",
+        "fileExtension": "py",
+        "charCount": 29972,
+        "changeLength": 10
+      },
+      "delta": 5
+    },
+    {
+      "id": "b6ff1ebe-6dce-439a-ab4a-f9e1cc326396",
+      "type": "idle",
+      "timestamp": 1775992386,
+      "project": "MAD-calculator",
+      "metadata": {
+        "inactivityMs": 32075
+      },
+      "delta": -10
+    },
+    {
+      "id": "b7dec8b8-55a4-4f3e-aac9-e430131036de",
+      "type": "idle",
+      "timestamp": 1775992421,
+      "project": "MAD-calculator",
+      "metadata": {
+        "inactivityMs": 35000
+      },
+      "delta": -10
+    },
+    {
+      "id": "2c82daf8-43c2-4466-a7a7-4abe238e8075",
+      "type": "idle",
+      "timestamp": 1775992456,
+      "project": "MAD-calculator",
+      "metadata": {
+        "inactivityMs": 35000
+      },
+      "delta": -10
+    },
+    {
+      "id": "c9d4f772-260b-45b5-be05-77cc55f08ec4",
+      "type": "idle",
+      "timestamp": 1775992486,
+      "project": "MAD-calculator",
+      "metadata": {
+        "inactivityMs": 30001
+      },
+      "delta": -10
     }
   ],
   "inventory": [
@@ -1414,14 +1402,14 @@
       "messageCount": 40
     },
     {
-      "id": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
-      "author": "PM_Tracker_33",
-      "role": "jefe",
-      "personaId": "boss_don_sprint",
-      "source": "openai",
-      "firstSeenAt": 1775984189732,
-      "lastSeenAt": 1775990679081,
-      "messageCount": 41
+      "id": "persona:mother_mamanull:bb814bb2-f6bc-4dfe-b02e-e5ed7dc9dcf5",
+      "author": "MamaStack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "source": "fallback",
+      "firstSeenAt": 1775989112274,
+      "lastSeenAt": 1775992351969,
+      "messageCount": 21
     },
     {
       "id": "persona:noob_whatisjava:21f7b841-de89-4335-818e-d2e2f4c01d14",
@@ -1430,8 +1418,8 @@
       "personaId": "noob_whatisjava",
       "source": "fallback",
       "firstSeenAt": 1775989461441,
-      "lastSeenAt": 1775990761228,
-      "messageCount": 4
+      "lastSeenAt": 1775992352869,
+      "messageCount": 6
     },
     {
       "id": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
@@ -1440,240 +1428,21 @@
       "personaId": "knowitall_semicolon",
       "source": "fallback",
       "firstSeenAt": 1775984778128,
-      "lastSeenAt": 1775990764275,
-      "messageCount": 35
+      "lastSeenAt": 1775992354120,
+      "messageCount": 38
     },
     {
-      "id": "persona:mother_mamanull:bb814bb2-f6bc-4dfe-b02e-e5ed7dc9dcf5",
-      "author": "MamaStack",
-      "role": "madre",
-      "personaId": "mother_mamanull",
+      "id": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
       "source": "fallback",
-      "firstSeenAt": 1775989112274,
-      "lastSeenAt": 1775990765224,
-      "messageCount": 19
+      "firstSeenAt": 1775984189732,
+      "lastSeenAt": 1775992486197,
+      "messageCount": 45
     }
   ],
   "chatHistory": [
-    {
-      "author": "Ratio40493",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "profileId": "persona:hater_lagzero:9c4d934d-2ddc-4935-bf69-a0968fb20791",
-      "profileFirstSeenAt": 1775987389318,
-      "text": "clean code arc unlocked",
-      "kind": "chat",
-      "source": "fallback",
-      "replyTo": null,
-      "context": {
-        "eventType": "coding",
-        "repliedToAuthor": null
-      },
-      "id": "cd854500-5f66-473b-95e0-f71a7f3a0c9f",
-      "timestamp": 1775989472205
-    },
-    {
-      "author": "Ratio40493",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "profileId": "persona:hater_lagzero:9c4d934d-2ddc-4935-bf69-a0968fb20791",
-      "profileFirstSeenAt": 1775987389318,
-      "text": "por una vez DoctorFactory no va desencaminado",
-      "kind": "chat",
-      "source": "fallback",
-      "replyTo": {
-        "id": "9d9afa49-d198-4c89-a354-5b79ed9d5a9a",
-        "author": "DoctorFactory",
-        "text": "MamaStack se acerca, pero la explicación correcta es otra"
-      },
-      "context": {
-        "eventType": "coding",
-        "repliedToAuthor": "DoctorFactory"
-      },
-      "id": "353a4448-3aca-429e-a541-cefdbb81112a",
-      "timestamp": 1775989473334
-    },
-    {
-      "author": "Ratio40493",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "profileId": "persona:hater_lagzero:9c4d934d-2ddc-4935-bf69-a0968fb20791",
-      "profileFirstSeenAt": 1775987389318,
-      "text": "DoctorFactory llegó antes que el bugfix, qué sorpresa",
-      "kind": "chat",
-      "source": "fallback",
-      "replyTo": {
-        "id": "f8cb3643-2a51-4b2b-afe2-4abd6d790741",
-        "author": "DoctorFactory",
-        "text": "técnicamente eso se podía escribir mejor"
-      },
-      "context": {
-        "eventType": "coding",
-        "repliedToAuthor": "DoctorFactory"
-      },
-      "id": "1f8d2501-6cf5-4a79-9111-4a2d04313394",
-      "timestamp": 1775989474247
-    },
-    {
-      "author": "WhatIs_Java_93",
-      "role": "noob",
-      "personaId": "noob_whatisjava",
-      "profileId": "persona:noob_whatisjava:21f7b841-de89-4335-818e-d2e2f4c01d14",
-      "profileFirstSeenAt": 1775989461441,
-      "text": "programar siempre parece escribir hechizos",
-      "kind": "chat",
-      "source": "fallback",
-      "replyTo": null,
-      "context": {
-        "eventType": "coding",
-        "repliedToAuthor": null
-      },
-      "id": "cdcd6633-38ac-428b-ac55-10a59951ab66",
-      "timestamp": 1775989475318
-    },
-    {
-      "author": "Ratio40493",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "profileId": "persona:hater_lagzero:9c4d934d-2ddc-4935-bf69-a0968fb20791",
-      "profileFirstSeenAt": 1775987389318,
-      "text": "por una vez DoctorFactory no va desencaminado",
-      "kind": "chat",
-      "source": "fallback",
-      "replyTo": {
-        "id": "9d9afa49-d198-4c89-a354-5b79ed9d5a9a",
-        "author": "DoctorFactory",
-        "text": "MamaStack se acerca, pero la explicación correcta es otra"
-      },
-      "context": {
-        "eventType": "coding",
-        "repliedToAuthor": "DoctorFactory"
-      },
-      "id": "ce08aa59-0406-4a96-aa5f-d718becb67f5",
-      "timestamp": 1775989476399
-    },
-    {
-      "author": "Ratio40493",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "profileId": "persona:hater_lagzero:9c4d934d-2ddc-4935-bf69-a0968fb20791",
-      "profileFirstSeenAt": 1775987389318,
-      "text": "chat huele productividad",
-      "kind": "chat",
-      "source": "fallback",
-      "replyTo": null,
-      "context": {
-        "eventType": "coding",
-        "repliedToAuthor": null
-      },
-      "id": "da0b681d-35f7-49d3-aee2-ad4a01772b02",
-      "timestamp": 1775989477449
-    },
-    {
-      "author": "DoctorFactory",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "profileId": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
-      "profileFirstSeenAt": 1775984778128,
-      "text": "Ratio40493 rozó la respuesta buena, técnicamente",
-      "kind": "chat",
-      "source": "fallback",
-      "replyTo": {
-        "id": "1f8d2501-6cf5-4a79-9111-4a2d04313394",
-        "author": "Ratio40493",
-        "text": "DoctorFactory llegó antes que el bugfix, qué sorpresa"
-      },
-      "context": {
-        "eventType": "coding",
-        "repliedToAuthor": "Ratio40493"
-      },
-      "id": "10ad3226-d9d9-4f83-9af5-ed616a019d98",
-      "timestamp": 1775989478400
-    },
-    {
-      "author": "Ratio40493",
-      "role": "hater",
-      "personaId": "hater_lagzero",
-      "profileId": "persona:hater_lagzero:9c4d934d-2ddc-4935-bf69-a0968fb20791",
-      "profileFirstSeenAt": 1775987389318,
-      "text": "DoctorFactory llegó antes que el bugfix, qué sorpresa",
-      "kind": "chat",
-      "source": "fallback",
-      "replyTo": {
-        "id": "10ad3226-d9d9-4f83-9af5-ed616a019d98",
-        "author": "DoctorFactory",
-        "text": "Ratio40493 rozó la respuesta buena, técnicamente"
-      },
-      "context": {
-        "eventType": "coding",
-        "repliedToAuthor": "DoctorFactory"
-      },
-      "id": "6b67420e-05e6-4ebd-8121-bf71adffa610",
-      "timestamp": 1775989479371
-    },
-    {
-      "author": "DoctorFactory",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "profileId": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
-      "profileFirstSeenAt": 1775984778128,
-      "text": "Ratio40493 rozó la respuesta buena, técnicamente",
-      "kind": "chat",
-      "source": "fallback",
-      "replyTo": {
-        "id": "ce08aa59-0406-4a96-aa5f-d718becb67f5",
-        "author": "Ratio40493",
-        "text": "por una vez DoctorFactory no va desencaminado"
-      },
-      "context": {
-        "eventType": "coding",
-        "repliedToAuthor": "Ratio40493"
-      },
-      "id": "5c5194aa-d828-4a45-8a93-2ae41890b435",
-      "timestamp": 1775989480334
-    },
-    {
-      "author": "DoctorFactory",
-      "role": "listillo",
-      "personaId": "knowitall_semicolon",
-      "profileId": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
-      "profileFirstSeenAt": 1775984778128,
-      "text": "Ratio40493 rozó la respuesta buena, técnicamente",
-      "kind": "chat",
-      "source": "fallback",
-      "replyTo": {
-        "id": "da0b681d-35f7-49d3-aee2-ad4a01772b02",
-        "author": "Ratio40493",
-        "text": "chat huele productividad"
-      },
-      "context": {
-        "eventType": "coding",
-        "repliedToAuthor": "Ratio40493"
-      },
-      "id": "dc23d2e0-a4bd-4d63-b4cd-58d4b8f48df3",
-      "timestamp": 1775989481305
-    },
-    {
-      "author": "MamaStack",
-      "role": "madre",
-      "personaId": "mother_mamanull",
-      "profileId": "persona:mother_mamanull:bb814bb2-f6bc-4dfe-b02e-e5ed7dc9dcf5",
-      "profileFirstSeenAt": 1775989112274,
-      "text": "DoctorFactory, dile que parpadee de vez en cuando",
-      "kind": "chat",
-      "source": "fallback",
-      "replyTo": {
-        "id": "10ad3226-d9d9-4f83-9af5-ed616a019d98",
-        "author": "DoctorFactory",
-        "text": "Ratio40493 rozó la respuesta buena, técnicamente"
-      },
-      "context": {
-        "eventType": "coding",
-        "repliedToAuthor": "DoctorFactory"
-      },
-      "id": "95e40138-c689-451c-afbd-5a074f6a4d3b",
-      "timestamp": 1775989488094
-    },
     {
       "author": "DoctorFactory",
       "role": "listillo",
@@ -2400,6 +2169,237 @@
       },
       "id": "19351e60-9f6a-4965-b718-ef8769bfd8ba",
       "timestamp": 1775990765224
+    },
+    {
+      "author": "WhatIs_Java_93",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "profileId": "persona:noob_whatisjava:21f7b841-de89-4335-818e-d2e2f4c01d14",
+      "profileFirstSeenAt": 1775989461441,
+      "text": "DoctorFactory, gracias, yo tampoco entendí esa parte",
+      "kind": "chat",
+      "source": "fallback",
+      "replyTo": {
+        "id": "72b1a147-2eff-4bfc-9614-a15c920d426c",
+        "author": "DoctorFactory",
+        "text": "WhatIs_Java_93 se acerca, pero la explicación correcta es otra"
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "DoctorFactory"
+      },
+      "id": "a3bcc4e7-4752-4a9e-85f4-cfcc2e5c8751",
+      "timestamp": 1775992269020
+    },
+    {
+      "author": "DoctorFactory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "profileId": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
+      "profileFirstSeenAt": 1775984778128,
+      "text": "WhatIs_Java_93 se acerca, pero la explicación correcta es otra",
+      "kind": "chat",
+      "source": "fallback",
+      "replyTo": {
+        "id": "929e60bd-666c-4fca-97cf-bc90936dcc25",
+        "author": "WhatIs_Java_93",
+        "text": "PM_Tracker_33, gracias, yo tampoco entendí esa parte"
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "WhatIs_Java_93"
+      },
+      "id": "9dc16962-6bbe-4c49-b29b-dd113367a563",
+      "timestamp": 1775992269865
+    },
+    {
+      "author": "MamaStack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "profileId": "persona:mother_mamanull:bb814bb2-f6bc-4dfe-b02e-e5ed7dc9dcf5",
+      "profileFirstSeenAt": 1775989112274,
+      "text": "WhatIs_Java_93 tiene razón, pero tú también respira un poco",
+      "kind": "chat",
+      "source": "fallback",
+      "replyTo": {
+        "id": "a3bcc4e7-4752-4a9e-85f4-cfcc2e5c8751",
+        "author": "WhatIs_Java_93",
+        "text": "DoctorFactory, gracias, yo tampoco entendí esa parte"
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "WhatIs_Java_93"
+      },
+      "id": "91050b4c-191f-4f48-a97d-ef46ff4564b1",
+      "timestamp": 1775992274367
+    },
+    {
+      "author": "DoctorFactory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "profileId": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
+      "profileFirstSeenAt": 1775984778128,
+      "text": "MamaStack se acerca, pero la explicación correcta es otra",
+      "kind": "chat",
+      "source": "fallback",
+      "replyTo": {
+        "id": "19351e60-9f6a-4965-b718-ef8769bfd8ba",
+        "author": "MamaStack",
+        "text": "WhatIs_Java_93, dile que parpadee de vez en cuando"
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "MamaStack"
+      },
+      "id": "ca4c020e-962c-47b0-8e6f-a29834695a97",
+      "timestamp": 1775992275283
+    },
+    {
+      "author": "MamaStack",
+      "role": "madre",
+      "personaId": "mother_mamanull",
+      "profileId": "persona:mother_mamanull:bb814bb2-f6bc-4dfe-b02e-e5ed7dc9dcf5",
+      "profileFirstSeenAt": 1775989112274,
+      "text": "WhatIs_Java_93, dile que parpadee de vez en cuando",
+      "kind": "chat",
+      "source": "fallback",
+      "replyTo": {
+        "id": "a3bcc4e7-4752-4a9e-85f4-cfcc2e5c8751",
+        "author": "WhatIs_Java_93",
+        "text": "DoctorFactory, gracias, yo tampoco entendí esa parte"
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "WhatIs_Java_93"
+      },
+      "id": "4a643c19-568e-4fc5-9d87-f38ff9c5950a",
+      "timestamp": 1775992351969
+    },
+    {
+      "author": "WhatIs_Java_93",
+      "role": "noob",
+      "personaId": "noob_whatisjava",
+      "profileId": "persona:noob_whatisjava:21f7b841-de89-4335-818e-d2e2f4c01d14",
+      "profileFirstSeenAt": 1775989461441,
+      "text": "MamaStack lo dijo y sigo sin saber si compila",
+      "kind": "chat",
+      "source": "fallback",
+      "replyTo": {
+        "id": "91050b4c-191f-4f48-a97d-ef46ff4564b1",
+        "author": "MamaStack",
+        "text": "WhatIs_Java_93 tiene razón, pero tú también respira un poco"
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "MamaStack"
+      },
+      "id": "2548b938-2ffb-456d-b587-3e89aaa813ae",
+      "timestamp": 1775992352869
+    },
+    {
+      "author": "DoctorFactory",
+      "role": "listillo",
+      "personaId": "knowitall_semicolon",
+      "profileId": "persona:knowitall_semicolon:f173d78b-79e4-4b80-9cf2-5061ba3d857a",
+      "profileFirstSeenAt": 1775984778128,
+      "text": "MamaStack se acerca, pero la explicación correcta es otra",
+      "kind": "chat",
+      "source": "fallback",
+      "replyTo": {
+        "id": "91050b4c-191f-4f48-a97d-ef46ff4564b1",
+        "author": "MamaStack",
+        "text": "WhatIs_Java_93 tiene razón, pero tú también respira un poco"
+      },
+      "context": {
+        "eventType": "coding",
+        "repliedToAuthor": "MamaStack"
+      },
+      "id": "0182434a-f942-445b-bc81-22a9d3246f08",
+      "timestamp": 1775992354120
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "si WhatIs_Java_93 lo vio, ya deberías haberlo arreglado",
+      "kind": "chat",
+      "source": "fallback",
+      "replyTo": {
+        "id": "2548b938-2ffb-456d-b587-3e89aaa813ae",
+        "author": "WhatIs_Java_93",
+        "text": "MamaStack lo dijo y sigo sin saber si compila"
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "WhatIs_Java_93"
+      },
+      "id": "8b13f623-8134-43d5-94a1-c877377de7bf",
+      "timestamp": 1775992386195
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "si DoctorFactory lo vio, ya deberías haberlo arreglado",
+      "kind": "chat",
+      "source": "fallback",
+      "replyTo": {
+        "id": "ca4c020e-962c-47b0-8e6f-a29834695a97",
+        "author": "DoctorFactory",
+        "text": "MamaStack se acerca, pero la explicación correcta es otra"
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "DoctorFactory"
+      },
+      "id": "2981d4ac-8a15-4b5d-b250-752228dbe8ce",
+      "timestamp": 1775992421196
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "si MamaStack lo vio, ya deberías haberlo arreglado",
+      "kind": "chat",
+      "source": "fallback",
+      "replyTo": {
+        "id": "4a643c19-568e-4fc5-9d87-f38ff9c5950a",
+        "author": "MamaStack",
+        "text": "WhatIs_Java_93, dile que parpadee de vez en cuando"
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "MamaStack"
+      },
+      "id": "7fc626b4-97a5-4f53-a84c-037f3227f4a2",
+      "timestamp": 1775992456195
+    },
+    {
+      "author": "PM_Tracker_33",
+      "role": "jefe",
+      "personaId": "boss_don_sprint",
+      "profileId": "persona:boss_don_sprint:2d08a0d8-fbd6-44da-b6ec-7f458454c2b0",
+      "profileFirstSeenAt": 1775984189732,
+      "text": "si WhatIs_Java_93 lo vio, ya deberías haberlo arreglado",
+      "kind": "chat",
+      "source": "fallback",
+      "replyTo": {
+        "id": "2548b938-2ffb-456d-b587-3e89aaa813ae",
+        "author": "WhatIs_Java_93",
+        "text": "MamaStack lo dijo y sigo sin saber si compila"
+      },
+      "context": {
+        "eventType": "idle",
+        "repliedToAuthor": "WhatIs_Java_93"
+      },
+      "id": "ae6ce34e-5640-482e-929c-3c10a65bef84",
+      "timestamp": 1775992486197
     }
   ],
   "alertHistory": [
@@ -2428,7 +2428,7 @@
       }
     }
   ],
-  "lastEventAt": 1775990765,
-  "lastEventType": "coding",
+  "lastEventAt": 1775992486,
+  "lastEventType": "idle",
   "enabled": true
 }
