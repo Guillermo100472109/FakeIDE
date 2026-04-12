@@ -153,7 +153,7 @@ export async function redeemReward(reward) {
     };
   }
 
-  const nextScore = currentState.score - reward.cost;
+  const nextScore = Math.max(0, currentState.score - reward.cost);
 
   updateState({
     score: nextScore,

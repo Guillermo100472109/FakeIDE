@@ -21,4 +21,9 @@ test("computeNextScore applies event delta", () => {
     computeNextScore(10, "camera_presence", { present: true, eyesOnScreen: true }),
     16,
   );
+  assert.equal(computeNextScore(3, "idle"), 0);
+  assert.equal(
+    computeNextScore(5, "camera_presence", { present: false, eyesOnScreen: false }),
+    0,
+  );
 });

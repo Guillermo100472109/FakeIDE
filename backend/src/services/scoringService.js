@@ -17,5 +17,5 @@ export function getPointsForEvent(type, metadata = {}) {
 }
 
 export function computeNextScore(currentScore, type, metadata = {}) {
-  return currentScore + getPointsForEvent(type, metadata);
+  return Math.max(0, currentScore + getPointsForEvent(type, metadata));
 }

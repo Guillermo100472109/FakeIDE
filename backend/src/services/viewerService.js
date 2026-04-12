@@ -3,7 +3,7 @@ export function simulateViewerCount(currentViewers, eventType) {
     coding: 1,
     run: 3,
     error: -1,
-    idle: -2,
+    idle:  -2,
     commit: 4,
     function_complete: 2,
     focus_gain: 1,
